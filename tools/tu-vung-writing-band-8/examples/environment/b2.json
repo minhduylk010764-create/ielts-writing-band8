@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "topic_en": "Environment", "topic_vi": "Môi trường",
+    "cycle": "A", "session": 2, "total_sessions": 4, "day": 2,
+    "title_en": "Consolidating use: collocation, nuance, word family",
+    "title_vi": "Củng cố cách dùng",
+    "theme": "forest",
+    "intro_vi": "Hôm nay không có thẻ từ. Bạn phải tự gọi lại cả 8 từ từ trí nhớ, rồi luyện phần quyết định band 8: dùng đúng collocation, đúng sắc thái, đúng dạng từ.",
+    "intro_en": "No word cards today. Retrieve all 8 items from memory, then train what decides band 8: collocation, nuance and word form.",
+    "items": [
+      {"item": "exacerbate", "pattern": "exacerbat\\w*", "vi": "làm trầm trọng thêm"},
+      {"item": "mitigate", "pattern": "mitigat\\w*", "vi": "giảm nhẹ (tác hại)"},
+      {"item": "detrimental", "pattern": "detrimental\\w*", "vi": "gây hại"},
+      {"item": "curb", "pattern": "\\bcurb(s|ed|ing)?\\b", "vi": "kiềm chế, hạn chế"},
+      {"item": "pressing", "pattern": "\\bpressing\\b", "vi": "cấp bách"},
+      {"item": "incentivise", "pattern": "incentivi[sz]\\w*", "vi": "khuyến khích bằng lợi ích"},
+      {"item": "disproportionately", "pattern": "disproportionately", "vi": "nặng nề hơn hẳn, không cân xứng"},
+      {"item": "deplete", "pattern": "deplet\\w*", "vi": "làm cạn kiệt"}
+    ],
+    "review_items": []
+  },
+  "sections": [
+    {
+      "id": "s1", "type": "gap", "minutes": 4, "shuffle": true,
+      "title_vi": "Gọi lại từ trí nhớ", "title_en": "Retrieval warm-up",
+      "purpose_vi": "Sau một ngày, việc cố nhớ lại (dù hơi khó) chính là lúc trí nhớ được củng cố mạnh nhất.",
+      "instructions_vi": "Điền một trong 8 từ của chu kỳ, chia đúng dạng. Gợi ý lần này chỉ là nghĩa tiếng Việt.",
+      "instructions_en": "Fill in one of the 8 cycle items in the correct form. Hints show the Vietnamese meaning only.",
+      "questions": [
+        {"item": "exacerbate", "text": "Cutting down mangrove forests only ___ coastal erosion.", "answers": ["exacerbates"], "hint": "làm trầm trọng thêm (chia động từ!)", "explain_vi": "Chủ ngữ là danh động từ *Cutting down…* nên tính là số ít và động từ thêm -s: **exacerbates**."},
+        {"item": "mitigate", "text": "Early warning systems can significantly ___ the human cost of natural disasters.", "answers": ["mitigate"], "hint": "giảm nhẹ (tác hại)", "explain_vi": "*the human cost* (thiệt hại về người) là một tác hại, nên dùng **mitigate**. Cụm *significantly mitigate* rất tự nhiên."},
+        {"item": "detrimental", "text": "The construction of large dams has proved ___ to many river ecosystems.", "answers": ["detrimental"], "hint": "gây hại (adj)", "explain_vi": "*prove detrimental to* = hóa ra gây hại cho. Đây là một biến thể sang hơn của *be detrimental to*."},
+        {"item": "curb", "text": "The city introduced a plastic-bag levy in an attempt to ___ waste.", "answers": ["curb"], "hint": "kiềm chế, hạn chế", "explain_vi": "**curb waste**. *in an attempt to* + V nguyên mẫu."},
+        {"item": "pressing", "text": "Air pollution is perhaps the most ___ problem facing residents of Hanoi today.", "answers": ["pressing"], "hint": "cấp bách", "explain_vi": "**the most pressing problem facing sb** là một mẫu câu mở bài rất hay dùng."},
+        {"item": "incentivise", "text": "Feed-in tariffs ___ homeowners to install solar panels.", "answers": ["incentivise", "incentivize"], "hint": "khuyến khích bằng lợi ích (chia động từ)", "explain_vi": "*tariffs* là số nhiều nên động từ giữ nguyên. Giá điện bán lại cho lưới là lợi ích vật chất, nên dùng *incentivise* chuẩn hơn *encourage*."},
+        {"item": "disproportionately", "text": "Women in rural areas are often ___ burdened by water shortages, as they are usually responsible for collecting water.", "answers": ["disproportionately"], "hint": "nặng nề hơn hẳn (adv)", "explain_vi": "Có nhóm so sánh ngầm (phụ nữ so với nam giới), nên dùng **disproportionately burdened**."},
+        {"item": "deplete", "text": "Illegal logging has ___ the country's forest cover at an alarming rate.", "answers": ["depleted"], "hint": "làm cạn kiệt", "explain_vi": "*has + V3* = **depleted**. *at an alarming rate* là cụm đi kèm rất tự nhiên."}
+      ]
+    },
+    {
+      "id": "s2", "type": "mcq", "minutes": 5,
+      "title_vi": "Phân biệt từ gần nghĩa", "title_en": "Precision: near-synonyms",
+      "purpose_vi": "Band 8 đòi hỏi 'precise meanings'. Biết khi nào **không** dùng một từ cũng quan trọng như biết khi nào dùng nó.",
+      "instructions_vi": "Chọn từ chính xác nhất cho ngữ cảnh. Đáp án đúng có khi **không phải** từ của chu kỳ.",
+      "instructions_en": "Choose the most precise word. Sometimes the best answer is NOT a cycle item.",
+      "questions": [
+        {"item": "exacerbate", "q": "The drought has ___ existing tensions over water rights between the two provinces.",
+         "options": ["exacerbated", "enhanced", "exaggerated", "escalated to"], "answer": 0,
+         "explain_vi": "*exacerbate tensions* là collocation chuẩn. *enhance* là nâng cao, mang nghĩa tích cực, lỗi rất hay gặp. *exaggerate* là nói quá. *escalate* thường là nội động từ (*tensions escalated*), không dùng *escalate to + tân ngữ*."},
+        {"item": "mitigate", "q": "Governments must act now to ___ the risks posed by extreme weather.",
+         "options": ["mitigate", "alleviate", "relieve", "cure"], "answer": 0,
+         "explain_vi": "**mitigate risks** là cặp cố định. *alleviate* đi với *poverty / suffering / symptoms*. *relieve* đi với *pain / pressure*. *cure* đi với bệnh."},
+        {"item": "detrimental", "q": "The wildfires were ___: entire villages were destroyed within hours.",
+         "options": ["devastating", "detrimental", "pressing", "disproportionate"], "answer": 0,
+         "explain_vi": "Cả làng bị thiêu rụi là thảm họa, nên cần **devastating**. *detrimental* chỉ tác hại ở mức vừa và tích tụ dần (*detrimental to health*), quá nhẹ cho ngữ cảnh này. Đây là lỗi sai sắc thái."},
+        {"item": "curb", "q": "Although it may be impossible to ___ car use entirely, congestion charges can significantly reduce it.",
+         "options": ["eliminate", "curb", "mitigate", "deplete"], "answer": 0,
+         "explain_vi": "Từ *entirely* đòi hỏi nghĩa 'loại bỏ hoàn toàn', tức là **eliminate**. *curb* chỉ là kìm lại, không cho tăng, nên không đi được với *entirely*."},
+        {"item": "pressing", "q": "Which phrase is the most natural in a Task 2 essay?",
+         "options": ["a pressing concern", "a pressing person", "a pressing solution", "pressing to solve"], "answer": 0,
+         "explain_vi": "*pressing* bổ nghĩa cho **vấn đề** (*concern / issue / need*), không bổ nghĩa cho người hay giải pháp. Lời giải không 'cấp bách', vấn đề mới cấp bách."},
+        {"item": "incentivise", "q": "Teachers should ___ students to discuss environmental issues openly in class.",
+         "options": ["encourage", "incentivise", "curb", "deplete"], "answer": 0,
+         "explain_vi": "Thầy cô khuyến khích bằng lời nói và không khí lớp học, không có lợi ích vật chất, nên dùng **encourage**. *incentivise* chỉ dùng khi có phần thưởng hoặc lợi ích cụ thể."},
+        {"item": "disproportionately", "q": "Although the wealthy produce more carbon emissions, it is the poor who are ___ affected by climate change.",
+         "options": ["disproportionately", "excessively", "overly", "exceedingly"], "answer": 0,
+         "explain_vi": "Câu so sánh hai nhóm (giàu và nghèo), nên **disproportionately** là đúng. *excessively* và *overly* mang nghĩa 'quá mức' chung chung, không có ý so sánh nhóm. *exceedingly affected* không tự nhiên."},
+        {"item": "deplete", "q": "The ozone layer, which was severely ___ by CFCs, is now slowly recovering.",
+         "options": ["depleted", "exhausted", "consumed", "spent"], "answer": 0,
+         "explain_vi": "*ozone depletion* và *the depleted ozone layer* là các cụm cố định trong khoa học môi trường. *exhausted / consumed / spent* dùng cho năng lượng, tiền bạc, thời gian."}
+      ]
+    },
+    {
+      "id": "s3", "type": "judge", "minutes": 5,
+      "title_vi": "Câu này có tự nhiên không?", "title_en": "Natural or not?",
+      "purpose_vi": "Đây là lỗi thật của học viên band 7 khi cố dùng từ 'kêu'. Tự phát hiện được lỗi thì bạn sẽ không mắc nó trong bài viết.",
+      "instructions_vi": "Đọc từng câu và quyết định nó có tự nhiên với giám khảo không. Có khoảng một nửa số câu là đúng.",
+      "instructions_en": "Decide whether each sentence would sound natural to an examiner. About half are fine.",
+      "questions": [
+        {"item": "exacerbate", "sentence": "Rising temperatures are likely to exacerbate water shortages in arid regions.", "natural": true, "explain_vi": "Tân ngữ *water shortages* là một vấn đề đã có sẵn, và *are likely to* là cách hedging tốt. Câu chuẩn band 8."},
+        {"item": "mitigate", "sentence": "The government has mitigated the price of public transport to attract more passengers.", "natural": false, "fix": "The government has lowered the price of public transport to attract more passengers.", "explain_vi": "Giá cả không phải là 'tác hại', nên không *mitigate* được. Với giá cả và số lượng, dùng *lower / reduce / cut*."},
+        {"item": "detrimental", "sentence": "Many experts argue that fast fashion is detrimental for the environment.", "natural": false, "fix": "Many experts argue that fast fashion is detrimental to the environment.", "explain_vi": "Lỗi giới từ kinh điển: phải là **detrimental to**."},
+        {"item": "curb", "sentence": "Several countries have introduced carbon taxes to curb emissions from heavy industry.", "natural": true, "explain_vi": "*curb emissions* là collocation chuẩn. Câu tự nhiên."},
+        {"item": "pressing", "sentence": "Protecting biodiversity is a pressing issue that requires international cooperation.", "natural": true, "explain_vi": "*a pressing issue that requires…* là mẫu câu tốt cho câu chủ đề."},
+        {"item": "incentivise", "sentence": "Offering cash rewards could incentivise people recycling more.", "natural": false, "fix": "Offering cash rewards could incentivise people to recycle more.", "explain_vi": "Khung bắt buộc là **incentivise sb to do sth**."},
+        {"item": "disproportionately", "sentence": "I disproportionately enjoy spending time in nature.", "natural": false, "fix": "I particularly enjoy spending time in nature.", "explain_vi": "*disproportionately* cần một phép so sánh với nhóm khác hoặc với mức hợp lý, không dùng để nhấn mạnh cảm xúc cá nhân. Đây là lỗi 'khoe từ' điển hình."},
+        {"item": "deplete", "sentence": "Intensive farming has depleted the soil of essential nutrients.", "natural": true, "explain_vi": "Khung **deplete sth of sth** dùng rất chuẩn trong câu này."}
+      ]
+    },
+    {
+      "id": "s4", "type": "gap", "minutes": 4,
+      "title_vi": "Họ từ và danh từ hóa", "title_en": "Word family & nominalisation",
+      "purpose_vi": "Dùng được dạng danh từ giúp bạn viết câu học thuật gọn hơn (*The depletion of…*) và tránh lặp từ trong bài.",
+      "instructions_vi": "Điền dạng từ phù hợp (danh từ, tính từ…) của từ trong ngoặc ở gợi ý.",
+      "instructions_en": "Write the correct word form.",
+      "questions": [
+        {"item": "mitigate", "text": "Climate change ___ requires both technological innovation and political will.", "answers": ["mitigation"], "hint": "danh từ của mitigate", "explain_vi": "**climate change mitigation** là thuật ngữ chuẩn, nghĩa là giảm thiểu biến đổi khí hậu."},
+        {"item": "detrimental", "text": "The pollution of rivers inevitably works to the ___ of local fishing communities.", "answers": ["detriment"], "hint": "danh từ của detrimental", "explain_vi": "Cụm cố định **to the detriment of sb/sth** = gây thiệt hại cho."},
+        {"item": "deplete", "text": "Ozone ___ was one of the first environmental problems to be tackled through a global treaty.", "answers": ["depletion"], "hint": "danh từ của deplete", "explain_vi": "**ozone depletion**. Danh từ hóa giúp gói cả một quá trình thành chủ ngữ."},
+        {"item": "incentivise", "text": "Tax ___ for electric vehicles have led to a sharp rise in sales.", "answers": ["incentives"], "hint": "danh từ của incentivise (số nhiều)", "explain_vi": "**tax incentives**. Động từ *have* cho biết danh từ ở dạng số nhiều."},
+        {"item": "disproportionately", "text": "Developing countries bear a ___ share of the costs of climate change.", "answers": ["disproportionate"], "hint": "tính từ của disproportionately", "explain_vi": "**bear a disproportionate share / burden** là cụm rất hay dùng khi bàn về công bằng giữa các quốc gia."},
+        {"item": "curb", "text": "The new law places a strict ___ on the use of pesticides near rivers.", "answers": ["curb"], "hint": "danh từ, cùng hình thức với động từ (4 chữ cái)", "explain_vi": "**place / impose a curb on sth**: *curb* dùng được cả như danh từ."}
+      ]
+    },
+    {
+      "id": "s5", "type": "rewrite", "minutes": 10,
+      "title_vi": "Nâng câu band 6.5 lên band 8", "title_en": "Upgrade the sentence",
+      "purpose_vi": "Lần đầu tự đặt từ vào câu của chính mình: hình thức từ đã vững từ hôm qua, giờ bạn luyện cách dùng.",
+      "instructions_vi": "Viết lại câu theo yêu cầu, bấm Kiểm tra, so với câu mẫu rồi tự đánh giá. Phần này sẽ được gửi cho thầy.",
+      "instructions_en": "Rewrite as instructed, check, compare with the models, then self-assess.",
+      "questions": [
+        {"item": "exacerbate", "source": "Cutting down forests makes the problem of flooding much worse.",
+         "task_vi": "Viết lại bằng *exacerbate*, bỏ *make … worse*.",
+         "must_use": [{"label": "exacerbate", "pattern": "exacerbat\\w*"}],
+         "models": ["Deforestation significantly exacerbates the problem of flooding.", "The loss of forests has greatly exacerbated flooding in many regions."],
+         "explain_vi": "Chủ ngữ danh từ hóa *Deforestation* gọn hơn *Cutting down forests*. Nhớ rằng *exacerbate* đã chứa nghĩa 'worse', không thêm *worse* nữa."},
+        {"item": "pressing", "source": "Air pollution is a very big and urgent problem in big cities now.",
+         "task_vi": "Viết lại bằng *pressing* đặt trước danh từ, bỏ *very big*.",
+         "must_use": [{"label": "pressing + issue/concern…", "pattern": "pressing\\s+(issue|concern|problem|challenge|need)s?"}],
+         "models": ["Air pollution has become one of the most pressing issues in major cities.", "Air pollution is now a pressing concern in many large cities."],
+         "explain_vi": "*very big and urgent* là cách nói của band 6. *one of the most pressing issues* vừa chính xác vừa ngắn. *major cities* tránh lặp *big*."},
+        {"item": "incentivise", "source": "If people get money back when they return bottles, they will recycle more.",
+         "task_vi": "Viết lại bằng khung *incentivise sb to do sth*.",
+         "must_use": [{"label": "incentivise", "pattern": "incentivi[sz]\\w*"}, {"label": "… sb to + V", "pattern": "incentivi[sz]\\w*\\s+(\\w+\\s+){1,4}to\\s+\\w+"}],
+         "models": ["Deposit-return schemes incentivise people to recycle more.", "Refunding a small deposit on bottles could incentivise consumers to recycle more often."],
+         "explain_vi": "Mệnh đề *If…* dài dòng được gói lại thành chủ ngữ danh từ (*Deposit-return schemes*). Đây là một kỹ thuật lớn để nâng band."},
+        {"item": "deplete", "source": "We are using up natural resources very quickly, so there will not be enough for future generations.",
+         "task_vi": "Viết lại bằng *deplete*. Có thể dùng mệnh đề phân từ *, leaving …*.",
+         "must_use": [{"label": "deplete", "pattern": "deplet\\w*"}],
+         "models": ["We are rapidly depleting natural resources, leaving too little for future generations.", "Natural resources are being depleted at a rate that threatens the needs of future generations."],
+         "explain_vi": "*using up … very quickly* trở thành *rapidly depleting*. Mệnh đề phân từ *, leaving…* nối luôn hệ quả mà không cần *so*."},
+        {"item": "mitigate", "source": "Building sea walls can make the damage from floods less serious.",
+         "task_vi": "Dùng *mitigate* + *the impact / effects / damage of*.",
+         "must_use": [{"label": "mitigate", "pattern": "mitigat\\w*"}],
+         "models": ["Building sea walls can mitigate the impact of flooding.", "Sea walls can help mitigate the damage caused by floods."],
+         "explain_vi": "*make … less serious* chính là định nghĩa của *mitigate*. *help mitigate* là cách hedging nhẹ, rất tự nhiên."},
+        {"item": "disproportionately", "source": "Poor families suffer more from high food prices than rich families do.",
+         "task_vi": "Dùng *disproportionately* để gói cả ý so sánh 'nhiều hơn … so với …'.",
+         "must_use": [{"label": "disproportionately", "pattern": "disproportionately"}],
+         "models": ["Rising food prices disproportionately affect low-income families.", "Low-income households are disproportionately affected by high food prices."],
+         "explain_vi": "Một trạng từ thay cho cả cấu trúc so sánh *more … than …*. *low-income* là cách nói học thuật thay cho *poor*."}
+      ]
+    },
+    {
+      "id": "s6", "type": "reflect", "minutes": 1,
+      "title_vi": "Tự đánh giá", "title_en": "Self-rating",
+      "purpose_vi": "So với hôm qua, từ nào bạn đã dùng được tự tin hơn?",
+      "instructions_vi": "Chọn mức độ cho từng từ.", "instructions_en": "Rate each item."
+    }
+  ]
+}

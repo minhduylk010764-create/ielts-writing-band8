@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minimalism frames · Buổi 1 · Noticing &amp; first retrieval</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f5f0; --paper:#ffffff; --ink:#1f2328; --muted:#5f6670; --line:#e4e0d6;
+  --ok:#1f7a4d; --ok-soft:#e6f4ec; --bad:#b3362c; --bad-soft:#fbeae8; --warn:#a86a00;
+  --accent:#2f6b4f; --accent-ink:#1d4a35; --accent-soft:#e8f1ec; --mark:#d9ecdf;
+  --radius:14px;
+  --sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+body[data-theme=forest]{--accent:#2f6b4f;--accent-ink:#1d4a35;--accent-soft:#e8f1ec;--mark:#d4eadb}
+body[data-theme=ocean]{--accent:#1f5f8b;--accent-ink:#163f5c;--accent-soft:#e6f0f7;--mark:#d3e6f3}
+body[data-theme=indigo]{--accent:#3f4aa8;--accent-ink:#2a3275;--accent-soft:#ebedf8;--mark:#dcdff5}
+body[data-theme=teal]{--accent:#167a78;--accent-ink:#0f5250;--accent-soft:#e3f3f2;--mark:#cdeceb}
+body[data-theme=amber]{--accent:#a3620a;--accent-ink:#6e4206;--accent-soft:#fbf1e1;--mark:#f6e2bf}
+body[data-theme=terracotta]{--accent:#b0532f;--accent-ink:#7a361c;--accent-soft:#f8ebe5;--mark:#f2d8cc}
+body[data-theme=slate]{--accent:#44546a;--accent-ink:#2c3746;--accent-soft:#eceff3;--mark:#dde3ea}
+body[data-theme=plum]{--accent:#7a3b6e;--accent-ink:#53264b;--accent-soft:#f4e9f2;--mark:#ead5e6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:860px;margin:0 auto;padding:10px 20px;display:flex;gap:14px;align-items:center;font-size:14px}
+.bar .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.bar .stat{color:var(--muted);white-space:nowrap}
+.bar .stat b{color:var(--ink);font-variant-numeric:tabular-nums}
+.prog{height:3px;background:var(--line)}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+/* hero */
+.hero{padding:44px 0 18px}
+.eyebrow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:4px 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink)}
+.chip.ghost{background:transparent;border:1px solid var(--line);color:var(--muted)}
+h1{font-size:34px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.h1en{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:19px;margin:0 0 16px}
+.intro{color:#353b42;max-width:680px}
+.intro .en{color:var(--muted);font-size:14.5px;margin-top:4px}
+.namebox{margin-top:22px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.namebox label{font-size:14px;color:var(--muted)}
+.namebox input{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:10px;min-width:260px;background:#fff}
+.toc{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.toc a{font-size:13px;color:var(--ink);text-decoration:none;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.toc a:hover{border-color:var(--accent)}
+.toc a.done{background:var(--accent-soft);border-color:transparent;color:var(--accent-ink)}
+/* section */
+section.sec{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;margin-top:22px}
+.sec-h{display:flex;gap:14px;align-items:flex-start}
+.num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+.sec-h h2{font-size:20px;margin:2px 0 0;line-height:1.3}
+.sec-h .en{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:15.5px;font-weight:400}
+.sec-h .mins{margin-left:auto;flex:none;font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.purpose{margin:12px 0 0 48px;font-size:14px;color:var(--accent-ink);background:var(--accent-soft);border-radius:10px;padding:8px 12px}
+.instr{margin:12px 0 4px 48px}
+.instr .en{color:var(--muted);font-size:14px}
+.body{margin-left:48px}
+@media (max-width:640px){.purpose,.instr,.body{margin-left:0}section.sec{padding:20px 16px}h1{font-size:27px}}
+mark.t{background:var(--mark);color:var(--accent-ink);padding:0 3px;border-radius:4px;font-weight:600}
+.serif{font-family:var(--serif);font-size:17px}
+/* question blocks */
+.q{border-top:1px solid var(--line);padding:16px 0}
+.q:first-child{border-top:none}
+.qn{font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{font:inherit;text-align:left;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default}
+.opt.right{background:var(--ok-soft);border-color:var(--ok);color:#124d31}
+.opt.wrong{background:var(--bad-soft);border-color:var(--bad);color:#7d241d}
+.fb{margin-top:10px;font-size:14.5px;border-radius:10px;padding:10px 13px;background:#f6f6f3;border-left:3px solid var(--muted)}
+.fb.ok{background:var(--ok-soft);border-left-color:var(--ok)}
+.fb.no{background:var(--bad-soft);border-left-color:var(--bad)}
+.fb .lab{font-weight:600}
+.btn{font:inherit;font-size:14px;font-weight:600;padding:8px 14px;border-radius:9px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+.btn:hover{background:var(--accent-ink)}
+.btn.sec2{background:#fff;color:var(--accent-ink)}
+.btn.sec2:hover{background:var(--accent-soft)}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+input.gap{font:inherit;font-family:var(--serif);font-size:17px;border:none;border-bottom:2px solid var(--accent);background:var(--accent-soft);padding:1px 8px;min-width:150px;border-radius:6px 6px 0 0;color:var(--ink)}
+input.gap:focus{outline:2px solid var(--accent);outline-offset:1px}
+input.gap.right{border-color:var(--ok);background:var(--ok-soft)}
+input.gap.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.hint{font-size:13.5px;color:var(--warn);margin-top:6px}
+textarea{font:inherit;font-family:var(--serif);font-size:16.5px;width:100%;min-height:84px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;resize:vertical;background:#fffefb;line-height:1.55}
+textarea:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.src{background:#faf9f5;border:1px dashed var(--line);border-radius:10px;padding:10px 13px}
+.src .lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.checks{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.ck{font-size:13px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.ck.y{background:var(--ok-soft);border-color:var(--ok);color:#124d31}
+.ck.n{background:var(--bad-soft);border-color:var(--bad);color:#7d241d}
+.model{margin-top:10px;background:var(--accent-soft);border-radius:10px;padding:11px 14px}
+.model .lbl{font-size:12px;font-weight:600;color:var(--accent-ink);text-transform:uppercase;letter-spacing:.05em}
+.self{margin-top:10px;font-size:14px;color:var(--muted)}
+.self .btn{padding:5px 11px;font-size:13px}
+.self .btn.on{box-shadow:0 0 0 3px var(--accent-soft)}
+/* cards */
+.cards{display:grid;gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fffefb}
+.card .w{font-size:21px;font-weight:700;color:var(--accent-ink)}
+.card .pos{font-size:13px;color:var(--muted);margin-left:8px}
+.card .ex{margin:8px 0 10px}
+.card .det{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:12px}
+.card.open .det{display:block}
+.card.open .flip{display:none}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:14.5px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0}
+@media (max-width:640px){.kv{grid-template-columns:1fr}.kv dt{margin-top:6px}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.pair div{font-size:14px;padding:7px 10px;border-radius:8px}
+.pair .x{background:var(--bad-soft);color:#7d241d}
+.pair .v{background:var(--ok-soft);color:#124d31}
+@media (max-width:640px){.pair{grid-template-columns:1fr}}
+/* match */
+.mrow{display:grid;grid-template-columns:minmax(140px,1fr) 2fr;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.mrow:first-child{border-top:none}
+.mrow select{font:inherit;font-size:14.5px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;width:100%}
+.mrow select.right{border-color:var(--ok);background:var(--ok-soft)}
+.mrow select.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.mrow .fix{grid-column:2;font-size:13.5px;color:var(--ok)}
+@media (max-width:640px){.mrow{grid-template-columns:1fr}.mrow .fix{grid-column:1}}
+/* essay prompt */
+.prompt{border-left:3px solid var(--accent);padding:6px 14px;margin:4px 0 14px;font-family:var(--serif);font-style:italic;color:#353b42}
+.para{font-family:var(--serif);font-size:17.5px;line-height:1.75;margin:0 0 12px}
+/* write */
+.wmeta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted);margin:8px 0}
+.wmeta b{color:var(--ink);font-variant-numeric:tabular-nums}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent-ink)}
+.timer.over{color:var(--bad)}
+.ichips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.ichip{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:#fff}
+.ichip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.cl label{display:flex;gap:8px;align-items:flex-start;font-size:14.5px;padding:3px 0}
+/* reflect */
+.rf{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.rf:first-child{border-top:none}
+.rf .lv{display:flex;gap:6px;flex-wrap:wrap}
+.rf .lv button{font:inherit;font-size:13px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.rf .lv button.on[data-l="0"]{background:var(--bad-soft);border-color:var(--bad)}
+.rf .lv button.on[data-l="1"]{background:#fdf3df;border-color:var(--warn)}
+.rf .lv button.on[data-l="2"]{background:var(--ok-soft);border-color:var(--ok)}
+@media (max-width:640px){.rf{grid-template-columns:1fr}}
+.sscore{margin-top:12px;font-size:14px;color:var(--muted);text-align:right}
+.sscore b{color:var(--ink)}
+/* report */
+section.sec.report{background:var(--accent-ink);color:#fff;border:none}
+.report .num{background:#fff;color:var(--accent-ink)}
+.report .sec-h .en,.report .instr .en{color:#cfd8d3}
+.report textarea{background:#fff;color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;min-height:220px}
+.report .btn{background:#fff;color:var(--accent-ink);border-color:#fff}
+.report .msg{font-size:14px;margin-left:6px}
+.foot{text-align:center;color:var(--muted);font-size:13px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="bar"><div class="bar-in">
+  <span class="t" id="barTitle"></span>
+  <span class="stat">⏱ <b id="clock">0:00</b></span>
+  <span class="stat">Điểm <b id="score">0/0</b></span>
+</div><div class="prog"><i id="prog"></i></div></div>
+<div class="wrap" id="app"></div>
+<script>
+const DATA = {"meta": {"topic_en": "Minimalism frames", "topic_vi": "Khung lập luận · Minimalism", "cycle": "A", "total_cycles": 2, "session": 1, "total_sessions": 4, "day": 1, "title_vi": "Nạp có chủ đích", "title_en": "Noticing & first retrieval", "theme": "slate", "intro_vi": "Hôm nay bạn làm quen với 8 khung lập luận nhóm A–B (đặt vấn đề, sự đánh đổi, mô tả thay đổi). Bạn sẽ thấy chúng trong bài, hiểu cách dùng và tự gọi lại ngay trong buổi.", "intro_en": "Meet 8 argument frames, see them in an essay, learn how they behave, and retrieve them straight away.", "items": [{"item": "devote … at the expense of", "pattern": "devot\\w*[^.]*?at the expense of", "vi": "dồn nguồn lực cho A, hy sinh B"}, {"item": "the case for … rests on", "pattern": "case (for|against)[^.]*?rests? on", "vi": "lập luận ủng hộ X dựa trên Y"}, {"item": "a sensible response to the demands of", "pattern": "sensible response to the demands of", "vi": "cách ứng phó hợp lý trước áp lực của…"}, {"item": "sideline", "pattern": "sidelin\\w*", "vi": "gạt ra bên lề, xem nhẹ"}, {"item": "a false choice", "pattern": "false (choice|dichotomy)", "vi": "lựa chọn giả (thực ra có thể có cả hai)"}, {"item": "reshape", "pattern": "reshap\\w*", "vi": "định hình lại"}, {"item": "drive", "pattern": "\\bdriv(e|es|ing|en)\\b|\\bdrove\\b", "vi": "thúc đẩy, là động lực chính"}, {"item": "face a shrinking pool of", "pattern": "shrinking pool of", "vi": "nguồn [lựa chọn] ngày càng thu hẹp"}], "review_items": []}, "sections": [{"id": "s1", "type": "pretest", "minutes": 3, "title_vi": "Bạn sẽ viết thế nào?", "title_en": "Try it first", "purpose_vi": "Tự viết trước bằng vốn hiện có giúp bạn thấy rõ khoảng cách giữa câu band 7 và câu band 8, nhờ đó nhớ khung lâu hơn.", "instructions_vi": "Viết nhanh mỗi ý bằng tiếng Anh, không tra từ, rồi bấm xem câu band 8 để so sánh.", "instructions_en": "Write each idea quickly, then reveal the band-8 version.", "prompts": [{"item": "devote … at the expense of", "vi": "Nhiều thành phố dồn ngân sách cho đường cao tốc nhưng lại bỏ bê giao thông công cộng.", "model": "Many cities [[devote]] their budgets to motorways [[at the expense of]] public transport.", "note_vi": "Một khung câu gói trọn cả hai vế 'dồn cho A' và 'làm thiệt B'. Không cần *but they ignore…*."}, {"item": "a false choice", "vi": "Bắt người ta chọn giữa tăng trưởng kinh tế và lối sống tối giản là một lựa chọn sai, vì có thể có cả hai.", "model": "Forcing people to choose between economic growth and a simpler lifestyle is [[a false choice]]; societies can pursue both.", "note_vi": "*a false choice* bác bỏ chính cách đặt vấn đề. Đây là vũ khí rất mạnh cho đề *To what extent* và *Discuss both views*."}, {"item": "face a shrinking pool of", "vi": "Người trẻ ở các thành phố lớn có ngày càng ít lựa chọn nhà ở vừa túi tiền.", "model": "Young people in major cities [[face a shrinking pool of]] affordable homes.", "note_vi": "*fewer and fewer* là cách nói band 6–7. *a shrinking pool of* vừa gọn vừa học thuật."}]}, {"id": "s2", "type": "model_text", "minutes": 5, "title_vi": "Đọc đoạn mẫu band 9", "title_en": "Notice the frames in context", "purpose_vi": "Gặp cả 8 khung trong một bài lập luận thật giúp bạn thấy mỗi khung làm nhiệm vụ gì trong bài: mở đoạn, nhượng bộ, phản biện hay kết luận.", "instructions_vi": "Đọc kỹ hai đoạn. Chú ý phần được tô màu và từ đứng trước hoặc sau nó. Sau đó trả lời câu hỏi.", "instructions_en": "Read carefully and notice the highlighted frames.", "question_en": "Some people believe that owning fewer possessions leads to a happier life. To what extent do you agree or disagree?", "paragraphs": ["[[The case for]] minimalism [[rests on]] a simple observation: beyond a certain point, additional possessions rarely make people happier. In many wealthy societies, households [[devote]] so much time to earning and spending that they do so [[at the expense of]] relationships, rest and health. Seen in this light, owning less is not an eccentric lifestyle but [[a sensible response to the demands of]] modern working life.", "Nevertheless, it would be simplistic to treat consumption as the enemy. Consumer spending [[drives]] economic growth and sustains millions of jobs, and the rise of second-hand platforms is already [[reshaping]] the retail industry. A wholesale shift towards minimalism could easily [[sideline]] the shop workers whose livelihoods depend on that spending. Moreover, many young adults, who already [[face a shrinking pool of]] affordable homes, embrace a pared-down lifestyle out of necessity rather than conviction. Framing the debate as happiness versus prosperity is therefore [[a false choice]]: societies can consume more thoughtfully without abandoning growth altogether."], "questions": [{"item": "devote … at the expense of", "q": "Trong đoạn 1, *at the expense of* nối điều gì với điều gì?", "options": ["what households spend time on (earning, spending) with what suffers (relationships, rest, health)", "two equally positive outcomes", "a problem with its solution"], "answer": 0, "explain_vi": "Khung *devote [time] to A at the expense of B*: A là thứ được dồn nguồn lực, B là thứ bị hy sinh. Đây là khung chuẩn cho mọi đề so sánh hai ưu tiên."}, {"item": "the case for … rests on", "q": "Sau *The case for minimalism*, động từ nào được dùng?", "options": ["rests on", "bases on", "relies in", "stands for"], "answer": 0, "explain_vi": "**rest on** là nội động từ, dùng ở thể chủ động. *base* phải dùng bị động (*is based on*), nên *bases on* sai. *relies in* sai giới từ."}, {"item": "a false choice", "q": "Tác giả gọi 'happiness versus prosperity' là *a false choice* vì…", "options": ["societies can achieve both at once", "prosperity matters more than happiness", "happiness cannot be measured"], "answer": 0, "explain_vi": "*a false choice* nghĩa là đề bài ép chọn A hoặc B, trong khi thực tế có thể có cả hai. Vế sau dấu hai chấm (*societies can consume more thoughtfully without abandoning growth*) chứng minh điều đó."}]}, {"id": "s3", "type": "profiles", "minutes": 8, "title_vi": "Thẻ khung: đoán trước, lật sau", "title_en": "Frame cards: guess, then reveal", "purpose_vi": "Ở band 8, biết một khung nghĩa là biết từ đi kèm, giới từ, register và những bẫy hay gặp, không chỉ biết nghĩa.", "instructions_vi": "Đọc câu ví dụ, đoán nghĩa trong đầu rồi mới bấm lật. Đọc kỹ phần bẫy cho người Việt.", "instructions_en": "Read the example, guess, then reveal. Study the trap for Vietnamese learners.", "cards": [{"item": "devote … at the expense of", "pos": "frame", "example": "Many governments [[devote]] vast sums to motorways [[at the expense of]] public transport.", "en_def": "to give time, money or attention to A in a way that makes B suffer", "vi": "dồn nguồn lực cho A và vì thế làm thiệt hại B", "collocations": ["devote time / resources / funds to sth", "devote a large share of the budget to sth", "at the expense of quality / public health / long-term growth"], "pattern": "devote + **nguồn lực** + **to** + N / V-ing + **at the expense of** + N / V-ing", "register": "Trang trọng. Rất hợp đoạn so sánh hai ưu tiên.", "connotation": "Phê phán: B bị hy sinh một cách đáng tiếc.", "pitfall_vi": "Sau *devote … to*, phải dùng **N hoặc V-ing**, vì *to* ở đây là giới từ. Người Việt hay viết *devote time to study*.", "wrong": "Students devote too much time to memorise vocabulary at the expense of speaking.", "right": "Students devote too much time to memorising vocabulary at the expense of speaking practice.", "contrast_vi": "*at the cost of* gần nghĩa, nhấn vào cái giá phải trả. *instead of* trung tính, không có ý 'bị tổn hại'.", "family": "devoted (adj); *at sb's expense* (chế giễu ai) là một nghĩa khác."}, {"item": "the case for … rests on", "pos": "frame", "example": "[[The case for]] a four-day week [[rests on]] evidence that well-rested employees are more productive.", "en_def": "the main argument supporting X depends on Y", "vi": "lập luận ủng hộ X dựa trên nền tảng Y", "collocations": ["the case for / against sth", "make a strong case for sth", "rests largely / primarily on", "rest on the assumption that…"], "pattern": "The case for/against + N / V-ing + **rests on** + N / the assumption that + clause", "register": "Học thuật, khách quan", "connotation": "Trung tính. Rất hợp làm câu mở đoạn trình bày quan điểm.", "pitfall_vi": "Dùng *rest on*, không dùng *base on*, vì *base* phải ở thể bị động (*is based on*). *The case* là số ít, nên động từ là *rests*.", "wrong": "The case for remote work bases on lower commuting costs.", "right": "The case for remote work rests on lower commuting costs.", "contrast_vi": "*The push for* mang giọng báo chí, chỉ việc vận động. *The case for* là lập luận lý tính, đúng giọng Task 2.", "family": "a compelling / weak case; *make the case that…*"}, {"item": "a sensible response to the demands of", "pos": "frame", "example": "For many families, downsizing is [[a sensible response to the demands of]] rising living costs.", "en_def": "a reasonable, practical reaction to the pressures created by sth", "vi": "một cách ứng phó hợp lý trước áp lực / đòi hỏi của…", "collocations": ["a sensible / pragmatic / measured response to", "the demands of modern life / an ageing population / the job market"], "pattern": "be / seem + **a sensible response to the demands of** + N", "register": "Trang trọng nhưng ôn hòa", "connotation": "Khen có chừng mực. Rất hợp đoạn nhượng bộ (*While X may be a sensible response to…, …*).", "pitfall_vi": "Hai lỗi hay gặp: nhầm *sensible* (hợp lý) với *sensitive* (nhạy cảm), và viết *response for*. Giới từ đúng là **to**. *demands* luôn ở dạng số nhiều trong cụm này.", "wrong": "Working from home is a sensitive answer for the demand of city life.", "right": "Working from home is a sensible response to the demands of city life.", "contrast_vi": "*a reasonable response* trung tính hơn. *a knee-jerk response* là phản ứng vội vàng, mang nghĩa tiêu cực.", "family": "sensibly (adv)"}, {"item": "sideline", "pos": "v", "ipa": "/ˈsaɪdlaɪn/", "example": "Exam-driven curricula often [[sideline]] arts education.", "en_def": "to treat sth or sb as less important; to push them to the edge", "vi": "gạt ra bên lề, xem nhẹ vai trò", "collocations": ["sideline arts education / preventive care", "be sidelined in favour of sth", "increasingly sidelined"], "pattern": "sideline + N · **be sidelined (in favour of …)**, dạng bị động rất phổ biến", "register": "Trung tính đến trang trọng", "connotation": "Phê phán nhẹ: thứ bị gạt đi lẽ ra là quan trọng.", "pitfall_vi": "Không thêm *out / away*. *sideline* là xem nhẹ chứ không phải xóa bỏ: thứ bị *sideline* vẫn còn tồn tại.", "wrong": "The government sidelined out environmental concerns.", "right": "Environmental concerns were sidelined in favour of economic growth.", "contrast_vi": "*ignore* là phớt lờ hoàn toàn. *neglect* là bỏ bê, không chăm sóc. *sideline* là vẫn còn nhưng bị đẩy xuống hàng thứ yếu.", "family": "*on the sidelines* = đứng ngoài cuộc"}, {"item": "a false choice", "pos": "frame", "example": "Choosing between economic growth and clean air is [[a false choice]].", "en_def": "a situation presented as having only two options when both (or others) are possible", "vi": "lựa chọn giả: bị ép chọn một trong hai, trong khi có thể có cả hai", "collocations": ["present / pose a false choice between A and B", "a false dichotomy", "This is a false choice."], "pattern": "Choosing between A and B **is a false choice** · present **a false choice between** A and B", "register": "Học thuật, giọng phản biện", "connotation": "Bác bỏ cách đặt vấn đề. Rất mạnh trong đề *To what extent* và *Discuss both views*.", "pitfall_vi": "Chủ ngữ phải là **sự lựa chọn hoặc cách đặt vấn đề**, không phải một trong hai vế. Viết *Economic growth is a false choice* là sai.", "wrong": "Economic growth is a false choice.", "right": "Forcing people to choose between economic growth and clean air is a false choice.", "contrast_vi": "*a false dichotomy* đồng nghĩa và học thuật hơn. *a dilemma* là thế khó thật sự, khi phải chọn và cả hai đều có cái giá.", "family": ""}, {"item": "reshape", "pos": "v", "ipa": "/ˌriːˈʃeɪp/", "example": "Streaming services have [[reshaped]] how audiences consume music.", "en_def": "to change the structure or nature of sth significantly", "vi": "định hình lại, thay đổi cấu trúc hoặc cách vận hành", "collocations": ["reshape an industry / urban mobility / daily life", "fundamentally / profoundly reshape", "reshape how / the way people …"], "pattern": "reshape + N · reshape **how** + S + V", "register": "Trang trọng", "connotation": "Trung tính. Mạnh và cụ thể hơn *change*.", "pitfall_vi": "Không dùng cho thay đổi nhỏ (*reshape the price* là sai). Không viết *reshape sb to do sth*, mà dùng *reshape how S V*.", "wrong": "Smartphones reshape people to read news online.", "right": "Smartphones have reshaped how people read the news.", "contrast_vi": "*transform* mạnh hơn, đổi hẳn bản chất. *alter* trung tính. *reshape* nhấn vào cấu trúc và cách vận hành.", "family": "reshaping (n)"}, {"item": "drive", "pos": "v", "example": "Investment in research [[drives]] innovation.", "en_def": "to be the main force that causes sth to happen or increase", "vi": "thúc đẩy, là động lực chính tạo ra…", "collocations": ["drive growth / innovation / demand / productivity / change", "drive up prices / costs", "be driven by"], "pattern": "drive + N · **drive up** + giá / chi phí · be driven by + N", "register": "Trung tính đến trang trọng", "connotation": "Trung tính: có thể tốt (*drive growth*) hoặc xấu (*drive up costs*).", "pitfall_vi": "Lưu ý về bảng gốc: *drive job security* **không tự nhiên**. *job security* là một trạng thái, không phải thứ được 'đẩy lên'; hãy dùng *ensure / improve job security*. Với giá cả, *drive up housing costs* tự nhiên hơn *drive rising housing costs*.", "wrong": "Automation drives job security.", "right": "Automation drives productivity but threatens job security.", "contrast_vi": "*boost* nhấn vào kết quả tăng lên. *drive* nhấn vào vai trò động lực, tức nguyên nhân. *fuel* gần nghĩa, hay dùng cho xu hướng xấu (*fuel inflation*).", "family": "driver (n): *a key driver of growth*"}, {"item": "face a shrinking pool of", "pos": "frame", "example": "Rural hospitals [[face a shrinking pool of]] qualified doctors.", "en_def": "to have fewer and fewer available options or candidates", "vi": "đối mặt với nguồn [lựa chọn / ứng viên] ngày càng thu hẹp", "collocations": ["a shrinking pool of talent / applicants / affordable homes", "a pool of qualified candidates", "a dwindling pool of"], "pattern": "face a shrinking pool of + **N số nhiều / không đếm được**", "register": "Trang trọng. Rất hợp đề việc làm, nhà ở, giáo dục.", "connotation": "Tiêu cực nhẹ, mô tả một xu hướng.", "pitfall_vi": "Sau *of* phải là danh từ số nhiều hoặc không đếm được (*jobs, talent*). *pool* là số ít nên đi với *a*.", "wrong": "Graduates face a shrinking pool of job.", "right": "Graduates face a shrinking pool of entry-level jobs.", "contrast_vi": "*fewer and fewer* là cách nói band 6–7. *a dwindling supply of* hay dùng cho hàng hóa, tài nguyên.", "family": "talent pool (n)"}]}, {"id": "s4", "type": "match", "minutes": 3, "title_vi": "Nối khung với định nghĩa", "title_en": "Match frames and definitions", "purpose_vi": "Lần truy xuất đầu tiên: gắn hình thức của khung với nghĩa bằng định nghĩa tiếng Anh.", "instructions_vi": "Chọn định nghĩa phù hợp cho từng khung, rồi bấm Kiểm tra. Cố gắng không kéo lên xem lại thẻ.", "instructions_en": "Choose the right definition, then check.", "left_label": "Frame", "right_label": "Definition", "pairs": [{"item": "devote … at the expense of", "left": "devote … at the expense of", "right": "to focus resources on one thing so that another suffers"}, {"item": "the case for … rests on", "left": "the case for … rests on", "right": "the main argument in favour depends on this"}, {"item": "a sensible response to the demands of", "left": "a sensible response to the demands of", "right": "a reasonable reaction to pressures"}, {"item": "sideline", "left": "sideline", "right": "to push something into a less important position"}, {"item": "a false choice", "left": "a false choice", "right": "an either-or that is not really necessary"}, {"item": "reshape", "left": "reshape", "right": "to change the structure or nature of something"}, {"item": "drive", "left": "drive", "right": "to be the main force behind something"}, {"item": "face a shrinking pool of", "left": "face a shrinking pool of", "right": "to have fewer and fewer options available"}]}, {"id": "s5", "type": "mcq", "minutes": 4, "title_vi": "Chọn từ đi kèm đúng", "title_en": "Choose the natural collocation", "purpose_vi": "Ở band 8, lỗi thường nằm ở giới từ và từ đi kèm chứ không nằm ở nghĩa.", "instructions_vi": "Chọn phương án tự nhiên nhất. Đọc kỹ phần giải thích sau mỗi câu.", "instructions_en": "Choose the most natural option.", "questions": [{"item": "devote … at the expense of", "q": "Schools that devote most lesson time ___ exam preparation risk neglecting creativity.", "options": ["to", "for", "on", "in"], "answer": 0, "explain_vi": "Khung cố định là **devote sth to sth**. *spend time on* thì đi với *on*, nên người học hay nhầm hai khung này."}, {"item": "the case for … rests on", "q": "The case for a sugar tax ___ the link between sugary drinks and obesity.", "options": ["rests on", "bases on", "relies in", "stands for"], "answer": 0, "explain_vi": "**rest on** là chủ động. *base* phải ở thể bị động (*is based on*). *stand for* nghĩa là 'viết tắt của' hoặc 'đại diện cho'."}, {"item": "a sensible response to the demands of", "q": "Flexible working hours are a sensible response ___ of modern family life.", "options": ["to the demands", "for the demands", "to the demand", "with the demands"], "answer": 0, "explain_vi": "Giới từ **to** và danh từ số nhiều **demands**, vì 'những đòi hỏi, áp lực' thường không chỉ có một."}, {"item": "sideline", "q": "In many schools, physical education has been ___ in favour of core academic subjects.", "options": ["sidelined", "sidelined out", "sided", "lined aside"], "answer": 0, "explain_vi": "**be sidelined in favour of sth** là cách dùng bị động rất tự nhiên. Không thêm *out*."}, {"item": "a false choice", "q": "Which subject fits best: '___ is a false choice.'", "options": ["Choosing between career success and family life", "Career success", "Family life", "A good career"], "answer": 0, "explain_vi": "Chủ ngữ phải là **sự lựa chọn giữa hai vế**, không phải một vế đơn lẻ."}, {"item": "reshape", "q": "Online learning has ___ universities deliver their courses.", "options": ["reshaped how", "reshaped that", "reshaped to", "reshaped about"], "answer": 0, "explain_vi": "**reshape how S V**. *reshape that / to / about* không tồn tại."}, {"item": "drive", "q": "Demand from overseas investors has ___ housing prices in the capital.", "options": ["driven up", "driven", "driven to", "driven on"], "answer": 0, "explain_vi": "Với giá cả, dùng cụm động từ **drive up**. *drive prices* không có *up* nghe cụt. *drive growth / demand* thì không cần *up*."}, {"item": "face a shrinking pool of", "q": "Employers in the tech sector face a shrinking pool of ___.", "options": ["skilled applicants", "skilled applicant", "skill applicant", "applicants skilled"], "answer": 0, "explain_vi": "Sau *pool of* là danh từ **số nhiều**: *applicants*. *skilled* (tính từ) đứng trước danh từ."}]}, {"id": "s6", "type": "gap", "minutes": 5, "title_vi": "Điền phần còn thiếu (có gợi ý)", "title_en": "Gap-fill with first-letter hints", "purpose_vi": "Tự gõ ra phần cố định của khung giúp bạn nhớ đúng hình thức, nhất là giới từ và số ít hay số nhiều.", "instructions_vi": "Gõ đúng phần còn thiếu của khung rồi nhấn Enter. Chỉ bấm Gợi ý khi thật sự bí.", "instructions_en": "Type the missing part of the frame and press Enter.", "questions": [{"item": "devote … at the expense of", "text": "Developing countries sometimes devote scarce resources to prestige projects ___ basic healthcare.", "answers": ["at the expense of"], "hint": "a_ t__ e______ o_", "explain_vi": "**at the expense of** + thứ bị hy sinh (*basic healthcare*)."}, {"item": "the case for … rests on", "text": "The case for banning cars from city centres ___ on evidence that air quality improves quickly.", "answers": ["rests"], "hint": "r____ (chia động từ!)", "explain_vi": "*The case* là số ít nên dùng **rests**."}, {"item": "a sensible response to the demands of", "text": "Building smaller homes may be a sensible response to the ___ of rapid urbanisation.", "answers": ["demands"], "hint": "d______ (số nhiều)", "explain_vi": "**the demands of** + N, luôn ở dạng số nhiều."}, {"item": "sideline", "text": "Vocational training has long been ___ by policymakers who equate success with a university degree.", "answers": ["sidelined"], "hint": "s________", "explain_vi": "Bị động: **has been sidelined by**."}, {"item": "a false choice", "text": "Pitting public health against economic recovery presents a ___ choice.", "answers": ["false"], "hint": "f____", "explain_vi": "**present a false choice**: *pitting A against B* chính là cách tạo ra lựa chọn giả."}, {"item": "reshape", "text": "Ride-sharing apps have ___ urban mobility in less than a decade.", "answers": ["reshaped"], "hint": "r_______", "explain_vi": "**reshape urban mobility**: thay đổi cách cả thành phố di chuyển."}, {"item": "drive", "text": "Cheap credit can ___ consumer demand, at least in the short term.", "answers": ["drive"], "hint": "d____", "explain_vi": "**drive demand**. Sau *can* là động từ nguyên mẫu."}, {"item": "face a shrinking pool of", "text": "As fewer students choose teaching, schools face a shrinking ___ of qualified staff.", "answers": ["pool"], "hint": "p___", "explain_vi": "**a shrinking pool of qualified staff**. *staff* là danh từ tập hợp nên dùng được ở đây."}]}, {"id": "s7", "type": "reflect", "minutes": 1, "title_vi": "Tự đánh giá", "title_en": "Self-rating", "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.", "instructions_vi": "Chọn mức độ trung thực cho từng khung.", "instructions_en": "Rate each frame honestly."}]};
+(function(){
+"use strict";
+const M = DATA.meta, $app = document.getElementById("app");
+const KEY = "v8:" + M.topic_en + ":" + (M.cycle||"A") + ":" + M.session;
+let S = {name:"", rec:{}, elapsed:0};
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e) {}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} }
+document.body.dataset.theme = M.theme || "forest";
+
+/* ---------- helpers ---------- */
+function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function fmt(s){
+  return esc(s)
+    .replace(/\[\[(.+?)\]\]/g, '<mark class="t">$1</mark>')
+    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+    .replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<i>$2</i>");
+}
+function el(tag, attrs, html){
+  const e = document.createElement(tag);
+  if (attrs) for (const k in attrs){ if (k === "class") e.className = attrs[k]; else e.setAttribute(k, attrs[k]); }
+  if (html != null) e.innerHTML = html;
+  return e;
+}
+function shuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function norm(s){ return String(s||"").toLowerCase().replace(/[’‘`]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g," ").replace(/^[\s"']+|[\s.,;:!?"']+$/g,"").trim(); }
+function words(s){ const m = String(s||"").trim().match(/[A-Za-zÀ-ỹ0-9'’-]+/g); return m ? m.length : 0; }
+function rx(p){ try { return new RegExp(p, "i"); } catch(e) { return null; } }
+function bi(vi, en){ return (vi ? "<div>" + fmt(vi) + "</div>" : "") + (en ? '<div class="en">' + fmt(en) + "</div>" : ""); }
+const ALL_ITEMS = (M.items||[]).concat(M.review_items||[]);
+
+/* ---------- scoring ---------- */
+const OBJ = new Set(["match","mcq","gap","judge","model_text"]);
+let totalObj = 0;
+function rec(id, data){ S.rec[id] = Object.assign(S.rec[id] || {}, data); save(); refresh(); }
+function refresh(){
+  let done = 0, ok = 0;
+  for (const id in S.rec){ const r = S.rec[id]; if (r.obj && r.done){ done++; if (r.ok) ok++; } }
+  document.getElementById("score").textContent = ok + "/" + totalObj;
+  document.getElementById("prog").style.width = (totalObj ? Math.round(done / totalObj * 100) : 0) + "%";
+  document.querySelectorAll("[data-sscore]").forEach(n => {
+    const sid = n.dataset.sscore; let d = 0, o = 0, t = +n.dataset.total;
+    for (const id in S.rec){ if (id.indexOf(sid + ":") === 0 && S.rec[id].obj && S.rec[id].done){ d++; if (S.rec[id].ok) o++; } }
+    n.innerHTML = "Phần này · This part: <b>" + o + "/" + t + "</b>";
+    const a = document.querySelector('.toc a[href="#' + sid + '"]'); if (a) a.classList.toggle("done", d === t && t > 0);
+  });
+}
+
+/* ---------- clock ---------- */
+const clock = document.getElementById("clock");
+setInterval(() => { S.elapsed = (S.elapsed||0) + 1; const m = Math.floor(S.elapsed / 60), s = S.elapsed % 60; clock.textContent = m + ":" + String(s).padStart(2,"0"); if (S.elapsed % 10 === 0) save(); }, 1000);
+
+/* ---------- hero ---------- */
+document.title = M.topic_en + " · Buổi " + M.session + " · " + M.title_en;
+document.getElementById("barTitle").textContent = M.topic_vi + " · Buổi " + M.session + "/" + M.total_sessions;
+const totalMin = DATA.sections.reduce((a, s) => a + (+s.minutes || 0), 0);
+const hero = el("header", {class:"hero"});
+hero.innerHTML =
+  '<div class="eyebrow"><span class="chip">IELTS Writing Task 2 · Band 8+</span>' +
+  '<span class="chip">' + esc(M.topic_vi) + " · " + esc(M.topic_en) + "</span>" +
+  '<span class="chip ghost">Buổi ' + M.session + "/" + M.total_sessions + " · Ngày " + M.day + "</span>" +
+  '<span class="chip ghost">≈ ' + totalMin + " phút</span></div>" +
+  "<h1>" + fmt(M.title_vi) + '</h1><p class="h1en">' + fmt(M.title_en) + "</p>" +
+  '<div class="intro">' + fmt(M.intro_vi) + '<div class="en">' + fmt(M.intro_en || "") + "</div></div>" +
+  '<div class="namebox"><label for="nm">Tên học viên · Your name</label><input id="nm" placeholder="Nhập tên để gửi bài cho thầy"></div>';
+$app.appendChild(hero);
+const nm = hero.querySelector("#nm"); nm.value = S.name || ""; nm.addEventListener("input", () => { S.name = nm.value; save(); });
+const toc = el("nav", {class:"toc"}); hero.appendChild(toc);
+
+/* ---------- section renderers ---------- */
+const R = {};
+
+R.pretest = function(sec, body){
+  sec.prompts.forEach((p, i) => {
+    const id = sec.id + ":" + i, r = S.rec[id] || {};
+    const q = el("div", {class:"q"});
+    q.innerHTML = '<div class="qn">Ý ' + (i+1) + '</div><div class="src"><div class="lbl">Ý tiếng Việt</div>' + fmt(p.vi) + "</div>";
+    const ta = el("textarea", {placeholder:"Viết câu tiếng Anh của bạn trước… · Write your own version first"}); ta.value = r.text || "";
+    ta.addEventListener("input", () => rec(id, {text: ta.value, item: p.item, kind: "pretest", src: p.vi}));
+    const row = el("div", {class:"row"}), b = el("button", {class:"btn sec2", type:"button"}, "Xem câu band 8 · Reveal");
+    const out = el("div");
+    function show(){ out.innerHTML = '<div class="model"><div class="lbl">Band 8</div><div class="serif">' + fmt(p.model) + "</div>" + (p.note_vi ? '<div style="margin-top:6px;font-size:14.5px">' + fmt(p.note_vi) + "</div>" : "") + "</div>"; b.disabled = true; }
+    b.onclick = () => { rec(id, {text: ta.value, item: p.item, kind: "pretest", src: p.vi, shown: true}); show(); };
+    if (r.shown) show();
+    row.appendChild(b); q.append(ta, row, out); body.appendChild(q);
+  });
+};
+
+function mcqBlock(sec, qq, i, body, label, n){
+  const id = sec.id + ":" + i, r = S.rec[id];
+  totalObj++;
+  const q = el("div", {class:"q"});
+  q.innerHTML = '<div class="qn">' + (label || "Câu") + " " + ((n != null ? n : i) + 1) + '</div><div class="serif">' + fmt(qq.q) + "</div>";
+  const opts = el("div", {class:"opts"}), fb = el("div");
+  const order = shuffle(qq.options.map((o, k) => k));
+  const btns = order.map(k => { const b = el("button", {class:"opt", type:"button"}, fmt(qq.options[k])); b.dataset.k = k; opts.appendChild(b); return b; });
+  function apply(k){
+    btns.forEach(b => { b.disabled = true; const kk = +b.dataset.k; if (kk === qq.answer) b.classList.add("right"); else if (kk === k) b.classList.add("wrong"); });
+    const ok = k === qq.answer;
+    fb.innerHTML = '<div class="fb ' + (ok ? "ok" : "no") + '"><span class="lab">' + (ok ? "Chính xác ✓ " : "Chưa đúng ✗ ") + "</span>" + fmt(qq.explain_vi || "") + "</div>";
+  }
+  btns.forEach(b => b.onclick = () => { const k = +b.dataset.k; rec(id, {obj:true, done:true, ok: k === qq.answer, item: qq.item, choice: k}); apply(k); });
+  if (r && r.done) apply(r.choice);
+  q.append(opts, fb); body.appendChild(q);
+}
+R.mcq = function(sec, body){ sec._qs.forEach(({q, i}, n) => mcqBlock(sec, q, i, body, null, n)); };
+
+R.model_text = function(sec, body){
+  if (sec.question_en) body.appendChild(el("div", {class:"prompt"}, fmt(sec.question_en)));
+  sec.paragraphs.forEach(p => body.appendChild(el("p", {class:"para"}, fmt(p))));
+  (sec.questions || []).forEach((qq, i) => mcqBlock(sec, qq, i, body, "Câu hỏi chú ý"));
+};
+
+R.profiles = function(sec, body){
+  const wrap = el("div", {class:"cards"});
+  sec.cards.forEach((c, i) => {
+    const id = sec.id + ":" + i, r = S.rec[id] || {};
+    const d = el("div", {class:"card" + (r.open ? " open" : "")});
+    const kv = [
+      ["Nghĩa · Meaning", "<b>" + fmt(c.vi) + "</b><br><span style='color:var(--muted)'>" + fmt(c.en_def) + "</span>"],
+      ["Collocations", (c.collocations||[]).map(fmt).join(" · ")],
+      ["Khung ngữ pháp", fmt(c.pattern)],
+      ["Register", fmt(c.register)],
+      ["Sắc thái", fmt(c.connotation)],
+      ["Phân biệt", fmt(c.contrast_vi)],
+      ["Họ từ", fmt(c.family)]
+    ].filter(x => x[1]).map(x => "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>").join("");
+    d.innerHTML = '<div><span class="w">' + esc(c.item) + '</span><span class="pos">' + esc(c.pos||"") + " " + esc(c.ipa||"") + "</span></div>" +
+      '<div class="ex serif">' + fmt(c.example) + "</div>" +
+      '<div class="flip row"><span style="font-size:14px;color:var(--muted)">Đoán nghĩa trong đầu trước khi lật · Guess first.</span></div>' +
+      '<div class="det"><dl class="kv">' + kv + "</dl>" +
+      (c.pitfall_vi ? '<div style="margin-top:12px;font-size:14.5px"><b>⚠ Bẫy cho người Việt:</b> ' + fmt(c.pitfall_vi) + "</div>" : "") +
+      (c.wrong ? '<div class="pair"><div class="x">✗ ' + fmt(c.wrong) + '</div><div class="v">✓ ' + fmt(c.right) + "</div></div>" : "") + "</div>";
+    const b = el("button", {class:"btn sec2", type:"button"}, "Lật thẻ · Reveal");
+    b.onclick = () => { d.classList.add("open"); rec(id, {open:true}); };
+    d.querySelector(".flip").prepend(b);
+    wrap.appendChild(d);
+  });
+  body.appendChild(wrap);
+};
+
+R.structures = function(sec, body){
+  const wrap = el("div", {class:"cards"});
+  sec.cards.forEach(c => {
+    wrap.appendChild(el("div", {class:"card open"},
+      '<div><span class="w" style="font-size:18px">' + fmt(c.name_vi) + '</span><span class="pos">' + fmt(c.name_en) + "</span></div>" +
+      '<div style="margin-top:8px;font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--accent-soft);padding:6px 10px;border-radius:8px;display:inline-block">' + fmt(c.form) + "</div>" +
+      '<div style="margin-top:8px;font-size:14.5px">' + fmt(c.function_vi) + "</div>" +
+      '<div class="ex serif" style="margin-top:8px">' + fmt(c.example) + "</div>" +
+      (c.pitfall_vi ? '<div style="font-size:14px;color:var(--bad)">⚠ ' + fmt(c.pitfall_vi) + "</div>" : "")));
+  });
+  body.appendChild(wrap);
+};
+
+R.match = function(sec, body){
+  const rights = shuffle(sec.pairs.map(p => p.right));
+  const head = el("div", {class:"mrow", style:"font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em"}, "<div>" + esc(sec.left_label||"") + "</div><div>" + esc(sec.right_label||"") + "</div>");
+  body.appendChild(head);
+  const rows = sec.pairs.map((p, i) => {
+    totalObj++;
+    const row = el("div", {class:"mrow"});
+    row.innerHTML = "<div><b>" + fmt(p.left) + "</b></div>";
+    const s = el("select"); s.innerHTML = '<option value="">— chọn · choose —</option>' + rights.map(r => '<option value="' + esc(r) + '">' + esc(r) + "</option>").join("");
+    row.appendChild(s); body.appendChild(row);
+    return {p, s, row, id: sec.id + ":" + i};
+  });
+  const bar = el("div", {class:"row"}), b = el("button", {class:"btn", type:"button"}, "Kiểm tra · Check");
+  bar.appendChild(b); body.appendChild(bar);
+  function apply(vals){
+    rows.forEach((x, i) => {
+      x.s.value = vals[i] || ""; x.s.disabled = true;
+      const ok = vals[i] === x.p.right; x.s.classList.add(ok ? "right" : "wrong");
+      if (!ok) x.row.appendChild(el("div", {class:"fix"}, "✓ " + fmt(x.p.right)));
+    });
+    b.disabled = true;
+  }
+  b.onclick = () => {
+    const vals = rows.map(x => x.s.value);
+    rows.forEach((x, i) => rec(x.id, {obj:true, done:true, ok: vals[i] === x.p.right, item: x.p.item, val: vals[i]}));
+    apply(vals);
+  };
+  if (rows.every(x => S.rec[x.id] && S.rec[x.id].done)) apply(rows.map(x => S.rec[x.id].val));
+};
+
+R.gap = function(sec, body){
+  if (sec.bank){ const items = shuffle(sec.questions.map(q => q.answers[0])); body.appendChild(el("div", {class:"checks"}, items.map(w => '<span class="ck">' + esc(w) + "</span>").join(""))); }
+  sec._qs.forEach(({q: qq, i}, n) => {
+    const id = sec.id + ":" + i, r = S.rec[id];
+    totalObj++;
+    const q = el("div", {class:"q"});
+    const parts = String(qq.text).split("___");
+    q.innerHTML = '<div class="qn">Câu ' + (n+1) + '</div><div class="serif">' + fmt(parts[0]) + '<input class="gap" autocomplete="off" spellcheck="false">' + fmt(parts.slice(1).join("___")) + "</div>";
+    const inp = q.querySelector("input"), row = el("div", {class:"row"}), fb = el("div");
+    const b = el("button", {class:"btn", type:"button"}, "Kiểm tra · Check");
+    row.appendChild(b);
+    let usedHint = false, hb = null;
+    if (qq.hint){ hb = el("button", {class:"btn sec2", type:"button"}, "Gợi ý · Hint"); row.appendChild(hb);
+      hb.onclick = () => { usedHint = true; hb.disabled = true; q.appendChild(el("div", {class:"hint"}, "💡 " + fmt(qq.hint))); }; }
+    function apply(val){
+      const ok = qq.answers.some(a => norm(a) === norm(val));
+      inp.value = val; inp.disabled = true; inp.classList.add(ok ? "right" : "wrong"); b.disabled = true; if (hb) hb.disabled = true;
+      fb.innerHTML = '<div class="fb ' + (ok ? "ok" : "no") + '"><span class="lab">' + (ok ? "Chính xác ✓ " : "Đáp án: " + esc(qq.answers.join(" / ")) + " · ") + "</span>" + fmt(qq.explain_vi || "") + "</div>";
+      return ok;
+    }
+    function check(){ if (!inp.value.trim()) { inp.focus(); return; } const ok = apply(inp.value); rec(id, {obj:true, done:true, ok, item: qq.item, val: inp.value, hint: usedHint}); }
+    b.onclick = check; inp.addEventListener("keydown", e => { if (e.key === "Enter") check(); });
+    if (r && r.done) apply(r.val);
+    q.append(row, fb); body.appendChild(q);
+  });
+};
+
+R.judge = function(sec, body){
+  sec._qs.forEach(({q: qq, i}, n) => {
+    const id = sec.id + ":" + i, r = S.rec[id];
+    totalObj++;
+    const q = el("div", {class:"q"});
+    q.innerHTML = '<div class="qn">Câu ' + (n+1) + '</div><div class="serif">' + fmt(qq.sentence) + "</div>";
+    const opts = el("div", {class:"row"}), fb = el("div");
+    const yes = el("button", {class:"opt", type:"button"}, "✓ Tự nhiên · Natural"), no = el("button", {class:"opt", type:"button"}, "✗ Không tự nhiên · Unnatural");
+    opts.append(yes, no);
+    function apply(v){
+      const ok = v === qq.natural; yes.disabled = no.disabled = true;
+      (qq.natural ? yes : no).classList.add("right"); if (!ok) (v ? yes : no).classList.add("wrong");
+      fb.innerHTML = '<div class="fb ' + (ok ? "ok" : "no") + '"><span class="lab">' + (ok ? "Chính xác ✓ " : "Chưa đúng ✗ ") + "</span>" +
+        (!qq.natural && qq.fix ? '<div class="serif" style="margin:4px 0">✓ ' + fmt(qq.fix) + "</div>" : "") + fmt(qq.explain_vi || "") + "</div>";
+    }
+    yes.onclick = () => { rec(id, {obj:true, done:true, ok: qq.natural === true, item: qq.item, val: true}); apply(true); };
+    no.onclick = () => { rec(id, {obj:true, done:true, ok: qq.natural === false, item: qq.item, val: false}); apply(false); };
+    if (r && r.done) apply(r.val);
+    q.append(opts, fb); body.appendChild(q);
+  });
+};
+
+R.rewrite = function(sec, body){
+  sec._qs.forEach(({q: qq, i}, n) => {
+    const id = sec.id + ":" + i, r = S.rec[id] || {};
+    const q = el("div", {class:"q"});
+    q.innerHTML = '<div class="qn">Câu ' + (n+1) + '</div><div class="src"><div class="lbl">Câu gốc / Ý gốc</div><div class="serif">' + fmt(qq.source) + "</div></div>" +
+      '<div style="margin:8px 0;font-size:14.5px">👉 ' + fmt(qq.task_vi) + "</div>";
+    const ta = el("textarea", {placeholder:"Viết câu của bạn · Your sentence"}); ta.value = r.text || "";
+    ta.addEventListener("input", () => rec(id, {text: ta.value, item: qq.item, kind: "rewrite", src: qq.source}));
+    const row = el("div", {class:"row"}), b = el("button", {class:"btn", type:"button"}, "Kiểm tra & xem mẫu · Check");
+    row.appendChild(b);
+    const out = el("div");
+    function show(text, self){
+      const res = (qq.must_use||[]).map(m => { const re = rx(m.pattern); return {label: m.label, ok: !!(re && re.test(text))}; });
+      out.innerHTML = '<div class="checks">' + res.map(x => '<span class="ck ' + (x.ok ? "y" : "n") + '">' + (x.ok ? "✓ " : "✗ ") + esc(x.label) + "</span>").join("") + "</div>" +
+        '<div class="model"><div class="lbl">Câu mẫu · Model' + ((qq.models||[]).length > 1 ? "s" : "") + "</div>" + (qq.models||[]).map(m => '<div class="serif">• ' + fmt(m) + "</div>").join("") +
+        (qq.explain_vi ? '<div style="margin-top:6px;font-size:14.5px">' + fmt(qq.explain_vi) + "</div>" : "") + "</div>" +
+        '<div class="self">Tự đánh giá câu của bạn · Self-check: </div>';
+      const sd = out.querySelector(".self");
+      const good = el("button", {class:"btn sec2", type:"button"}, "Đạt"), bad = el("button", {class:"btn sec2", type:"button"}, "Chưa đạt");
+      function mark(v){ good.classList.toggle("on", v === "ok"); bad.classList.toggle("on", v === "no"); good.style.background = v === "ok" ? "var(--ok-soft)" : ""; bad.style.background = v === "no" ? "var(--bad-soft)" : ""; }
+      good.onclick = () => { rec(id, {self: "ok"}); mark("ok"); }; bad.onclick = () => { rec(id, {self: "no"}); mark("no"); };
+      sd.append(" ", good, " ", bad); if (self) mark(self);
+      return res;
+    }
+    b.onclick = () => { if (!ta.value.trim()) { ta.focus(); return; } const res = show(ta.value, (S.rec[id]||{}).self); rec(id, {text: ta.value, item: qq.item, kind: "rewrite", src: qq.source, checked: true, checks: res}); };
+    if (r.checked) show(r.text || "", r.self);
+    q.append(ta, row, out); body.appendChild(q);
+  });
+};
+
+R.write = function(sec, body){
+  const id = sec.id + ":0", r = S.rec[id] || {};
+  body.appendChild(el("div", {class:"prompt"}, fmt(sec.task_en)));
+  if (sec.task_vi) body.appendChild(el("div", {style:"font-size:14.5px;margin-bottom:8px"}, fmt(sec.task_vi)));
+  const meta = el("div", {class:"wmeta"});
+  meta.innerHTML = "Số từ · Words: <b class='wc'>0</b> / " + sec.word_min + "–" + sec.word_max +
+    " &nbsp;·&nbsp; Từ đích đã dùng · Items used: <b class='ic'>0</b> / tối thiểu " + (sec.target_min||0) +
+    (sec.timer_minutes ? " &nbsp;·&nbsp; <span class='timer'>" + sec.timer_minutes + ":00</span> <button class='btn sec2 tb' type='button' style='padding:4px 10px;font-size:13px'>▶ Bấm giờ</button>" : "");
+  const chips = el("div", {class:"ichips"});
+  const items = M.items || [];
+  const cs = items.map(it => { const c = el("span", {class:"ichip"}, esc(it.item)); chips.appendChild(c); return c; });
+  const ta = el("textarea", {style:"min-height:230px", placeholder:"Viết đoạn văn của bạn ở đây… · Write here"}); ta.value = r.text || "";
+  function upd(){
+    const t = ta.value; meta.querySelector(".wc").textContent = words(t);
+    let n = 0; const used = [];
+    items.forEach((it, k) => { const re = rx(it.pattern); const on = !!(re && re.test(t)); cs[k].classList.toggle("on", on); if (on){ n++; used.push(it.item); } });
+    meta.querySelector(".ic").textContent = n;
+    return used;
+  }
+  ta.addEventListener("input", () => { const used = upd(); rec(id, {kind:"write", text: ta.value, words: words(ta.value), used}); });
+  const tb = meta.querySelector(".tb");
+  if (tb){
+    const tl = meta.querySelector(".timer"); let left = (r.left != null ? r.left : sec.timer_minutes * 60), h = null;
+    const draw = () => { const a = Math.abs(left); tl.textContent = (left < 0 ? "-" : "") + Math.floor(a/60) + ":" + String(a%60).padStart(2,"0"); tl.classList.toggle("over", left < 0); };
+    draw();
+    tb.onclick = () => { if (h){ clearInterval(h); h = null; tb.textContent = "▶ Tiếp tục"; return; } tb.textContent = "⏸ Tạm dừng"; h = setInterval(() => { left--; draw(); if (left % 5 === 0) rec(id, {left}); }, 1000); };
+  }
+  const row = el("div", {class:"row"}), sub = el("button", {class:"btn", type:"button"}, sec.model ? "Nộp & xem bài mẫu · Submit" : "Nộp · Submit");
+  row.appendChild(sub);
+  const out = el("div");
+  function show(){
+    sub.disabled = true;
+    let h = '<div class="cl" style="margin-top:14px"><div style="font-weight:600;margin-bottom:4px">Tự soát · Self-check</div>' +
+      (sec.checklist||[]).map((c, k) => '<label><input type="checkbox" data-k="' + k + '"' + ((S.rec[id]||{}).cl && S.rec[id].cl[k] ? " checked" : "") + "> " + fmt(c) + "</label>").join("") + "</div>";
+    if (sec.model) h += '<div class="model"><div class="lbl">Bài mẫu band 8.5–9 · Model</div><p class="para" style="margin:6px 0 0">' + fmt(sec.model) + "</p>" + (sec.model_note_vi ? '<div style="font-size:14.5px;margin-top:6px">' + fmt(sec.model_note_vi) + "</div>" : "") + "</div>";
+    out.innerHTML = h;
+    out.querySelectorAll("input[type=checkbox]").forEach(cb => cb.onchange = () => { const cl = ((S.rec[id]||{}).cl || {}); cl[cb.dataset.k] = cb.checked; rec(id, {cl}); });
+  }
+  sub.onclick = () => { if (words(ta.value) < 10) { ta.focus(); return; } const used = upd(); rec(id, {kind:"write", text: ta.value, words: words(ta.value), used, submitted:true}); show(); };
+  body.append(meta, chips, ta, row, out);
+  upd(); if (r.submitted) show();
+};
+
+R.reflect = function(sec, body){
+  const labels = ["Chưa nhớ", "Nhớ, chưa chắc cách dùng", "Dùng được tự tin"];
+  (M.items||[]).forEach(it => {
+    const id = sec.id + ":" + it.item, r = S.rec[id] || {};
+    const row = el("div", {class:"rf"}, "<div><b>" + esc(it.item) + '</b> <span style="color:var(--muted);font-size:14px">— ' + esc(it.vi||"") + "</span></div>");
+    const lv = el("div", {class:"lv"});
+    labels.forEach((l, k) => { const b = el("button", {type:"button"}, l); b.dataset.l = k; if (r.level === k) b.classList.add("on");
+      b.onclick = () => { lv.querySelectorAll("button").forEach(x => x.classList.remove("on")); b.classList.add("on"); rec(id, {kind:"reflect", item: it.item, level: k}); }; lv.appendChild(b); });
+    row.appendChild(lv); body.appendChild(row);
+  });
+};
+
+/* ---------- build sections ---------- */
+DATA.sections.forEach((sec, n) => {
+  const list = sec.questions || sec.prompts || [];
+  sec._qs = list.map((q, i) => ({q, i}));
+  if (sec.shuffle) sec._qs = shuffle(sec._qs);
+  const s = el("section", {class:"sec", id: sec.id});
+  s.innerHTML = '<div class="sec-h"><div class="num">' + (n+1) + "</div><div><h2>" + fmt(sec.title_vi) + '</h2><div class="en">' + fmt(sec.title_en || "") + "</div></div>" +
+    (sec.minutes ? '<span class="mins">≈ ' + sec.minutes + " phút</span>" : "") + "</div>" +
+    (sec.purpose_vi ? '<div class="purpose">🎯 ' + fmt(sec.purpose_vi) + "</div>" : "") +
+    ((sec.instructions_vi || sec.instructions_en) ? '<div class="instr">' + bi(sec.instructions_vi, sec.instructions_en) + "</div>" : "");
+  const body = el("div", {class:"body"});
+  s.appendChild(body);
+  const before = totalObj;
+  (R[sec.type] || (() => body.appendChild(el("p", null, "Unknown type: " + esc(sec.type)))))(sec, body);
+  const nObj = totalObj - before;
+  if (nObj > 0) body.appendChild(el("div", {class:"sscore", "data-sscore": sec.id, "data-total": nObj}));
+  $app.appendChild(s);
+  toc.appendChild(el("a", {href: "#" + sec.id}, (n+1) + ". " + esc(sec.title_vi)));
+});
+
+/* ---------- report ---------- */
+const rep = el("section", {class:"sec report", id:"report"});
+rep.innerHTML = '<div class="sec-h"><div class="num">✉</div><div><h2>Gửi bài cho thầy</h2><div class="en">Send your work to your teacher</div></div></div>' +
+  '<div class="instr"><div>Làm xong, bấm nút dưới đây để sao chép toàn bộ bài làm, rồi dán gửi thầy qua Zalo hoặc email.</div><div class="en">Copy your whole report and paste it to your teacher.</div></div>';
+const rb = el("div", {class:"body"});
+rb.innerHTML = '<div class="row"><button class="btn" type="button" id="mk">📋 Sao chép bài làm gửi thầy</button><span class="msg" id="msg"></span></div>';
+const out = el("textarea", {readonly: "", style: "margin-top:12px;display:none"});
+rb.appendChild(out); rep.appendChild(rb); $app.appendChild(rep);
+
+function buildReport(){
+  const L = [], line = "────────────────────────";
+  const d = new Date();
+  L.push("BÀI LÀM · " + M.topic_en + " (" + M.topic_vi + ") · Chu kỳ " + (M.cycle||"A") + " · Buổi " + M.session + "/" + M.total_sessions + " (Ngày " + M.day + ")");
+  L.push("Học viên: " + (S.name || "(chưa nhập tên)") + " · Ngày làm: " + d.toLocaleDateString("vi-VN") + " · Thời gian: " + Math.round((S.elapsed||0)/60) + " phút");
+  let ok = 0, done = 0; const weak = {};
+  for (const id in S.rec){ const r = S.rec[id]; if (r.obj && r.done){ done++; if (r.ok) ok++; else if (r.item) weak[r.item] = (weak[r.item]||0) + 1; if (r.ok && r.hint && r.item) weak[r.item] = (weak[r.item]||0) + 0.5; } }
+  L.push("Điểm phần tự chấm: " + ok + "/" + totalObj + (done < totalObj ? " (mới làm " + done + " câu)" : "") + (totalObj ? " · " + Math.round(ok/totalObj*100) + "%" : ""));
+  const wk = Object.keys(weak).sort((a, b) => weak[b] - weak[a]);
+  L.push("Từ cần ôn (sai hoặc phải dùng gợi ý): " + (wk.length ? wk.map(k => k + " (" + weak[k] + ")").join(", ") : "không có"));
+  L.push(line);
+  DATA.sections.forEach((sec, n) => {
+    const pre = sec.id + ":";
+    const keys = Object.keys(S.rec).filter(k => k.indexOf(pre) === 0);
+    if (OBJ.has(sec.type)){
+      let o = 0, t = 0; keys.forEach(k => { if (S.rec[k].obj && S.rec[k].done){ t++; if (S.rec[k].ok) o++; } });
+      const wrong = keys.filter(k => S.rec[k].obj && S.rec[k].done && !S.rec[k].ok).map(k => S.rec[k].item + (S.rec[k].val != null && typeof S.rec[k].val === "string" ? " [ghi: " + S.rec[k].val + "]" : ""));
+      L.push((n+1) + ". " + sec.title_vi + ": " + o + "/" + t + (wrong.length ? " · Sai: " + wrong.join("; ") : ""));
+    } else if (sec.type === "pretest" || sec.type === "rewrite"){
+      L.push((n+1) + ". " + sec.title_vi + ":");
+      (sec.questions || sec.prompts).forEach((q, i) => {
+        const r = S.rec[pre + i] || {};
+        L.push("   • [" + q.item + "] " + (q.source || q.vi));
+        L.push("     → " + (r.text ? r.text.trim() : "(bỏ trống)"));
+        if (r.checks) L.push("     Kiểm tra: " + r.checks.map(c => (c.ok ? "✓ " : "✗ ") + c.label).join(", ") + (r.self ? " · Tự đánh giá: " + (r.self === "ok" ? "Đạt" : "Chưa đạt") : ""));
+      });
+    } else if (sec.type === "write"){
+      const r = S.rec[pre + "0"] || {};
+      L.push((n+1) + ". " + sec.title_vi + " (" + (r.words||0) + " từ · từ đích: " + ((r.used||[]).join(", ") || "chưa có") + "):");
+      L.push(r.text ? r.text.trim() : "(chưa viết)");
+      if (sec.checklist && r.cl){ L.push("   Tự soát: " + sec.checklist.map((c, k) => (r.cl[k] ? "☑ " : "☐ ") + c.replace(/\*+/g,"")).join(" | ")); }
+    } else if (sec.type === "reflect"){
+      const lab = ["Chưa nhớ", "Chưa chắc cách dùng", "Tự tin"];
+      L.push((n+1) + ". Tự đánh giá: " + (M.items||[]).map(it => { const r = S.rec[pre + it.item]; return it.item + " = " + (r && r.level != null ? lab[r.level] : "?"); }).join(" · "));
+    }
+  });
+  return L.join("\n");
+}
+rb.querySelector("#mk").onclick = () => {
+  const txt = buildReport(); out.style.display = "block"; out.value = txt; S.reported = new Date().toISOString(); save();
+  const msg = rb.querySelector("#msg");
+  const fallback = () => { out.select(); try { document.execCommand("copy"); msg.textContent = "Đã sao chép ✓"; } catch(e) { msg.textContent = "Hãy chọn và sao chép nội dung bên dưới."; } };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(() => msg.textContent = "Đã sao chép ✓ Dán gửi thầy nhé.", fallback); else fallback();
+};
+$app.appendChild(el("div", {class:"foot"}, "Bài làm được lưu tự động trên trình duyệt này · Your answers are saved in this browser."));
+refresh();
+})();
+</script>
+</body>
+</html>

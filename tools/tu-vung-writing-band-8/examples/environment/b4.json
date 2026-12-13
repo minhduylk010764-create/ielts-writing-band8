@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "topic_en": "Environment", "topic_vi": "Môi trường",
+    "cycle": "A", "session": 4, "total_sessions": 4, "day": 8,
+    "title_en": "Automaticity & transfer",
+    "title_vi": "Tự động hóa và chuyển giao",
+    "theme": "forest",
+    "intro_vi": "Buổi cuối của chu kỳ. Bạn gọi lại từ thật nhanh, dùng chúng ở những chủ đề khác, rồi viết một đoạn thân bài có bấm giờ như trong phòng thi.",
+    "intro_en": "Final session: fast retrieval, transfer to new topics, and a timed body paragraph under exam-like conditions.",
+    "items": [
+      {"item": "exacerbate", "pattern": "exacerbat\\w*", "vi": "làm trầm trọng thêm"},
+      {"item": "mitigate", "pattern": "mitigat\\w*", "vi": "giảm nhẹ (tác hại)"},
+      {"item": "detrimental", "pattern": "detrimental\\w*", "vi": "gây hại"},
+      {"item": "curb", "pattern": "\\bcurb(s|ed|ing)?\\b", "vi": "kiềm chế, hạn chế"},
+      {"item": "pressing", "pattern": "\\bpressing\\b", "vi": "cấp bách"},
+      {"item": "incentivise", "pattern": "incentivi[sz]\\w*", "vi": "khuyến khích bằng lợi ích"},
+      {"item": "disproportionately", "pattern": "disproportionately", "vi": "nặng nề hơn hẳn, không cân xứng"},
+      {"item": "deplete", "pattern": "deplet\\w*", "vi": "làm cạn kiệt"}
+    ],
+    "review_items": []
+  },
+  "sections": [
+    {
+      "id": "s1", "type": "gap", "minutes": 4, "shuffle": true,
+      "title_vi": "Gọi lại tốc độ", "title_en": "Speed retrieval",
+      "purpose_vi": "Sau 4 ngày, gọi lại được nhanh nghĩa là từ đã bắt đầu đi vào trí nhớ dài hạn. Cố làm trong khoảng 3–4 phút.",
+      "instructions_vi": "Điền **một trong 8 từ của chu kỳ**, chia đúng dạng. Không có gợi ý, làm thật nhanh.",
+      "instructions_en": "Fill in ONE of the 8 cycle items. No hints, work fast.",
+      "questions": [
+        {"item": "exacerbate", "text": "Panic buying during droughts can ___ shortages of bottled water.", "answers": ["exacerbate"], "hint": "", "explain_vi": "*shortages* là vấn đề có sẵn, và việc tích trữ làm nó tệ hơn: **exacerbate**."},
+        {"item": "mitigate", "text": "Crop insurance schemes can ___ the financial losses that farmers suffer after floods.", "answers": ["mitigate"], "hint": "", "explain_vi": "**mitigate losses**: làm giảm mức thiệt hại."},
+        {"item": "detrimental", "text": "Many scientists warn that deep-sea mining could have a ___ impact on marine ecosystems.", "answers": ["detrimental"], "hint": "", "explain_vi": "**a detrimental impact on**: sau danh từ *impact* thì giới từ là *on*."},
+        {"item": "curb", "text": "Higher parking fees are a simple way to ___ car use in city centres.", "answers": ["curb"], "hint": "", "explain_vi": "**curb car use**."},
+        {"item": "pressing", "text": "For low-lying nations such as the Maldives, adaptation is not a distant goal but a ___ need.", "answers": ["pressing"], "hint": "", "explain_vi": "Câu đối lập *distant* với **pressing**: chưa cấp bách và cấp bách."},
+        {"item": "incentivise", "text": "Carbon pricing aims to ___ polluters to reduce their emissions.", "answers": ["incentivise", "incentivize"], "hint": "", "explain_vi": "Giá carbon tạo lợi ích tài chính khi giảm phát thải, khung câu là *incentivise polluters to reduce*."},
+        {"item": "disproportionately", "text": "Despite contributing least to global emissions, sub-Saharan Africa is ___ vulnerable to climate change.", "answers": ["disproportionately"], "hint": "", "explain_vi": "*Despite contributing least* tạo ra phép so sánh ngầm: **disproportionately vulnerable**."},
+        {"item": "deplete", "text": "Unsustainable logging has ___ timber reserves across much of Southeast Asia.", "answers": ["depleted"], "hint": "", "explain_vi": "*has + V3*: **depleted reserves**."}
+      ]
+    },
+    {
+      "id": "s2", "type": "match", "minutes": 3,
+      "title_vi": "Chọn từ cho ý lập luận", "title_en": "Match ideas to items",
+      "purpose_vi": "Khi viết, bạn đi từ **ý** đến **từ**. Phần này luyện đúng chiều đó, ngược với chiều 'nhìn từ đoán nghĩa'.",
+      "instructions_vi": "Mỗi ý lập luận (viết đơn giản) cần một từ đích để nâng lên band 8. Chọn từ phù hợp nhất.",
+      "instructions_en": "Each plain idea needs one item to lift it to band 8. Choose the best match.",
+      "left_label": "Idea", "right_label": "Best item",
+      "pairs": [
+        {"item": "curb", "left": "Factories must be stopped from releasing more and more CO₂.", "right": "curb"},
+        {"item": "disproportionately", "left": "Poor countries suffer far more than their share of emissions would suggest.", "right": "disproportionately"},
+        {"item": "mitigate", "left": "Climate change cannot be stopped, but its damage can be made less severe.", "right": "mitigate"},
+        {"item": "deplete", "left": "Overfishing leaves very few fish in the sea.", "right": "deplete"},
+        {"item": "exacerbate", "left": "Heatwaves make existing water shortages even worse.", "right": "exacerbate"},
+        {"item": "detrimental", "left": "Plastic microfibres slowly harm marine life.", "right": "detrimental"},
+        {"item": "incentivise", "left": "Tax breaks persuade companies to invest in solar power.", "right": "incentivise"},
+        {"item": "pressing", "left": "Action on air quality cannot wait any longer.", "right": "pressing"}
+      ]
+    },
+    {
+      "id": "s3", "type": "rewrite", "minutes": 6,
+      "title_vi": "Chuyển giao sang chủ đề khác", "title_en": "Transfer to other Task 2 topics",
+      "purpose_vi": "Dùng từ ở một chủ đề mới là cách hiệu quả nhất để từ trở nên 'linh hoạt' (flexibly), đúng như yêu cầu của band 8.",
+      "instructions_vi": "Viết lại từng câu bằng từ được yêu cầu. Lưu ý mỗi câu thuộc một chủ đề khác, không phải môi trường.",
+      "instructions_en": "Rewrite each sentence with the required item. Each comes from a different topic.",
+      "questions": [
+        {"item": "exacerbate", "source": "[Education] Large class sizes make the problem of weaker students falling behind even worse.",
+         "task_vi": "Chủ đề Giáo dục: dùng *exacerbate*.",
+         "must_use": [{"label": "exacerbate", "pattern": "exacerbat\\w*"}],
+         "models": ["Large class sizes exacerbate the problem of weaker students falling behind.", "Overcrowded classrooms tend to exacerbate the gap between stronger and weaker students."],
+         "explain_vi": "*exacerbate* không chỉ dùng cho môi trường. Nó hợp với mọi 'vấn đề có sẵn': *inequality, unemployment, the achievement gap*…"},
+        {"item": "incentivise", "source": "[Health] Governments could give people cheaper health insurance if they exercise regularly.",
+         "task_vi": "Chủ đề Sức khỏe: dùng *incentivise sb to do sth*.",
+         "must_use": [{"label": "incentivise", "pattern": "incentivi[sz]\\w*"}, {"label": "… sb to + V", "pattern": "incentivi[sz]\\w*\\s+(\\w+\\s+){1,4}to\\s+\\w+"}],
+         "models": ["Governments could incentivise people to exercise regularly by offering cheaper health insurance.", "Lower insurance premiums could incentivise citizens to lead more active lifestyles."],
+         "explain_vi": "*by + V-ing* nêu phương tiện. Đây là một cách rất gọn để ghép giải pháp và cơ chế vào một câu."},
+        {"item": "disproportionately", "source": "[Work & Technology] Automation affects low-skilled workers much more than other groups of workers.",
+         "task_vi": "Chủ đề Công nghệ và Việc làm: dùng *disproportionately*.",
+         "must_use": [{"label": "disproportionately", "pattern": "disproportionately"}],
+         "models": ["Automation disproportionately affects low-skilled workers.", "Low-skilled workers are disproportionately affected by automation."],
+         "explain_vi": "Một trạng từ thay cho cả vế *much more than other groups*."},
+        {"item": "curb", "source": "[Media & Advertising] Stricter rules on advertising could stop children from eating so much junk food.",
+         "task_vi": "Chủ đề Quảng cáo: dùng *curb*.",
+         "must_use": [{"label": "curb", "pattern": "\\bcurb(s|ed|ing)?\\b"}],
+         "models": ["Stricter advertising regulations could curb children's consumption of junk food.", "Tighter controls on advertising may help curb junk food consumption among children."],
+         "explain_vi": "*stop … from eating so much* trở thành *curb children's consumption*. Danh từ hóa làm câu học thuật hơn."}
+      ]
+    },
+    {
+      "id": "s4", "type": "mcq", "minutes": 2,
+      "title_vi": "Chuyển giao nhanh", "title_en": "Quick transfer check",
+      "purpose_vi": "Bốn từ còn lại, mỗi từ trong một chủ đề mới.",
+      "instructions_vi": "Chọn từ đúng nhất cho từng ngữ cảnh.", "instructions_en": "Choose the best item.",
+      "questions": [
+        {"item": "mitigate", "q": "[Health] Regular screening can help ___ the risks associated with heart disease.",
+         "options": ["mitigate", "exacerbate", "deplete", "incentivise"], "answer": 0,
+         "explain_vi": "**mitigate risks**. Cặp này dùng được ở mọi chủ đề: y tế, tài chính, công nghệ."},
+        {"item": "detrimental", "q": "[Technology] Spending long hours on social media can be ___ to teenagers' self-esteem.",
+         "options": ["detrimental", "pressing", "disproportionate", "depleted"], "answer": 0,
+         "explain_vi": "**detrimental to** + sức khỏe hoặc tâm lý: một collocation rất hợp cho đề về mạng xã hội."},
+        {"item": "pressing", "q": "[Education] Teacher shortages in rural schools have become a ___ concern for policymakers.",
+         "options": ["pressing", "detrimental", "depleting", "mitigating"], "answer": 0,
+         "explain_vi": "**a pressing concern for sb**."},
+        {"item": "deplete", "q": "[Work] Long working hours can gradually ___ employees' energy and creativity.",
+         "options": ["deplete", "curb", "incentivise", "exacerbate"], "answer": 0,
+         "explain_vi": "*deplete* dùng được cho nguồn 'trữ lượng' trừu tượng: **energy, creativity, morale**. *exacerbate energy* sai vì năng lượng không phải là vấn đề."}
+      ]
+    },
+    {
+      "id": "s5", "type": "write", "minutes": 14,
+      "title_vi": "Viết đoạn thân bài có bấm giờ", "title_en": "Timed body paragraph",
+      "purpose_vi": "Bài kiểm tra cuối cùng: dùng từ đúng, nhanh và tự nhiên dưới áp lực thời gian. Bài mẫu chỉ hiện ra sau khi bạn nộp.",
+      "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, hãy tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+      "instructions_en": "Start the timer and write. After submitting, use the checklist and compare with the model.",
+      "task_en": "Some people think that the best way to protect the environment is to raise the price of fuel. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words) that develops ONE clear argument.",
+      "task_vi": "Dùng ít nhất 5 từ của chu kỳ **một cách tự nhiên** và ít nhất 2 cấu trúc đã học ở Buổi 3 (phân từ chỉ kết quả, Only when … will, danh từ hóa, While …).",
+      "word_min": 150, "word_max": 200, "timer_minutes": 13, "target_min": 5,
+      "checklist": [
+        "Dùng ≥ 5 từ đích, mỗi từ đúng collocation và khung ngữ pháp",
+        "Không câu nào chứa quá 2 từ đích",
+        "Có ≥ 2 cấu trúc đã học, mỗi cấu trúc 'đánh dấu' (đảo ngữ, câu chẻ) chỉ dùng 1 lần",
+        "Đoạn có 1 ý chính rõ ràng, được giải thích và có ví dụ hoặc hệ quả",
+        "Đọc lại: có từ nào chỉ để 'khoe' không? Nếu có, thay bằng từ đơn giản hơn"
+      ],
+      "model": "Raising fuel prices is, in my view, one of the most effective responses to what has become a [[pressing]] environmental issue. When petrol becomes more expensive, motorists have a direct financial reason to drive less, and this alone can [[curb]] emissions far more quickly than any awareness campaign. Higher prices would also [[incentivise]] manufacturers to develop more fuel-efficient and electric vehicles, since consumers would increasingly favour cars that are cheaper to run. While such a policy could prove [[detrimental]] to low-income households, who often depend on older cars and would therefore be [[disproportionately]] affected, this drawback is not insurmountable. If the additional tax revenue were invested in affordable public transport, the burden on poorer commuters could be largely [[mitigated]]. Only when driving becomes a genuinely costly choice will most people consider greener alternatives, thereby slowing the rate at which finite oil reserves are being [[depleted]].",
+      "model_note_vi": "Bài mẫu dùng 7 từ đích, nhưng **không câu nào có quá 2 từ**. Đoạn có 3 cấu trúc: *While …* (nhượng bộ), *Only when … will …* (đảo ngữ, chỉ 1 lần) và *, thereby slowing …* (phân từ chỉ kết quả). Lập luận đi theo đúng trình tự: ý chính → cơ chế → ví dụ → phản biện → giải pháp → hệ quả."
+    },
+    {
+      "id": "s6", "type": "reflect", "minutes": 1,
+      "title_vi": "Tự đánh giá cuối chu kỳ", "title_en": "End-of-cycle self-rating",
+      "purpose_vi": "Thầy sẽ dùng kết quả này để quyết định từ nào cần đưa vào phần ôn xen kẽ của chu kỳ sau.",
+      "instructions_vi": "Chọn mức độ cho từng từ.", "instructions_en": "Rate each item."
+    }
+  ]
+}

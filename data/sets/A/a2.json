@@ -1,0 +1,507 @@
+{
+ "meta": {
+  "topic_en": "Minimalism frames",
+  "topic_vi": "Khung lập luận · Minimalism",
+  "cycle": "A",
+  "total_cycles": 2,
+  "session": 2,
+  "total_sessions": 4,
+  "day": 2,
+  "title_vi": "Củng cố cách dùng",
+  "title_en": "Consolidating use",
+  "theme": "slate",
+  "intro_vi": "Hôm nay không có thẻ khung. Bạn phải tự gọi lại cả 8 khung từ trí nhớ, rồi luyện đúng giới từ, đúng sắc thái và tự viết câu.",
+  "intro_en": "No cards today: retrieve all 8 frames, then train prepositions, nuance and your own sentences.",
+  "items": [
+   {
+    "item": "devote … at the expense of",
+    "pattern": "devot\\w*[^.]*?at the expense of",
+    "vi": "dồn nguồn lực cho A, hy sinh B"
+   },
+   {
+    "item": "the case for … rests on",
+    "pattern": "case (for|against)[^.]*?rests? on",
+    "vi": "lập luận ủng hộ X dựa trên Y"
+   },
+   {
+    "item": "a sensible response to the demands of",
+    "pattern": "sensible response to the demands of",
+    "vi": "cách ứng phó hợp lý trước áp lực của…"
+   },
+   {
+    "item": "sideline",
+    "pattern": "sidelin\\w*",
+    "vi": "gạt ra bên lề, xem nhẹ"
+   },
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "reshape",
+    "pattern": "reshap\\w*",
+    "vi": "định hình lại"
+   },
+   {
+    "item": "drive",
+    "pattern": "\\bdriv(e|es|ing|en)\\b|\\bdrove\\b",
+    "vi": "thúc đẩy, là động lực chính"
+   },
+   {
+    "item": "face a shrinking pool of",
+    "pattern": "shrinking pool of",
+    "vi": "nguồn [lựa chọn] ngày càng thu hẹp"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 4,
+   "title_vi": "Gọi lại từ trí nhớ",
+   "title_en": "Retrieval warm-up",
+   "purpose_vi": "Sau một ngày, việc cố nhớ lại (dù hơi khó) chính là lúc trí nhớ được củng cố mạnh nhất.",
+   "instructions_vi": "Điền phần còn thiếu của một trong 8 khung. Gợi ý lần này chỉ là nghĩa tiếng Việt.",
+   "instructions_en": "Fill in the missing part of one of the 8 frames. Hints show the Vietnamese meaning only.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "text": "Many companies pursue short-term profit ___ long-term sustainability.",
+     "answers": [
+      "at the expense of"
+     ],
+     "hint": "làm tổn hại, hy sinh (4 từ)",
+     "explain_vi": "**at the expense of**: lợi nhuận ngắn hạn đổi lấy sự bền vững dài hạn."
+    },
+    {
+     "item": "the case for … rests on",
+     "text": "The ___ for compulsory voting rests on the idea that democracy needs broad participation.",
+     "answers": [
+      "case"
+     ],
+     "hint": "lập luận ủng hộ (1 từ)",
+     "explain_vi": "**The case for** + N."
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "text": "Raising the retirement age may be a sensible ___ to the demands of an ageing population.",
+     "answers": [
+      "response"
+     ],
+     "hint": "cách ứng phó",
+     "explain_vi": "**a sensible response to**. Không dùng *answer*."
+    },
+    {
+     "item": "sideline",
+     "text": "Local voices are often ___ when large infrastructure projects are planned.",
+     "answers": [
+      "sidelined"
+     ],
+     "hint": "bị gạt ra lề",
+     "explain_vi": "Bị động **are sidelined**: người dân vẫn có mặt nhưng không được coi trọng."
+    },
+    {
+     "item": "a false choice",
+     "text": "Asking whether we should protect jobs or the environment is a ___ choice: green industries create jobs too.",
+     "answers": [
+      "false"
+     ],
+     "hint": "giả, sai lầm",
+     "explain_vi": "Vế sau dấu hai chấm chứng minh có thể có cả hai, nên đây là **a false choice**."
+    },
+    {
+     "item": "reshape",
+     "text": "Artificial intelligence is likely to ___ the legal profession over the next decade.",
+     "answers": [
+      "reshape"
+     ],
+     "hint": "định hình lại",
+     "explain_vi": "**reshape a profession / an industry**."
+    },
+    {
+     "item": "drive",
+     "text": "Tourism has become the main force ___ economic growth on many small islands.",
+     "answers": [
+      "driving"
+     ],
+     "hint": "thúc đẩy (V-ing)",
+     "explain_vi": "*the main force driving growth*: V-ing bổ nghĩa cho *force*."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "text": "Young graduates in the arts face a ___ pool of stable jobs.",
+     "answers": [
+      "shrinking"
+     ],
+     "hint": "ngày càng thu hẹp",
+     "explain_vi": "**a shrinking pool of** + N số nhiều."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "mcq",
+   "minutes": 5,
+   "title_vi": "Phân biệt chính xác",
+   "title_en": "Precision: near-synonyms",
+   "purpose_vi": "Band 8 đòi hỏi 'precise meanings'. Biết khi nào **không** dùng một khung quan trọng ngang với biết khi nào dùng nó.",
+   "instructions_vi": "Chọn phương án chính xác nhất. Đáp án đúng có khi không phải khung của chu kỳ.",
+   "instructions_en": "Choose the most precise option. Sometimes the best answer is NOT a cycle frame.",
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "q": "The factory boosted output ___ workers' safety.",
+     "options": [
+      "at the expense of",
+      "in the expense of",
+      "instead of",
+      "on behalf of"
+     ],
+     "answer": 0,
+     "explain_vi": "Câu muốn nói sự an toàn **bị hy sinh**, nên dùng *at the expense of*. *instead of* chỉ là 'thay vì', không có ý tổn hại. *on behalf of* nghĩa là 'thay mặt cho'."
+    },
+    {
+     "item": "the case for … rests on",
+     "q": "Which opening sentence sounds the most academic?",
+     "options": [
+      "The case for a universal basic income rests on…",
+      "The push for a universal basic income is all about…",
+      "Universal basic income is good because…",
+      "People like universal basic income because…"
+     ],
+     "answer": 0,
+     "explain_vi": "*The case for … rests on* có giọng lý tính, khách quan. *The push for* là giọng báo chí, và *is all about* là khẩu ngữ."
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "q": "Introducing online consultations was ___ to the demands of rural patients.",
+     "options": [
+      "a sensible response",
+      "a knee-jerk response",
+      "a sensitive response",
+      "a sensational response"
+     ],
+     "answer": 0,
+     "explain_vi": "*sensible* là hợp lý. *sensitive* là nhạy cảm, một cặp người Việt rất hay nhầm. *knee-jerk* là phản ứng vội vàng. *sensational* là giật gân."
+    },
+    {
+     "item": "sideline",
+     "q": "Although arts subjects still exist in the curriculum, they have been ___.",
+     "options": [
+      "sidelined",
+      "eliminated",
+      "abolished",
+      "erased"
+     ],
+     "answer": 0,
+     "explain_vi": "Vế *still exist* cho thấy môn học không bị xóa bỏ, chỉ bị xem nhẹ, nên đáp án là **sidelined**."
+    },
+    {
+     "item": "a false choice",
+     "q": "When BOTH options are genuinely costly and one must be chosen, the right term is…",
+     "options": [
+      "a genuine dilemma",
+      "a false choice",
+      "a sensible response",
+      "a shrinking pool"
+     ],
+     "answer": 0,
+     "explain_vi": "*a false choice* dùng khi **không cần** chọn, vì có thể có cả hai. Khi buộc phải chọn và lựa chọn nào cũng có giá thì đó là *a dilemma*."
+    },
+    {
+     "item": "reshape",
+     "q": "Compared with *change*, the verb *reshape* suggests…",
+     "options": [
+      "a deeper change in structure or in how something works",
+      "a small, temporary change",
+      "a change in price only",
+      "no real change"
+     ],
+     "answer": 0,
+     "explain_vi": "*reshape* = thay đổi **cấu trúc / cách vận hành**. Không dùng cho thay đổi nhỏ."
+    },
+    {
+     "item": "drive",
+     "q": "Which collocation is NOT natural?",
+     "options": [
+      "drive job security",
+      "drive innovation",
+      "drive demand",
+      "drive up costs"
+     ],
+     "answer": 0,
+     "explain_vi": "*job security* là một trạng thái, không phải thứ được 'thúc đẩy'. Hãy dùng *ensure / improve job security*. Đây là chỗ cần sửa trong bảng gốc."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "q": "Which is the band-8 version of 'there are fewer and fewer good teachers'?",
+     "options": [
+      "Schools face a shrinking pool of qualified teachers.",
+      "Schools face a shrinking pool of qualified teacher.",
+      "Schools face a pool shrinking of teachers.",
+      "Schools are shrinking teachers."
+     ],
+     "answer": 0,
+     "explain_vi": "Đúng trật tự *a shrinking pool of* và danh từ **số nhiều**."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "judge",
+   "minutes": 5,
+   "title_vi": "Câu này có tự nhiên không?",
+   "title_en": "Natural or not?",
+   "purpose_vi": "Đây là những lỗi thật của học viên band 7. Tự phát hiện được lỗi thì bạn sẽ không mắc nó trong bài viết.",
+   "instructions_vi": "Quyết định câu có tự nhiên với giám khảo không. Có khoảng một nửa số câu là đúng.",
+   "instructions_en": "Decide whether each sentence is natural.",
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "sentence": "Hospitals devote too many resources to treating disease at the expense of preventing it.",
+     "natural": true,
+     "explain_vi": "Câu đúng: *devote … to treating* (V-ing sau *to*) và *at the expense of preventing* (V-ing sau *of*). Hai vế song song."
+    },
+    {
+     "item": "the case for … rests on",
+     "sentence": "The case for free public transport bases on its environmental benefits.",
+     "natural": false,
+     "explain_vi": "*base* không dùng ở thể chủ động như vậy. Hãy dùng **rests on**.",
+     "fix": "The case for free public transport rests on its environmental benefits."
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "sentence": "Shared housing is a sensible response to the demands of soaring rents.",
+     "natural": true,
+     "explain_vi": "Câu tự nhiên. *soaring rents* (giá thuê tăng vọt) chính là một áp lực."
+    },
+    {
+     "item": "sideline",
+     "sentence": "Many governments have sidelined out public libraries.",
+     "natural": false,
+     "explain_vi": "*sideline* không đi với *out*.",
+     "fix": "Many governments have sidelined public libraries."
+    },
+    {
+     "item": "a false choice",
+     "sentence": "Saving money is a false choice.",
+     "natural": false,
+     "explain_vi": "Một vế đơn lẻ không thể là *a false choice*. Chủ ngữ phải là sự lựa chọn giữa hai vế.",
+     "fix": "Choosing between saving money and enjoying life is a false choice."
+    },
+    {
+     "item": "reshape",
+     "sentence": "E-commerce has reshaped the way people shop.",
+     "natural": true,
+     "explain_vi": "**reshape the way S V** là khung chuẩn."
+    },
+    {
+     "item": "drive",
+     "sentence": "Strong labour laws drive job security for workers.",
+     "natural": false,
+     "explain_vi": "*drive job security* không tự nhiên.",
+     "fix": "Strong labour laws ensure job security for workers."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "sentence": "Rural schools face a shrinking pool of qualified teachers.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn, có danh từ số nhiều sau *of*."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "gap",
+   "minutes": 4,
+   "title_vi": "Giới từ và từ nối trong khung",
+   "title_en": "Prepositions & linking words",
+   "purpose_vi": "Phần 'xương sống' của khung (giới từ, từ nối) là chỗ giám khảo phát hiện lỗi nhanh nhất.",
+   "instructions_vi": "Điền đúng một từ (hoặc cụm từ ngắn) còn thiếu.",
+   "instructions_en": "Fill in the missing word.",
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "text": "Cities that devote too much space ___ cars leave little room for parks.",
+     "answers": [
+      "to"
+     ],
+     "hint": "giới từ sau devote",
+     "explain_vi": "**devote sth to sth**."
+    },
+    {
+     "item": "the case for … rests on",
+     "text": "There is a strong case ___ taxing frequent flyers.",
+     "answers": [
+      "for"
+     ],
+     "hint": "lập luận ủng hộ",
+     "explain_vi": "**a case for** + N / V-ing. Ngược lại là *a case against*."
+    },
+    {
+     "item": "sideline",
+     "text": "Preventive care is often sidelined in favour ___ expensive treatment.",
+     "answers": [
+      "of"
+     ],
+     "hint": "in favour __",
+     "explain_vi": "**in favour of**: nghiêng về, ưu tiên cho."
+    },
+    {
+     "item": "a false choice",
+     "text": "The proposal presents a false choice ___ jobs and the environment.",
+     "answers": [
+      "between"
+     ],
+     "hint": "giữa",
+     "explain_vi": "**a false choice between A and B**."
+    },
+    {
+     "item": "reshape",
+     "text": "Remote work is reshaping ___ cities are designed.",
+     "answers": [
+      "how",
+      "the way"
+     ],
+     "hint": "cách mà (1 từ)",
+     "explain_vi": "**reshape how S V** (hoặc *the way S V*)."
+    },
+    {
+     "item": "drive",
+     "text": "House prices in coastal towns have been driven ___ by holiday-home buyers.",
+     "answers": [
+      "up"
+     ],
+     "hint": "đẩy lên",
+     "explain_vi": "**drive up prices**. Ở thể bị động: *prices are driven up by…*"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "rewrite",
+   "minutes": 10,
+   "title_vi": "Nâng câu band 6.5 lên band 8",
+   "title_en": "Upgrade the sentence",
+   "purpose_vi": "Lần đầu tự đặt khung vào câu của chính mình. Hình thức khung đã vững từ hôm qua, giờ bạn luyện cách dùng.",
+   "instructions_vi": "Viết lại câu theo yêu cầu, bấm Kiểm tra, so với câu mẫu rồi tự đánh giá. Phần này sẽ được gửi cho thầy.",
+   "instructions_en": "Rewrite, check, compare with the models, then self-assess.",
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "source": "Many schools spend most of their time on exam practice, and because of this, students don't learn creative skills.",
+     "task_vi": "Viết lại thành 1 câu bằng khung *devote … to … at the expense of …*.",
+     "must_use": [
+      {
+       "label": "devote … to",
+       "pattern": "devot\\w*[^.]*?\\bto\\b"
+      },
+      {
+       "label": "at the expense of",
+       "pattern": "at the expense of"
+      }
+     ],
+     "models": [
+      "Many schools devote most of their time to exam practice at the expense of creative skills.",
+      "Many schools devote the bulk of lesson time to exam preparation at the expense of students' creativity."
+     ],
+     "explain_vi": "Cả vế *and because of this, students don't learn…* được gói vào *at the expense of + N*."
+    },
+    {
+     "item": "the case for … rests on",
+     "source": "People who support a sugar tax say it is good mainly because sugary drinks cause obesity.",
+     "task_vi": "Viết lại bằng *The case for … rests on …*.",
+     "must_use": [
+      {
+       "label": "The case for … rests on",
+       "pattern": "case for[^.]*?rests? on"
+      }
+     ],
+     "models": [
+      "The case for a sugar tax rests on the link between sugary drinks and obesity.",
+      "The case for taxing sugary drinks rests largely on their role in rising obesity."
+     ],
+     "explain_vi": "*People who support … say it is good because* trở thành *The case for … rests on*: ngắn hơn một nửa và khách quan hơn."
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "source": "Moving to a smaller apartment is a reasonable thing to do when rents are rising so fast.",
+     "task_vi": "Viết lại bằng *a sensible response to the demands of …*.",
+     "must_use": [
+      {
+       "label": "a sensible response to the demands of",
+       "pattern": "sensible response to the demands of"
+      }
+     ],
+     "models": [
+      "Moving to a smaller apartment is a sensible response to the demands of soaring rents.",
+      "Downsizing may be a sensible response to the demands of rapidly rising rents."
+     ],
+     "explain_vi": "Mệnh đề *when rents are rising so fast* được danh từ hóa thành *soaring rents*. *may be* là cách hedging nhẹ."
+    },
+    {
+     "item": "reshape",
+     "source": "The internet has changed a lot how people find jobs.",
+     "task_vi": "Viết lại bằng *reshape*.",
+     "must_use": [
+      {
+       "label": "reshape",
+       "pattern": "reshap\\w*"
+      }
+     ],
+     "models": [
+      "The internet has reshaped how people look for work.",
+      "Online platforms have fundamentally reshaped the way people find jobs."
+     ],
+     "explain_vi": "*changed a lot* trở thành *reshaped* (hoặc *fundamentally reshaped*)."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "source": "There are fewer and fewer good jobs for school leavers without qualifications.",
+     "task_vi": "Viết lại bằng *face a shrinking pool of …*, chủ ngữ là người.",
+     "must_use": [
+      {
+       "label": "a shrinking pool of",
+       "pattern": "shrinking pool of"
+      }
+     ],
+     "models": [
+      "School leavers without qualifications face a shrinking pool of decent jobs.",
+      "Unqualified school leavers face a shrinking pool of well-paid jobs."
+     ],
+     "explain_vi": "Câu kiểu *There are…* chuyển thành câu có chủ ngữ là người, nên mạnh và rõ hơn."
+    },
+    {
+     "item": "sideline",
+     "source": "When budgets are cut, councils often treat art programmes as unimportant.",
+     "task_vi": "Viết lại bằng *sideline* (chủ động hoặc bị động đều được).",
+     "must_use": [
+      {
+       "label": "sideline",
+       "pattern": "sidelin\\w*"
+      }
+     ],
+     "models": [
+      "When budgets are cut, councils often sideline arts programmes.",
+      "Arts programmes are often sidelined when councils cut their budgets."
+     ],
+     "explain_vi": "*treat … as unimportant* trở thành *sideline*: một từ thay cho bốn từ."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

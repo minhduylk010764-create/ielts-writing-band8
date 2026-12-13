@@ -1,0 +1,514 @@
+{
+ "meta": {
+  "topic_en": "Minimalism frames",
+  "topic_vi": "Khung lập luận · Minimalism",
+  "cycle": "B",
+  "total_cycles": 2,
+  "session": 3,
+  "total_sessions": 4,
+  "day": 4,
+  "title_vi": "Sản xuất có kiểm soát + cấu trúc",
+  "title_en": "Controlled production with structures",
+  "theme": "teal",
+  "intro_vi": "Bạn ghép 7 khung phản biện vào 4 cấu trúc nhấn mạnh, đồng thời ôn xen kẽ 5 khung của chu kỳ A.",
+  "intro_en": "Combine the critical-thinking frames with emphatic structures, and review 5 frames from cycle A.",
+  "items": [
+   {
+    "item": "play out / unfold in practice",
+    "pattern": "(unfold\\w*|play\\w*\\s+out|work\\w*)\\b[^.]{0,40}?\\bin practice",
+    "vi": "diễn ra trên thực tế (chứ không chỉ trên lý thuyết)"
+   },
+   {
+    "item": "prove its lasting value",
+    "pattern": "prov\\w*\\s+(its|their)\\s+lasting value",
+    "vi": "chứng tỏ giá trị bền vững"
+   },
+   {
+    "item": "navigate",
+    "pattern": "navigat\\w*",
+    "vi": "xoay xở, định hướng trong (hệ thống phức tạp)"
+   },
+   {
+    "item": "weigh conflicting …",
+    "pattern": "weigh\\w*[^.]*?conflicting",
+    "vi": "cân nhắc những [ưu tiên / nguồn tin] mâu thuẫn"
+   },
+   {
+    "item": "test … against evidence",
+    "pattern": "test\\w*[^.]*?against[^.]*?evidence",
+    "vi": "kiểm chứng bằng bằng chứng"
+   },
+   {
+    "item": "exercise sound judgment",
+    "pattern": "exercis\\w*\\s+(sound|good)\\s+judge?ment",
+    "vi": "đưa ra phán đoán sáng suốt"
+   },
+   {
+    "item": "no less … than",
+    "pattern": "no less \\w+ than",
+    "vi": "không hề kém … hơn"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "devote … at the expense of",
+    "pattern": "devot\\w*[^.]*?at the expense of",
+    "vi": "dồn nguồn lực cho A, hy sinh B"
+   },
+   {
+    "item": "the case for … rests on",
+    "pattern": "case (for|against)[^.]*?rests? on",
+    "vi": "lập luận ủng hộ X dựa trên Y"
+   },
+   {
+    "item": "sideline",
+    "pattern": "sidelin\\w*",
+    "vi": "gạt ra bên lề, xem nhẹ"
+   },
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "face a shrinking pool of",
+    "pattern": "shrinking pool of",
+    "vi": "nguồn [lựa chọn] ngày càng thu hẹp"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại không gợi ý + ôn chu kỳ A",
+   "title_en": "No-hint retrieval + cycle A review",
+   "purpose_vi": "Trộn khung mới với khung cũ (học xen kẽ) giúp bạn chọn đúng khung giữa nhiều lựa chọn, giống hệt lúc viết bài.",
+   "instructions_vi": "Điền phần còn thiếu của một khung trong **chu kỳ A hoặc B**. Không có gợi ý.",
+   "instructions_en": "Fill in a frame from cycle A or B. No hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "play out / unfold in practice",
+     "text": "On paper, the scheme should save money; whether it will do so in ___ is another matter.",
+     "answers": [
+      "practice"
+     ],
+     "hint": "",
+     "explain_vi": "Cặp *on paper* và **in practice**."
+    },
+    {
+     "item": "prove its lasting value",
+     "text": "Despite the rise of e-readers, printed dictionaries continue to prove their ___ value.",
+     "answers": [
+      "lasting"
+     ],
+     "hint": "",
+     "explain_vi": "**lasting value**."
+    },
+    {
+     "item": "navigate",
+     "text": "Digital literacy classes teach pensioners how to ___ online banking safely.",
+     "answers": [
+      "navigate"
+     ],
+     "hint": "",
+     "explain_vi": "**navigate online banking**."
+    },
+    {
+     "item": "weigh conflicting …",
+     "text": "Urban planners have to weigh ___ demands for housing and green space.",
+     "answers": [
+      "conflicting"
+     ],
+     "hint": "",
+     "explain_vi": "**weigh conflicting demands**."
+    },
+    {
+     "item": "test … against evidence",
+     "text": "Good researchers test their assumptions ___ the evidence, not the other way round.",
+     "answers": [
+      "against"
+     ],
+     "hint": "",
+     "explain_vi": "**test … against the evidence**."
+    },
+    {
+     "item": "exercise sound judgment",
+     "text": "When the facts are incomplete, leaders must exercise ___ judgment.",
+     "answers": [
+      "sound",
+      "good"
+     ],
+     "hint": "",
+     "explain_vi": "**sound judgment**."
+    },
+    {
+     "item": "no less … than",
+     "text": "Empathy is no less essential ___ technical expertise in medicine.",
+     "answers": [
+      "than"
+     ],
+     "hint": "",
+     "explain_vi": "**no less … than**."
+    },
+    {
+     "item": "devote … at the expense of",
+     "text": "Many universities expand their research budgets ___ teaching quality.",
+     "answers": [
+      "at the expense of"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **at the expense of**."
+    },
+    {
+     "item": "the case for … rests on",
+     "text": "The case for compulsory volunteering ___ on its benefits to young people's character.",
+     "answers": [
+      "rests"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **The case for … rests on**."
+    },
+    {
+     "item": "sideline",
+     "text": "Local languages are often ___ in national curricula.",
+     "answers": [
+      "sidelined"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **be sidelined**."
+    },
+    {
+     "item": "a false choice",
+     "text": "Pitting tradition against modernity is a ___ choice.",
+     "answers": [
+      "false"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **a false choice**."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "text": "Rural areas face a shrinking ___ of doctors.",
+     "answers": [
+      "pool"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **a shrinking pool of**."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "structures",
+   "minutes": 4,
+   "title_vi": "4 cấu trúc cho nhóm C",
+   "title_en": "Four structures for evaluation",
+   "purpose_vi": "Các khung phản biện hợp nhất với cấu trúc nhấn mạnh, điều kiện và nhượng bộ.",
+   "instructions_vi": "Đọc công thức, ví dụ và lỗi hay gặp.",
+   "instructions_en": "Study the form, example and pitfall.",
+   "cards": [
+    {
+     "name_en": "It-cleft",
+     "name_vi": "Câu chẻ It is … that",
+     "form": "It is (not X but) Y that + V …",
+     "function_vi": "Nhấn mạnh yếu tố then chốt của lập luận.",
+     "example": "It is not information but the ability to [[weigh conflicting]] sources that many citizens lack.",
+     "pitfall_vi": "Động từ sau *that* chia theo Y. Chỉ dùng 1 lần trong một đoạn."
+    },
+    {
+     "name_en": "Only by + V-ing (inversion)",
+     "name_vi": "Đảo ngữ Only by",
+     "form": "Only by + V-ing … + trợ động từ + S + V …",
+     "function_vi": "Nhấn mạnh **cách duy nhất** để đạt một kết quả.",
+     "example": "Only by [[testing]] claims [[against evidence]] can consumers avoid being misled.",
+     "pitfall_vi": "Đảo trợ động từ ở mệnh đề chính (*can consumers avoid*)."
+    },
+    {
+     "name_en": "Although … in theory, … in practice",
+     "name_vi": "Nhượng bộ lý thuyết và thực tế",
+     "form": "Although S + V … in theory, S + V … in practice.",
+     "function_vi": "Đối lập giữa lý thuyết và thực tế. Rất mạnh khi phản biện một giải pháp.",
+     "example": "Although rent caps appear fair in theory, they often [[play out]] very differently [[in practice]].",
+     "pitfall_vi": "Không viết *Although …, but …*."
+    },
+    {
+     "name_en": "Opening participle (Faced with …)",
+     "name_vi": "Phân từ mở đầu câu",
+     "form": "Faced with + N, S + V …",
+     "function_vi": "Đặt bối cảnh khó khăn rồi nêu cách ứng xử.",
+     "example": "Faced with conflicting advice, patients must [[exercise sound judgment]].",
+     "pitfall_vi": "Chủ ngữ của mệnh đề chính phải là người 'đối mặt' (*patients*)."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Ghép câu: khung + cấu trúc",
+   "title_en": "Combine: frame + structure",
+   "purpose_vi": "Xử lý cùng lúc từ vựng và ngữ pháp, giống lúc viết bài thật.",
+   "instructions_vi": "Ghép 2 câu theo đúng cấu trúc và khung được yêu cầu.",
+   "instructions_en": "Combine using the required structure and frame.",
+   "questions": [
+    {
+     "item": "weigh conflicting …",
+     "source": "(1) Many citizens do not lack information. (2) They lack the ability to weigh conflicting sources.",
+     "task_vi": "Ghép bằng câu chẻ *It is not … but … that …*.",
+     "must_use": [
+      {
+       "label": "It is … that",
+       "pattern": "^\\s*it is\\b[^.]*\\bthat\\b"
+      },
+      {
+       "label": "weigh conflicting",
+       "pattern": "weigh\\w*[^.]*?conflicting"
+      }
+     ],
+     "models": [
+      "It is not information but the ability to weigh conflicting sources that many citizens lack.",
+      "It is the ability to weigh conflicting sources, rather than information itself, that many citizens lack."
+     ],
+     "explain_vi": "Hai câu phủ định và khẳng định được gộp vào một câu chẻ nhấn mạnh."
+    },
+    {
+     "item": "test … against evidence",
+     "source": "(1) Consumers must test advertising claims against evidence. (2) Then they can avoid being misled.",
+     "task_vi": "Ghép bằng *Only by V-ing … can …*.",
+     "must_use": [
+      {
+       "label": "Only by V-ing … can/will",
+       "pattern": "^\\s*only by\\s+\\w+ing\\b[^.]*\\b(can|will|do|does)\\s+\\w+"
+      },
+      {
+       "label": "test … against … evidence",
+       "pattern": "test\\w*[^.]*?against[^.]*?evidence"
+      }
+     ],
+     "models": [
+      "Only by testing advertising claims against evidence can consumers avoid being misled.",
+      "Only by testing marketing claims against independent evidence can shoppers avoid being misled."
+     ],
+     "explain_vi": "Đảo *can consumers avoid* ở mệnh đề chính."
+    },
+    {
+     "item": "play out / unfold in practice",
+     "source": "(1) A ban on plastic bags seems simple in theory. (2) In reality, it creates new problems, such as more paper waste.",
+     "task_vi": "Ghép bằng *Although … in theory, … in practice*.",
+     "must_use": [
+      {
+       "label": "Although …",
+       "pattern": "^\\s*although\\b"
+      },
+      {
+       "label": "play out / unfold … in practice",
+       "pattern": "(unfold\\w*|play\\w*\\s+out|work\\w*)\\b[^.]{0,40}?\\bin practice"
+      }
+     ],
+     "models": [
+      "Although a ban on plastic bags seems simple in theory, it plays out very differently in practice, generating more paper waste.",
+      "Although banning plastic bags appears straightforward in theory, it often unfolds very differently in practice."
+     ],
+     "explain_vi": "Mẫu 1 còn thêm mệnh đề phân từ *, generating …* để nêu hệ quả."
+    },
+    {
+     "item": "exercise sound judgment",
+     "source": "(1) Patients often receive conflicting advice online. (2) They need to make sensible decisions.",
+     "task_vi": "Ghép bằng *Faced with …,* và dùng *exercise sound judgment*.",
+     "must_use": [
+      {
+       "label": "Faced with …",
+       "pattern": "^\\s*faced with\\b"
+      },
+      {
+       "label": "exercise sound judgment",
+       "pattern": "exercis\\w*\\s+(sound|good)\\s+judge?ment"
+      }
+     ],
+     "models": [
+      "Faced with conflicting advice online, patients need to exercise sound judgment.",
+      "Faced with contradictory information online, patients must exercise sound judgment about their health."
+     ],
+     "explain_vi": "*make sensible decisions* trở thành *exercise sound judgment*."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 5,
+   "title_vi": "Dịch ý Việt → câu Task 2",
+   "title_en": "From Vietnamese idea to Task 2 sentence",
+   "purpose_vi": "Bạn phải tự 'tìm' khung phù hợp cho một ý.",
+   "instructions_vi": "Diễn đạt tự nhiên, không dịch từng chữ.",
+   "instructions_en": "Express naturally.",
+   "questions": [
+    {
+     "item": "navigate",
+     "source": "Người lao động lớn tuổi thường gặp khó khăn khi xoay xở trong một thị trường việc làm biến động.",
+     "task_vi": "Dùng *navigate*.",
+     "must_use": [
+      {
+       "label": "navigate",
+       "pattern": "navigat\\w*"
+      }
+     ],
+     "models": [
+      "Older workers often struggle to navigate a volatile job market.",
+      "Navigating an unstable job market can be particularly difficult for older employees."
+     ],
+     "explain_vi": "'biến động' = *volatile / unstable*."
+    },
+    {
+     "item": "prove its lasting value",
+     "source": "Bất chấp sự phát triển của công nghệ, các thư viện công cộng vẫn tiếp tục chứng tỏ giá trị bền vững của mình.",
+     "task_vi": "Dùng *prove their lasting value*.",
+     "must_use": [
+      {
+       "label": "prove their/its lasting value",
+       "pattern": "prov\\w*\\s+(its|their)\\s+lasting value"
+      }
+     ],
+     "models": [
+      "Despite technological advances, public libraries continue to prove their lasting value.",
+      "In spite of the rise of digital technology, public libraries continue to prove their lasting value."
+     ],
+     "explain_vi": "*libraries* là số nhiều nên dùng *their*."
+    },
+    {
+     "item": "no less … than",
+     "source": "Biết cách nghỉ ngơi cũng quan trọng không kém làm việc chăm chỉ.",
+     "task_vi": "Dùng *no less … than*.",
+     "must_use": [
+      {
+       "label": "no less … than",
+       "pattern": "no less \\w+ than"
+      }
+     ],
+     "models": [
+      "Knowing how to rest is no less important than working hard.",
+      "The ability to rest is no less vital than hard work."
+     ],
+     "explain_vi": "Giữ hai vế song song: *Knowing … / working …* hoặc *The ability … / hard work*."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Câu nào tự nhiên hơn?",
+   "title_en": "Which version sounds more natural?",
+   "purpose_vi": "Luyện 'con mắt giám khảo': chính xác quan trọng hơn hoa mỹ.",
+   "instructions_vi": "Chọn câu tốt hơn.",
+   "instructions_en": "Choose the better version.",
+   "questions": [
+    {
+     "item": "play out / unfold in practice",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The policy played out differently in practice.",
+      "The policy unfolded in the practice differently in reality."
+     ],
+     "answer": 0,
+     "explain_vi": "Không có *the* trong *in practice*, và *in reality* lặp nghĩa với *in practice*."
+    },
+    {
+     "item": "prove its lasting value",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Handwritten letters still prove their lasting value.",
+      "Handwritten letters still prove its lasting values."
+     ],
+     "answer": 0,
+     "explain_vi": "Chủ ngữ số nhiều đi với *their*; *value* không đếm được."
+    },
+    {
+     "item": "navigate",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Students must navigate an overwhelming amount of online information.",
+      "Students must navigate through in an overwhelming amount of online information."
+     ],
+     "answer": 0,
+     "explain_vi": "Không cần giới từ, càng không dùng hai giới từ liền nhau."
+    },
+    {
+     "item": "weigh conflicting …",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Voters must weigh conflicting promises from candidates.",
+      "Voters must weigh conflicting promise from candidates."
+     ],
+     "answer": 0,
+     "explain_vi": "Danh từ đếm được sau *conflicting* phải ở dạng số nhiều."
+    },
+    {
+     "item": "test … against evidence",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Scientists test hypotheses against data.",
+      "Scientists test hypotheses against with data evidences."
+     ],
+     "answer": 0,
+     "explain_vi": "Chỉ một giới từ *against*. *evidence* không có -s."
+    },
+    {
+     "item": "exercise sound judgment",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Drivers should exercise sound judgment in bad weather.",
+      "Drivers should do sound judgment in bad weather."
+     ],
+     "answer": 0,
+     "explain_vi": "Động từ đi kèm là *exercise*, không phải *do*."
+    },
+    {
+     "item": "no less … than",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Arts education is no less valuable than science education.",
+      "Arts education is no less more valuable as science education."
+     ],
+     "answer": 0,
+     "explain_vi": "*no less* + tính từ + *than*."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "write",
+   "minutes": 5,
+   "title_vi": "Viết câu chủ đề + triển khai",
+   "title_en": "Topic sentence + development",
+   "purpose_vi": "Bạn tự chọn khung và cấu trúc cho ý của chính mình.",
+   "instructions_vi": "Viết 1 câu chủ đề và 2–3 câu triển khai. Không có bài mẫu, thầy sẽ chấm phần này.",
+   "instructions_en": "Write; your teacher will mark this.",
+   "task_en": "Some people think the internet has made people better informed; others think it has made them more confused. Write a topic sentence and 2–3 supporting sentences (70–100 words) giving YOUR view. Use at least 3 frames from cycle B and at least 1 structure from Section 2.",
+   "task_vi": "Gợi ý: tin giả, thuật toán, kỹ năng kiểm chứng, trường học dạy tư duy phản biện.",
+   "word_min": 70,
+   "word_max": 100,
+   "timer_minutes": 6,
+   "target_min": 3,
+   "checklist": [
+    "Dùng ≥ 3 khung của chu kỳ B, đúng giới từ",
+    "Có ≥ 1 cấu trúc của Phần 2",
+    "Không câu nào chứa quá 2 khung",
+    "Có thể dùng thêm 1 khung của chu kỳ A nếu tự nhiên"
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

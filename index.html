@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch luyện từ vựng Writing band 8+</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5f1;--paper:#fff;--ink:#1f2328;--muted:#5f6670;--line:#e4e0d6;--accent:#2c4a6b;--soft:#e9eef4;--ok:#1f7a4d;--oksoft:#e6f4ec;--bad:#b3362c;--badsoft:#fbeae8;--warn:#a86a00}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:36px 20px 80px}
+h1{font-size:28px;margin:0 0 4px}.sub{color:var(--muted);margin:0 0 22px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat .n{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}.stat .l{font-size:13px;color:var(--muted)}
+.stat.dl .n{color:var(--accent)}.stat.dl.late .n{color:var(--bad)}
+@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}.stat.dl{grid-column:1/-1}}
+h2{font-size:18px;margin:28px 0 10px;display:flex;align-items:center;gap:8px}
+h2 .tag{font-size:12px;font-weight:600;background:var(--soft);color:var(--accent);padding:2px 9px;border-radius:999px}
+.card{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;text-decoration:none;color:inherit;transition:border-color .15s}
+.card:hover{border-color:var(--accent)}
+.badge{flex:none;width:38px;height:38px;border-radius:10px;background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center}
+.card .t{font-weight:600}.card .m{font-size:13.5px;color:var(--muted)}
+.card .st{margin-left:auto;font-size:13px;font-weight:600;white-space:nowrap;padding:3px 10px;border-radius:999px}
+.st.done{background:var(--oksoft);color:var(--ok)}.st.todo{background:var(--soft);color:var(--accent)}.st.late{background:var(--badsoft);color:var(--bad)}.st.open{background:#fdf3df;color:var(--warn)}
+.day{font-size:14px;font-weight:600;color:var(--muted);margin:16px 0 6px}
+.empty{color:var(--muted);font-size:14.5px;background:var(--paper);border:1px dashed var(--line);border-radius:12px;padding:14px}
+.links{margin-top:30px;font-size:14px;color:var(--muted)}.links a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Luyện từ vựng Writing band 8+</h1>
+  <p class="sub">Mỗi ngày khoảng 40 phút · Deadline 23:30 · Đích: ngày thi 7/1/2027</p>
+  <div class="stats">
+    <div class="stat dl" id="dl"><div class="n">–</div><div class="l">Còn lại tới deadline hôm nay</div></div>
+    <div class="stat"><div class="n" id="prog">–</div><div class="l">Bài đã nộp / đã đến hạn</div></div>
+    <div class="stat"><div class="n" id="exam">–</div><div class="l">Ngày tới 7/1/2027</div></div>
+  </div>
+  <div id="late"></div>
+  <h2>Hôm nay <span class="tag" id="todayTag"></span></h2>
+  <div id="today"></div>
+  <h2>7 ngày tới</h2>
+  <div id="next"></div>
+  <p class="links">Theo dõi chi tiết và ghi điểm: <a href="https://docs.google.com/spreadsheets/d/1UNN1Va1yfIoiwFnm1lJVX5suvFbdQd6n-5UsBQB_yWY/edit" target="_blank" rel="noopener">Google Sheet "học vocab writing band 8+"</a>. Trạng thái "Đã nộp" sáng lên khi bạn bấm "Sao chép bài làm gửi thầy" ở cuối mỗi bài (trên cùng trình duyệt này).</p>
+</div>
+<script>
+(function(){
+const TZ = "Asia/Ho_Chi_Minh";
+function vnNow(){ const s = new Date().toLocaleString("sv-SE", {timeZone: TZ}); return new Date(s.replace(" ", "T")); }
+function iso(d){ return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); }
+function fmtDate(s){ const [y,m,d] = s.split("-"); const wd = ["CN","Thứ 2","Thứ 3","Thứ 4","Thứ 5","Thứ 6","Thứ 7"][new Date(+y, m-1, +d).getDay()]; return wd + ", " + d + "/" + m; }
+function status(e){ try { const r = JSON.parse(localStorage.getItem(e.key) || "null"); if (r && r.reported) return "done"; if (r && Object.keys(r.rec || {}).length) return "open"; } catch(_) {} return "todo"; }
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function card(e, today){
+  let st = status(e), lab = {done:"Đã nộp ✓", open:"Đang làm", todo:"Chưa làm"}[st];
+  if (st !== "done" && e.date < today){ st = "late"; lab = "Quá hạn"; }
+  return '<a class="card" href="' + esc(e.url) + '"><div class="badge">' + esc(e.set) + '</div><div><div class="t">Bộ ' + esc(e.set) + " · Buổi " + e.session + "/" + e.total + " · " + esc(e.kind) + '</div><div class="m">' + esc(e.topic) + " · ~" + e.minutes + ' phút</div></div><span class="st ' + st + '">' + lab + "</span></a>";
+}
+fetch("data/schedule.json?v=" + Date.now()).then(r => r.json()).then(S => {
+  const now = vnNow(), today = iso(now);
+  document.getElementById("todayTag").textContent = fmtDate(today);
+  const t = S.filter(e => e.date === today);
+  const mins = t.reduce((a, e) => a + e.minutes, 0);
+  document.getElementById("today").innerHTML = t.length ? t.map(e => card(e, today)).join("") + '<div class="m" style="font-size:13.5px;color:var(--muted)">Tổng ~' + mins + " phút</div>" : '<div class="empty">Hôm nay chưa có bài. Bài mới được thêm mỗi sáng.</div>';
+  const due = S.filter(e => e.date <= today), done = due.filter(e => status(e) === "done");
+  document.getElementById("prog").textContent = done.length + "/" + due.length;
+  const late = S.filter(e => e.date < today && status(e) !== "done");
+  if (late.length) document.getElementById("late").innerHTML = '<h2>Còn nợ <span class="tag" style="background:var(--badsoft);color:var(--bad)">' + late.length + " bài</span></h2>" + late.map(e => card(e, today)).join("");
+  let html = "";
+  for (let i = 1; i <= 7; i++){ const d = new Date(now); d.setDate(d.getDate() + i); const k = iso(d), L = S.filter(e => e.date === k);
+    if (L.length) html += '<div class="day">' + fmtDate(k) + " · ~" + L.reduce((a, e) => a + e.minutes, 0) + " phút</div>" + L.map(e => card(e, today)).join(""); }
+  document.getElementById("next").innerHTML = html || '<div class="empty">Các bộ mới sẽ được thêm dần mỗi sáng.</div>';
+  const exam = Math.ceil((new Date(2027, 0, 7) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+  document.getElementById("exam").textContent = exam > 0 ? exam : "Hôm nay!";
+  function tick(){ const n = vnNow(), dl = new Date(n); dl.setHours(23, 30, 0, 0); const ms = dl - n, box = document.getElementById("dl");
+    if (ms > 0){ const h = Math.floor(ms/36e5), m = Math.floor(ms%36e5/6e4); box.querySelector(".n").textContent = h + " giờ " + m + " phút"; box.classList.remove("late"); }
+    else { box.querySelector(".n").textContent = "Đã qua 23:30"; box.classList.add("late"); } }
+  tick(); setInterval(tick, 30000);
+}).catch(() => { document.getElementById("today").innerHTML = '<div class="empty">Không tải được lịch.</div>'; });
+})();
+</script>
+</body>
+</html>

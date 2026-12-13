@@ -1,0 +1,411 @@
+{
+ "meta": {
+  "topic_en": "Minimalism frames",
+  "topic_vi": "Khung lập luận · Minimalism",
+  "cycle": "B",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "teal",
+  "intro_vi": "Buổi cuối của cả bộ: gọi lại nhanh 15 khung của hai chu kỳ, dùng ở chủ đề mới, và viết một đoạn thân bài có bấm giờ.",
+  "intro_en": "Final session: fast retrieval of all frames, transfer, and a timed paragraph.",
+  "items": [
+   {
+    "item": "play out / unfold in practice",
+    "pattern": "(unfold\\w*|play\\w*\\s+out|work\\w*)\\b[^.]{0,40}?\\bin practice",
+    "vi": "diễn ra trên thực tế (chứ không chỉ trên lý thuyết)"
+   },
+   {
+    "item": "prove its lasting value",
+    "pattern": "prov\\w*\\s+(its|their)\\s+lasting value",
+    "vi": "chứng tỏ giá trị bền vững"
+   },
+   {
+    "item": "navigate",
+    "pattern": "navigat\\w*",
+    "vi": "xoay xở, định hướng trong (hệ thống phức tạp)"
+   },
+   {
+    "item": "weigh conflicting …",
+    "pattern": "weigh\\w*[^.]*?conflicting",
+    "vi": "cân nhắc những [ưu tiên / nguồn tin] mâu thuẫn"
+   },
+   {
+    "item": "test … against evidence",
+    "pattern": "test\\w*[^.]*?against[^.]*?evidence",
+    "vi": "kiểm chứng bằng bằng chứng"
+   },
+   {
+    "item": "exercise sound judgment",
+    "pattern": "exercis\\w*\\s+(sound|good)\\s+judge?ment",
+    "vi": "đưa ra phán đoán sáng suốt"
+   },
+   {
+    "item": "no less … than",
+    "pattern": "no less \\w+ than",
+    "vi": "không hề kém … hơn"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "devote … at the expense of",
+    "pattern": "devot\\w*[^.]*?at the expense of",
+    "vi": "dồn nguồn lực cho A, hy sinh B"
+   },
+   {
+    "item": "the case for … rests on",
+    "pattern": "case (for|against)[^.]*?rests? on",
+    "vi": "lập luận ủng hộ X dựa trên Y"
+   },
+   {
+    "item": "a sensible response to the demands of",
+    "pattern": "sensible response to the demands of",
+    "vi": "cách ứng phó hợp lý trước áp lực của…"
+   },
+   {
+    "item": "reshape",
+    "pattern": "reshap\\w*",
+    "vi": "định hình lại"
+   },
+   {
+    "item": "drive",
+    "pattern": "\\bdriv(e|es|ing|en)\\b|\\bdrove\\b",
+    "vi": "thúc đẩy, là động lực chính"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại tốc độ (A + B)",
+   "title_en": "Speed retrieval (A + B)",
+   "purpose_vi": "Gọi lại nhanh cả hai chu kỳ: dấu hiệu cho thấy các khung đã sẵn sàng cho phòng thi.",
+   "instructions_vi": "Điền phần còn thiếu của một khung trong **chu kỳ A hoặc B**. Không gợi ý, làm thật nhanh.",
+   "instructions_en": "Fill in a frame from cycle A or B. Fast.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "play out / unfold in practice",
+     "text": "Many well-intentioned policies fail because nobody considered how they would play ___ in practice.",
+     "answers": [
+      "out"
+     ],
+     "hint": "",
+     "explain_vi": "**play out in practice**."
+    },
+    {
+     "item": "prove its lasting value",
+     "text": "After 150 years, the London Underground continues to prove its ___ value.",
+     "answers": [
+      "lasting"
+     ],
+     "hint": "",
+     "explain_vi": "**its lasting value**: chủ ngữ số ít nên dùng *its*."
+    },
+    {
+     "item": "navigate",
+     "text": "Apps that help tourists ___ unfamiliar cities have reduced the need for paper maps.",
+     "answers": [
+      "navigate"
+     ],
+     "hint": "",
+     "explain_vi": "**navigate a city**."
+    },
+    {
+     "item": "weigh conflicting …",
+     "text": "A good journalist must ___ conflicting accounts of the same event.",
+     "answers": [
+      "weigh"
+     ],
+     "hint": "",
+     "explain_vi": "**weigh conflicting accounts**."
+    },
+    {
+     "item": "test … against evidence",
+     "text": "Before adopting a new teaching method, schools should test its claims ___ classroom evidence.",
+     "answers": [
+      "against"
+     ],
+     "hint": "",
+     "explain_vi": "**test … against evidence**."
+    },
+    {
+     "item": "exercise sound judgment",
+     "text": "Pilots are trained to ___ sound judgment under pressure.",
+     "answers": [
+      "exercise"
+     ],
+     "hint": "",
+     "explain_vi": "**exercise sound judgment**."
+    },
+    {
+     "item": "no less … than",
+     "text": "Teaching children to manage money is no ___ important than teaching them algebra.",
+     "answers": [
+      "less"
+     ],
+     "hint": "",
+     "explain_vi": "**no less important than**."
+    },
+    {
+     "item": "devote … at the expense of",
+     "text": "Some governments devote huge sums to defence ___ education.",
+     "answers": [
+      "at the expense of"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A."
+    },
+    {
+     "item": "the case for … rests on",
+     "text": "The ___ for a sugar tax rests on public health data.",
+     "answers": [
+      "case"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A."
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "text": "Building smaller homes is a sensible ___ to the demands of an ageing population.",
+     "answers": [
+      "response"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A."
+    },
+    {
+     "item": "reshape",
+     "text": "Electric vehicles are set to ___ the car industry.",
+     "answers": [
+      "reshape"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A."
+    },
+    {
+     "item": "drive",
+     "text": "Low interest rates helped ___ up house prices.",
+     "answers": [
+      "drive"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **drive up prices**."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn khung cho ý lập luận",
+   "title_en": "Match ideas to frames",
+   "purpose_vi": "Đi từ **ý** đến **khung**, đúng chiều bạn làm khi viết bài.",
+   "instructions_vi": "Chọn khung phù hợp nhất cho mỗi ý.",
+   "instructions_en": "Match each idea to the best frame.",
+   "left_label": "Idea",
+   "right_label": "Best frame",
+   "pairs": [
+    {
+     "item": "play out / unfold in practice",
+     "left": "The theory sounds good, but what happens in real life?",
+     "right": "play out / unfold in practice"
+    },
+    {
+     "item": "prove its lasting value",
+     "left": "After many years, the old system is still useful.",
+     "right": "prove its lasting value"
+    },
+    {
+     "item": "navigate",
+     "left": "Find your way through a complicated system.",
+     "right": "navigate"
+    },
+    {
+     "item": "weigh conflicting …",
+     "left": "Compare priorities that pull in opposite directions.",
+     "right": "weigh conflicting …"
+    },
+    {
+     "item": "test … against evidence",
+     "left": "Check whether a statement is true by looking at the facts.",
+     "right": "test … against evidence"
+    },
+    {
+     "item": "exercise sound judgment",
+     "left": "Make wise decisions when the situation is unclear.",
+     "right": "exercise sound judgment"
+    },
+    {
+     "item": "no less … than",
+     "left": "X is just as important as Y; don't underrate it.",
+     "right": "no less … than"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 6,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer to other topics",
+   "purpose_vi": "Dùng khung ở chủ đề mới để khung trở nên linh hoạt.",
+   "instructions_vi": "Viết lại bằng khung được yêu cầu.",
+   "instructions_en": "Rewrite with the required frame.",
+   "questions": [
+    {
+     "item": "weigh conflicting …",
+     "source": "[Health] Doctors must think about patients' wishes and medical advice, which sometimes disagree.",
+     "task_vi": "Chủ đề Y tế: dùng *weigh … conflicting*.",
+     "must_use": [
+      {
+       "label": "weigh … conflicting",
+       "pattern": "weigh\\w*[^.]*?conflicting"
+      }
+     ],
+     "models": [
+      "Doctors must weigh conflicting priorities: patients' wishes and medical advice.",
+      "Doctors often have to weigh patients' wishes against conflicting medical advice."
+     ],
+     "explain_vi": "Mẫu 2 kết hợp *weigh A against B* và *conflicting*."
+    },
+    {
+     "item": "test … against evidence",
+     "source": "[Crime] Police should check what witnesses say by comparing it with forensic evidence.",
+     "task_vi": "Chủ đề Tội phạm: dùng *test … against evidence*.",
+     "must_use": [
+      {
+       "label": "test … against … evidence",
+       "pattern": "test\\w*[^.]*?against[^.]*?evidence"
+      }
+     ],
+     "models": [
+      "Police should test witness statements against forensic evidence.",
+      "Witness accounts should always be tested against forensic evidence."
+     ],
+     "explain_vi": "Bị động *be tested against* rất tự nhiên trong văn học thuật."
+    },
+    {
+     "item": "navigate",
+     "source": "[Technology] Children need help to move safely through social media.",
+     "task_vi": "Chủ đề Công nghệ: dùng *navigate*.",
+     "must_use": [
+      {
+       "label": "navigate",
+       "pattern": "navigat\\w*"
+      }
+     ],
+     "models": [
+      "Children need guidance to navigate social media safely.",
+      "Young users need support to navigate online spaces safely."
+     ],
+     "explain_vi": "*move safely through* trở thành *navigate … safely*."
+    },
+    {
+     "item": "no less … than",
+     "source": "[Education] Practical skills like cooking are as important as academic subjects.",
+     "task_vi": "Chủ đề Giáo dục: dùng *no less … than*.",
+     "must_use": [
+      {
+       "label": "no less … than",
+       "pattern": "no less \\w+ than"
+      }
+     ],
+     "models": [
+      "Practical skills such as cooking are no less important than academic subjects.",
+      "Life skills like cooking are no less valuable than academic subjects."
+     ],
+     "explain_vi": "*such as* trang trọng hơn *like* khi liệt kê ví dụ."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "minutes": 2,
+   "title_vi": "Chuyển giao nhanh",
+   "title_en": "Quick transfer check",
+   "purpose_vi": "Ba khung còn lại, trong chủ đề mới.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "play out / unfold in practice",
+     "q": "[Economy] Free-trade agreements often ___ very differently in practice than economists predict.",
+     "options": [
+      "play out",
+      "prove out",
+      "navigate",
+      "weigh"
+     ],
+     "answer": 0,
+     "explain_vi": "**play out in practice**."
+    },
+    {
+     "item": "prove its lasting value",
+     "q": "[Culture] Traditional festivals continue to ___ in an increasingly globalised world.",
+     "options": [
+      "prove their lasting value",
+      "prove their lasting values",
+      "navigate their value",
+      "weigh their value"
+     ],
+     "answer": 0,
+     "explain_vi": "*value* không đếm được."
+    },
+    {
+     "item": "exercise sound judgment",
+     "q": "[Work] Managers must ___ when deciding whom to promote.",
+     "options": [
+      "exercise sound judgment",
+      "do sound judgment",
+      "test sound judgment",
+      "navigate sound judgment"
+     ],
+     "answer": 0,
+     "explain_vi": "Collocation cố định là **exercise judgment**."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối: dùng khung của cả hai chu kỳ một cách đúng, nhanh và tự nhiên. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer, write, then compare.",
+   "task_en": "Some people say that schools should focus on teaching facts and knowledge, while others believe they should teach students how to think. Discuss both views and give your own opinion. — Write the body paragraph that presents YOUR opinion (150–200 words).",
+   "task_vi": "Dùng ít nhất 5 khung của chu kỳ B **một cách tự nhiên** và ít nhất 2 cấu trúc của Buổi 3. Nếu tự nhiên, dùng thêm 1–2 khung của chu kỳ A.",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 khung chu kỳ B, đúng giới từ và số ít hay số nhiều",
+    "Không câu nào chứa quá 2 khung",
+    "Có ≥ 2 cấu trúc đã học, cấu trúc 'đánh dấu' chỉ dùng 1 lần",
+    "Có 1 ý chính, giải thích và ví dụ",
+    "Đọc lại: có khung nào chỉ để 'khoe' không?"
+   ],
+   "model": "In my view, schools should prioritise teaching students how to think, although this does not mean that knowledge can be [[sidelined]]. Young people today must [[navigate]] an information environment in which a single search returns hundreds of contradictory answers. Faced with such abundance, they need to learn how to [[weigh conflicting]] sources and to [[test]] persuasive [[claims against evidence]] rather than simply memorising whatever appears first. Only by practising these skills in the classroom can students learn to [[exercise sound judgment]] when the facts are incomplete. This matters because many ideas that sound convincing in theory [[play out]] very differently [[in practice]], whether in personal finance, health or politics. Factual knowledge will, of course, continue to [[prove its lasting value]], since critical thinking depends on having something to think about. Nevertheless, the ability to evaluate information is [[no less]] essential [[than]] the information itself, and it is arguably the skill most likely to remain useful long after specific facts have been forgotten.",
+   "model_note_vi": "Bài mẫu dùng đủ 7 khung của chu kỳ B và 1 khung của chu kỳ A (*sidelined*), không câu nào có quá 2 khung. Có 3 cấu trúc: *Faced with …*, *Only by … can …* (đảo ngữ, 1 lần) và *although …*. Câu cuối dùng *no less … than* để chốt đoạn, đúng chức năng của khung này."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}
