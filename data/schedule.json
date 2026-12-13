@@ -82,6 +82,75 @@
   ]
  },
  {
+  "date": "2026-12-14",
+  "set": "C",
+  "topic": "Tiền bạc & đạo đức (Money & morality)",
+  "session": 1,
+  "total": 4,
+  "kind": "Nạp có chủ đích",
+  "minutes": 10,
+  "url": "lessons/2026-12-14-C-buoi1.html",
+  "key": "v8:Money & morality set C:C:1",
+  "items": [
+   "purely instrumental",
+   "personal autonomy",
+   "instil moral values",
+   "internal standards",
+   "accountability",
+   "ethical judgment",
+   "erode social trust",
+   "wipe out",
+   "earning power",
+   "meet basic living costs"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "set": "C",
+  "topic": "Tiền bạc & đạo đức (Money & morality)",
+  "session": 2,
+  "total": 4,
+  "kind": "Củng cố cách dùng",
+  "minutes": 10,
+  "url": "lessons/2026-12-15-C-buoi2.html",
+  "key": "v8:Money & morality set C:C:2",
+  "items": [
+   "purely instrumental",
+   "personal autonomy",
+   "instil moral values",
+   "internal standards",
+   "accountability",
+   "ethical judgment",
+   "erode social trust",
+   "wipe out",
+   "earning power",
+   "meet basic living costs"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "set": "D",
+  "topic": "Giáo dục, kỹ năng & khung lập luận",
+  "session": 1,
+  "total": 4,
+  "kind": "Nạp có chủ đích",
+  "minutes": 10,
+  "url": "lessons/2026-12-15-D-buoi1.html",
+  "key": "v8:Education & cross-topic frames set D:D:1",
+  "items": [
+   "structured access to",
+   "cultivate technical competence",
+   "ease pressure on",
+   "well-intentioned",
+   "come at the expense of",
+   "elevate … above",
+   "treat … as competing goals",
+   "put … above",
+   "strengthen rather than undermine",
+   "let alone"
+  ]
+ },
+ {
   "date": "2026-12-16",
   "set": "A",
   "topic": "Minimalism frames 1–8 (đánh đổi & thay đổi)",
@@ -123,6 +192,75 @@
   ]
  },
  {
+  "date": "2026-12-16",
+  "set": "D",
+  "topic": "Giáo dục, kỹ năng & khung lập luận",
+  "session": 2,
+  "total": 4,
+  "kind": "Củng cố cách dùng",
+  "minutes": 10,
+  "url": "lessons/2026-12-16-D-buoi2.html",
+  "key": "v8:Education & cross-topic frames set D:D:2",
+  "items": [
+   "structured access to",
+   "cultivate technical competence",
+   "ease pressure on",
+   "well-intentioned",
+   "come at the expense of",
+   "elevate … above",
+   "treat … as competing goals",
+   "put … above",
+   "strengthen rather than undermine",
+   "let alone"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "set": "C",
+  "topic": "Tiền bạc & đạo đức (Money & morality)",
+  "session": 3,
+  "total": 4,
+  "kind": "Sản xuất + cấu trúc",
+  "minutes": 12,
+  "url": "lessons/2026-12-17-C-buoi3.html",
+  "key": "v8:Money & morality set C:C:3",
+  "items": [
+   "purely instrumental",
+   "personal autonomy",
+   "instil moral values",
+   "internal standards",
+   "accountability",
+   "ethical judgment",
+   "erode social trust",
+   "wipe out",
+   "earning power",
+   "meet basic living costs"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "set": "D",
+  "topic": "Giáo dục, kỹ năng & khung lập luận",
+  "session": 3,
+  "total": 4,
+  "kind": "Sản xuất + cấu trúc",
+  "minutes": 12,
+  "url": "lessons/2026-12-18-D-buoi3.html",
+  "key": "v8:Education & cross-topic frames set D:D:3",
+  "items": [
+   "structured access to",
+   "cultivate technical competence",
+   "ease pressure on",
+   "well-intentioned",
+   "come at the expense of",
+   "elevate … above",
+   "treat … as competing goals",
+   "put … above",
+   "strengthen rather than undermine",
+   "let alone"
+  ]
+ },
+ {
   "date": "2026-12-20",
   "set": "A",
   "topic": "Minimalism frames 1–8 (đánh đổi & thay đổi)",
@@ -161,6 +299,52 @@
    "test … against evidence",
    "exercise sound judgment",
    "no less … than"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "set": "C",
+  "topic": "Tiền bạc & đạo đức (Money & morality)",
+  "session": 4,
+  "total": 4,
+  "kind": "Tự động hóa + viết bấm giờ",
+  "minutes": 18,
+  "url": "lessons/2026-12-21-C-buoi4.html",
+  "key": "v8:Money & morality set C:C:4",
+  "items": [
+   "purely instrumental",
+   "personal autonomy",
+   "instil moral values",
+   "internal standards",
+   "accountability",
+   "ethical judgment",
+   "erode social trust",
+   "wipe out",
+   "earning power",
+   "meet basic living costs"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "set": "D",
+  "topic": "Giáo dục, kỹ năng & khung lập luận",
+  "session": 4,
+  "total": 4,
+  "kind": "Tự động hóa + viết bấm giờ",
+  "minutes": 18,
+  "url": "lessons/2026-12-22-D-buoi4.html",
+  "key": "v8:Education & cross-topic frames set D:D:4",
+  "items": [
+   "structured access to",
+   "cultivate technical competence",
+   "ease pressure on",
+   "well-intentioned",
+   "come at the expense of",
+   "elevate … above",
+   "treat … as competing goals",
+   "put … above",
+   "strengthen rather than undermine",
+   "let alone"
   ]
  }
 ]

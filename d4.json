@@ -1,0 +1,475 @@
+{
+ "meta": {
+  "topic_en": "Education & cross-topic frames set D",
+  "topic_vi": "Giáo dục, kỹ năng & khung lập luận",
+  "cycle": "D",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "indigo",
+  "intro_vi": "Buổi cuối bộ D: gọi lại nhanh các khung của cả bốn bộ, dùng ở chủ đề mới, và viết đoạn thân bài bấm giờ.",
+  "intro_en": "Final session of set D.",
+  "items": [
+   {
+    "item": "structured access to",
+    "pattern": "structured access to",
+    "vi": "quyền tiếp cận có hệ thống"
+   },
+   {
+    "item": "cultivate technical competence",
+    "pattern": "cultivat\\w*\\s+(\\w+\\s+){0,2}competence",
+    "vi": "trau dồi năng lực chuyên môn"
+   },
+   {
+    "item": "ease pressure on",
+    "pattern": "eas(e|es|ed|ing)\\s+(the\\s+)?pressure\\s+on",
+    "vi": "giảm tải áp lực cho…"
+   },
+   {
+    "item": "well-intentioned",
+    "pattern": "well-intentioned",
+    "vi": "có thiện ý, có ý định tốt"
+   },
+   {
+    "item": "come at the expense of",
+    "pattern": "c(ome|omes|ame|oming)\\s+at the expense of",
+    "vi": "đánh đổi bằng việc làm tổn hại X"
+   },
+   {
+    "item": "elevate … above",
+    "pattern": "elevat\\w*[^.]*?\\babove\\b",
+    "vi": "đề cao X lên trên Y"
+   },
+   {
+    "item": "treat … as competing goals",
+    "pattern": "treat\\w*[^.]*?as competing (goals|priorities|aims)",
+    "vi": "xem X và Y như hai mục tiêu loại trừ nhau"
+   },
+   {
+    "item": "put … above",
+    "pattern": "\\bput(s|ting)?\\b[^.]*?\\babove\\b",
+    "vi": "đặt X lên trên Y (ưu tiên)"
+   },
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   },
+   {
+    "item": "let alone",
+    "pattern": "let alone",
+    "vi": "huống chi là…"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "erode social trust",
+    "pattern": "erod\\w*[^.]{0,30}?trust",
+    "vi": "làm xói mòn niềm tin xã hội"
+   },
+   {
+    "item": "earning power",
+    "pattern": "earning power",
+    "vi": "năng lực kiếm tiền"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại tốc độ",
+   "title_en": "Speed retrieval",
+   "purpose_vi": "Gọi lại nhanh là dấu hiệu khung đã sẵn sàng cho phòng thi.",
+   "instructions_vi": "Điền một mục, không gợi ý, làm thật nhanh.",
+   "instructions_en": "Fast, no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "structured access to",
+     "text": "Scholarships give talented students structured ___ to elite universities.",
+     "answers": [
+      "access"
+     ],
+     "hint": "",
+     "explain_vi": "**structured access to**."
+    },
+    {
+     "item": "cultivate technical competence",
+     "text": "Hands-on projects ___ technical competence more effectively than lectures.",
+     "answers": [
+      "cultivate"
+     ],
+     "hint": "",
+     "explain_vi": "**cultivate competence**."
+    },
+    {
+     "item": "ease pressure on",
+     "text": "Building affordable housing would ease ___ on city rents.",
+     "answers": [
+      "pressure"
+     ],
+     "hint": "",
+     "explain_vi": "**ease pressure on**."
+    },
+    {
+     "item": "well-intentioned",
+     "text": "Even ___ volunteers can do harm without proper training.",
+     "answers": [
+      "well-intentioned"
+     ],
+     "hint": "",
+     "explain_vi": "**well-intentioned**."
+    },
+    {
+     "item": "come at the expense of",
+     "text": "Longer school days may come at the ___ of children's sleep.",
+     "answers": [
+      "expense"
+     ],
+     "hint": "",
+     "explain_vi": "**at the expense of**."
+    },
+    {
+     "item": "elevate … above",
+     "text": "A culture that ___ wealth above wisdom is unlikely to value teachers.",
+     "answers": [
+      "elevates"
+     ],
+     "hint": "",
+     "explain_vi": "**elevate X above Y** (số ít)."
+    },
+    {
+     "item": "treat … as competing goals",
+     "text": "Treating tradition and progress as ___ goals creates needless conflict.",
+     "answers": [
+      "competing"
+     ],
+     "hint": "",
+     "explain_vi": "**competing goals**."
+    },
+    {
+     "item": "put … above",
+     "text": "Voters punish leaders who ___ personal gain above public service.",
+     "answers": [
+      "put"
+     ],
+     "hint": "",
+     "explain_vi": "**put X above Y**."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "text": "Online learning should strengthen rather than ___ classroom teaching.",
+     "answers": [
+      "undermine"
+     ],
+     "hint": "",
+     "explain_vi": "**rather than undermine**."
+    },
+    {
+     "item": "let alone",
+     "text": "Some pensioners cannot afford heating, let ___ holidays.",
+     "answers": [
+      "alone"
+     ],
+     "hint": "",
+     "explain_vi": "**let alone**."
+    },
+    {
+     "item": "a false choice",
+     "text": "Framing it as freedom versus safety is a ___ choice.",
+     "answers": [
+      "false"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A."
+    },
+    {
+     "item": "erode social trust",
+     "text": "Exam cheating scandals ___ social trust in qualifications.",
+     "answers": [
+      "erode"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "earning power",
+     "text": "Foreign languages increase graduates' ___ power.",
+     "answers": [
+      "earning"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn khung cho ý lập luận",
+   "title_en": "Match ideas to frames",
+   "purpose_vi": "Đi từ **ý** đến **khung**.",
+   "instructions_vi": "Chọn khung phù hợp nhất cho mỗi ý.",
+   "instructions_en": "Match each idea to a frame.",
+   "left_label": "Idea",
+   "right_label": "Best frame",
+   "pairs": [
+    {
+     "item": "structured access to",
+     "left": "Institutions give people organised ways to learn.",
+     "right": "structured access to"
+    },
+    {
+     "item": "cultivate technical competence",
+     "left": "Training builds practical skills over years.",
+     "right": "cultivate technical competence"
+    },
+    {
+     "item": "ease pressure on",
+     "left": "This would reduce the burden on hospitals.",
+     "right": "ease pressure on"
+    },
+    {
+     "item": "well-intentioned",
+     "left": "The plan had good aims but failed.",
+     "right": "well-intentioned"
+    },
+    {
+     "item": "come at the expense of",
+     "left": "We got growth, but the environment paid for it.",
+     "right": "come at the expense of"
+    },
+    {
+     "item": "elevate … above",
+     "left": "Society wrongly values grades more than character.",
+     "right": "elevate … above"
+    },
+    {
+     "item": "treat … as competing goals",
+     "left": "People think you can have only one of the two aims.",
+     "right": "treat … as competing goals"
+    },
+    {
+     "item": "put … above",
+     "left": "Firms care more about profit than safety.",
+     "right": "put … above"
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "left": "It should make things stronger, not weaker.",
+     "right": "strengthen rather than undermine"
+    },
+    {
+     "item": "let alone",
+     "left": "They can't do X, so Y is even more impossible.",
+     "right": "let alone"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 6,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer to other topics",
+   "purpose_vi": "Dùng khung ở chủ đề mới để khung trở nên linh hoạt.",
+   "instructions_vi": "Viết lại bằng khung được yêu cầu.",
+   "instructions_en": "Rewrite with the required frame.",
+   "questions": [
+    {
+     "item": "come at the expense of",
+     "source": "[Tourism] Mass tourism brings money, but local communities suffer because of it.",
+     "task_vi": "Chủ đề Du lịch: dùng *come at the expense of*.",
+     "must_use": [
+      {
+       "label": "come at the expense of",
+       "pattern": "c(ome|omes|ame|oming)\\s+at the expense of"
+      }
+     ],
+     "models": [
+      "The revenue from mass tourism often comes at the expense of local communities.",
+      "Tourist income frequently comes at the expense of residents' quality of life."
+     ],
+     "explain_vi": "Chủ ngữ là lợi ích (*revenue / income*)."
+    },
+    {
+     "item": "treat … as competing goals",
+     "source": "[Technology] Many people think we must choose between innovation and privacy.",
+     "task_vi": "Chủ đề Công nghệ: dùng *treat … as competing goals*.",
+     "must_use": [
+      {
+       "label": "as competing goals",
+       "pattern": "treat\\w*[^.]*?as competing (goals|priorities|aims)"
+      }
+     ],
+     "models": [
+      "Many people treat innovation and privacy as competing goals.",
+      "It is a mistake to treat innovation and privacy as competing goals."
+     ],
+     "explain_vi": "Có thể bác bỏ bằng *It is a mistake to…*."
+    },
+    {
+     "item": "let alone",
+     "source": "[Health] Many rural clinics do not have basic equipment. They certainly do not have specialist doctors.",
+     "task_vi": "Chủ đề Y tế: gộp bằng *let alone*.",
+     "must_use": [
+      {
+       "label": "let alone",
+       "pattern": "let alone"
+      }
+     ],
+     "models": [
+      "Many rural clinics lack basic equipment, let alone specialist doctors.",
+      "Many rural clinics cannot provide basic equipment, let alone specialist care."
+     ],
+     "explain_vi": "*lack* đã mang nghĩa phủ định."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "source": "[Crime] Prison should make offenders' ties to their families stronger, not weaker.",
+     "task_vi": "Chủ đề Tội phạm: dùng *strengthen rather than undermine*.",
+     "must_use": [
+      {
+       "label": "strengthen rather than undermine",
+       "pattern": "strengthen\\w*\\s+rather than undermin\\w*"
+      }
+     ],
+     "models": [
+      "Prison should strengthen rather than undermine offenders' family ties.",
+      "Sentencing should strengthen rather than undermine the family bonds that reduce reoffending."
+     ],
+     "explain_vi": "*family ties* là collocation chuẩn."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "minutes": 2,
+   "title_vi": "Chuyển giao nhanh",
+   "title_en": "Quick transfer check",
+   "purpose_vi": "Các khung còn lại trong chủ đề mới.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "structured access to",
+     "q": "[Health] Community clinics provide ___ to preventive care.",
+     "options": [
+      "structured access",
+      "structured access for",
+      "access of",
+      "structure access"
+     ],
+     "answer": 0,
+     "explain_vi": "**structured access to**."
+    },
+    {
+     "item": "cultivate technical competence",
+     "q": "[Work] On-the-job training helps ___ technical competence.",
+     "options": [
+      "cultivate",
+      "erode",
+      "elevate",
+      "wipe out"
+     ],
+     "answer": 0,
+     "explain_vi": "**cultivate competence**."
+    },
+    {
+     "item": "ease pressure on",
+     "q": "[Transport] A new metro line would ___ on congested roads.",
+     "options": [
+      "ease pressure",
+      "ease pressure for",
+      "ease the pressures of",
+      "eased pressure to"
+     ],
+     "answer": 0,
+     "explain_vi": "**ease pressure on**."
+    },
+    {
+     "item": "well-intentioned",
+     "q": "[Aid] ___ food donations can undercut local farmers.",
+     "options": [
+      "Well-intentioned",
+      "Good-intentioned",
+      "Well-intention",
+      "Intention-well"
+     ],
+     "answer": 0,
+     "explain_vi": "**well-intentioned**."
+    },
+    {
+     "item": "elevate … above",
+     "q": "[Media] Algorithms often ___ outrage above accuracy.",
+     "options": [
+      "elevate",
+      "elevate than",
+      "put than",
+      "erode"
+     ],
+     "answer": 0,
+     "explain_vi": "**elevate X above Y**."
+    },
+    {
+     "item": "put … above",
+     "q": "[Sport] Clubs that ___ profit above fans lose loyalty.",
+     "options": [
+      "put",
+      "put than",
+      "erode",
+      "ease"
+     ],
+     "answer": 0,
+     "explain_vi": "**put X above Y**."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối bộ: dùng khung đúng, nhanh và tự nhiên. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, tự soát và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer and write.",
+   "task_en": "Some people believe that schools should focus on academic subjects that help students get good jobs, rather than on subjects such as art and music. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words) developing ONE clear argument.",
+   "task_vi": "Dùng ít nhất 5 mục của bộ D **một cách tự nhiên** và ít nhất 2 cấu trúc (danh động từ làm chủ ngữ, Rather than…, Adj as it is…).",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục, đúng giới từ và dạng song song",
+    "Không câu nào chứa quá 2 khung",
+    "Có ≥ 2 cấu trúc đã học",
+    "Có 1 ý chính, giải thích và ví dụ"
+   ],
+   "model": "Admittedly, academic subjects give students [[structured access to]] the knowledge that employers demand, and a curriculum built around them can [[cultivate technical competence]] efficiently. Yet [[elevating]] employability [[above]] every other aim of schooling is short-sighted. Sensible as it may seem to cut art and music, such [[well-intentioned]] reforms often [[come at the expense of]] creativity, collaboration and emotional resilience, qualities that employers themselves increasingly value. Moreover, many schools that have reduced arts provision still struggle to raise maths results, [[let alone]] produce the adaptable thinkers a changing economy requires. Rather than [[treating]] academic achievement and creative education [[as competing goals]], policymakers should recognise that each tends to [[strengthen rather than undermine]] the other: students who play an instrument, for example, often develop the discipline and concentration that improve performance in other subjects. A curriculum that [[puts]] test scores [[above]] these broader capacities may produce employable graduates in the short term, but it risks failing both the students and the economy it claims to serve.",
+   "model_note_vi": "Bài mẫu dùng 9 khung, không câu nào có quá 2 khung. Có 3 cấu trúc: danh động từ làm chủ ngữ (*elevating … above … is*), đảo ngữ nhượng bộ (*Sensible as it may seem*) và *Rather than treating …*. Lập luận: nhượng bộ → phản bác → hệ quả → bằng chứng → giải pháp → ví dụ → kết luận."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

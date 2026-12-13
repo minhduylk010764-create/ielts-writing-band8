@@ -1,0 +1,608 @@
+{
+ "meta": {
+  "topic_en": "Money & morality set C",
+  "topic_vi": "Tiền bạc & đạo đức",
+  "cycle": "C",
+  "total_cycles": 2,
+  "session": 3,
+  "total_sessions": 4,
+  "day": 4,
+  "title_vi": "Sản xuất có kiểm soát + cấu trúc",
+  "title_en": "Controlled production with structures",
+  "theme": "amber",
+  "intro_vi": "Ghép 10 mục vào 3 cấu trúc band 8 và ôn xen kẽ 4 khung đã học.",
+  "intro_en": "Combine items with structures; review earlier frames.",
+  "items": [
+   {
+    "item": "purely instrumental",
+    "pattern": "purely instrumental",
+    "vi": "thuần túy mang tính công cụ"
+   },
+   {
+    "item": "personal autonomy",
+    "pattern": "personal autonomy",
+    "vi": "quyền tự chủ cá nhân"
+   },
+   {
+    "item": "instil moral values",
+    "pattern": "instill?\\w*\\s+(\\w+\\s+){0,2}values",
+    "vi": "bồi đắp giá trị đạo đức"
+   },
+   {
+    "item": "internal standards",
+    "pattern": "internal(ised|ized)?\\s+(moral\\s+)?standards",
+    "vi": "chuẩn mực nội tại"
+   },
+   {
+    "item": "accountability",
+    "pattern": "accountab\\w*",
+    "vi": "trách nhiệm giải trình"
+   },
+   {
+    "item": "ethical judgment",
+    "pattern": "ethical judge?ment",
+    "vi": "khả năng phán đoán đạo đức"
+   },
+   {
+    "item": "erode social trust",
+    "pattern": "erod\\w*[^.]{0,30}?trust",
+    "vi": "làm xói mòn niềm tin xã hội"
+   },
+   {
+    "item": "wipe out",
+    "pattern": "\\bwip(e|es|ed|ing)\\b[^.]{0,30}?\\bout\\b",
+    "vi": "quét sạch, làm mất trắng"
+   },
+   {
+    "item": "earning power",
+    "pattern": "earning power",
+    "vi": "năng lực kiếm tiền"
+   },
+   {
+    "item": "meet basic living costs",
+    "pattern": "(meet|cover)\\w*\\s+(\\w+\\s+){0,2}living costs",
+    "vi": "trang trải chi phí sinh hoạt cơ bản"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "drive",
+    "pattern": "\\bdriv(e|es|ing|en)\\b|\\bdrove\\b",
+    "vi": "thúc đẩy, là động lực chính"
+   },
+   {
+    "item": "sideline",
+    "pattern": "sidelin\\w*",
+    "vi": "gạt ra bên lề, xem nhẹ"
+   },
+   {
+    "item": "exercise sound judgment",
+    "pattern": "exercis\\w*\\s+(sound|good)\\s+judge?ment",
+    "vi": "đưa ra phán đoán sáng suốt"
+   },
+   {
+    "item": "weigh conflicting …",
+    "pattern": "weigh\\w*[^.]*?conflicting",
+    "vi": "cân nhắc những [ưu tiên / nguồn tin] mâu thuẫn"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại không gợi ý + ôn xen kẽ",
+   "title_en": "No-hint retrieval + review",
+   "purpose_vi": "Trộn từ mới với khung cũ giúp bạn chọn đúng giữa nhiều lựa chọn.",
+   "instructions_vi": "Điền một mục của bộ C hoặc khung đã học. Không có gợi ý.",
+   "instructions_en": "Fill in an item from set C or earlier frames.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "purely instrumental",
+     "text": "Viewing friendship as purely ___ — useful only for networking — misses its real value.",
+     "answers": [
+      "instrumental"
+     ],
+     "hint": "",
+     "explain_vi": "**purely instrumental**."
+    },
+    {
+     "item": "personal autonomy",
+     "text": "Welfare should support, not undermine, people's personal ___.",
+     "answers": [
+      "autonomy"
+     ],
+     "hint": "",
+     "explain_vi": "**personal autonomy**."
+    },
+    {
+     "item": "instil moral values",
+     "text": "Religious communities often help ___ moral values in the young.",
+     "answers": [
+      "instil",
+      "instill"
+     ],
+     "hint": "",
+     "explain_vi": "**instil values in**."
+    },
+    {
+     "item": "internal standards",
+     "text": "Professionals with strong internal ___ rarely need strict supervision.",
+     "answers": [
+      "standards"
+     ],
+     "hint": "",
+     "explain_vi": "**internal standards**."
+    },
+    {
+     "item": "accountability",
+     "text": "Independent audits are essential to ensure ___ in charities.",
+     "answers": [
+      "accountability"
+     ],
+     "hint": "",
+     "explain_vi": "**ensure accountability**."
+    },
+    {
+     "item": "ethical judgment",
+     "text": "Social media users need ___ judgment as well as technical skills.",
+     "answers": [
+      "ethical"
+     ],
+     "hint": "",
+     "explain_vi": "**ethical judgment**."
+    },
+    {
+     "item": "erode social trust",
+     "text": "Unfair court decisions can steadily ___ social trust.",
+     "answers": [
+      "erode"
+     ],
+     "hint": "",
+     "explain_vi": "**erode social trust**."
+    },
+    {
+     "item": "wipe out",
+     "text": "A drought could ___ out an entire year's harvest.",
+     "answers": [
+      "wipe"
+     ],
+     "hint": "",
+     "explain_vi": "**wipe out a harvest**."
+    },
+    {
+     "item": "earning power",
+     "text": "Language skills can significantly boost a worker's ___ power.",
+     "answers": [
+      "earning"
+     ],
+     "hint": "",
+     "explain_vi": "**earning power**."
+    },
+    {
+     "item": "meet basic living costs",
+     "text": "In expensive cities, even two incomes may not ___ basic living costs.",
+     "answers": [
+      "meet",
+      "cover"
+     ],
+     "hint": "",
+     "explain_vi": "**meet living costs**."
+    },
+    {
+     "item": "drive",
+     "text": "Consumer confidence continues to ___ economic growth.",
+     "answers": [
+      "drive"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **drive growth**."
+    },
+    {
+     "item": "sideline",
+     "text": "Ethics courses are often ___ in business schools.",
+     "answers": [
+      "sidelined"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **be sidelined**."
+    },
+    {
+     "item": "exercise sound judgment",
+     "text": "Managers must ___ sound judgment when rules are unclear.",
+     "answers": [
+      "exercise"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn B: **exercise sound judgment**."
+    },
+    {
+     "item": "weigh conflicting …",
+     "text": "Judges must weigh ___ interests fairly.",
+     "answers": [
+      "conflicting"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn B: **weigh conflicting interests**."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "structures",
+   "minutes": 3,
+   "title_vi": "3 cấu trúc cho chủ đề tiền bạc và đạo đức",
+   "title_en": "Three structures",
+   "purpose_vi": "Các cấu trúc này giúp nhấn mạnh và cân bằng lập luận về giá trị.",
+   "instructions_vi": "Đọc công thức, ví dụ và lỗi hay gặp.",
+   "instructions_en": "Study.",
+   "cards": [
+    {
+     "name_en": "Concession with while",
+     "name_vi": "Nhượng bộ với While",
+     "form": "While + S + V …, S + V …",
+     "function_vi": "Thừa nhận giá trị của tiền rồi chuyển sang giá trị đạo đức.",
+     "example": "While a high salary brings [[personal autonomy]], it cannot replace [[internal standards]] of conduct.",
+     "pitfall_vi": "Không viết *While …, but …*."
+    },
+    {
+     "name_en": "Unless-clause",
+     "name_vi": "Điều kiện với Unless",
+     "form": "Unless + S + V (hiện tại), S + will / can + V",
+     "function_vi": "Cảnh báo hậu quả nếu thiếu một điều kiện.",
+     "example": "Unless executives are held accountable, scandals will continue to [[erode social trust]].",
+     "pitfall_vi": "Mệnh đề *Unless* không dùng *not* (*Unless they are not held…* là sai) và không dùng *will*."
+    },
+    {
+     "name_en": "Participle clause of result",
+     "name_vi": "Phân từ chỉ kết quả",
+     "form": "S + V …, + V-ing …",
+     "function_vi": "Nối sự kiện với hệ quả tài chính.",
+     "example": "The bank collapsed suddenly, [[wiping out]] the savings of thousands of customers.",
+     "pitfall_vi": "Chủ ngữ ngầm của V-ing phải là cả sự kiện ở mệnh đề trước."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Ghép câu: từ + cấu trúc",
+   "title_en": "Combine: item + structure",
+   "purpose_vi": "Xử lý cùng lúc từ vựng và ngữ pháp.",
+   "instructions_vi": "Ghép theo đúng cấu trúc và từ được yêu cầu.",
+   "instructions_en": "Combine.",
+   "questions": [
+    {
+     "item": "personal autonomy",
+     "source": "(1) A high salary gives people the freedom to decide about their lives. (2) It cannot give them good moral principles.",
+     "task_vi": "Ghép bằng *While …,* và dùng *personal autonomy*.",
+     "must_use": [
+      {
+       "label": "While …,",
+       "pattern": "^\\s*while\\b[^,]+,"
+      },
+      {
+       "label": "personal autonomy",
+       "pattern": "personal autonomy"
+      }
+     ],
+     "models": [
+      "While a high salary brings personal autonomy, it cannot provide sound moral principles.",
+      "While a high income grants personal autonomy, it cannot instil moral values."
+     ],
+     "explain_vi": "Có *While* thì bỏ *but*."
+    },
+    {
+     "item": "accountability",
+     "source": "(1) Executives may not be held responsible for misconduct. (2) Then scandals will continue.",
+     "task_vi": "Ghép bằng *Unless …,* và dùng *accountable / accountability*.",
+     "must_use": [
+      {
+       "label": "Unless …",
+       "pattern": "^\\s*unless\\b"
+      },
+      {
+       "label": "accountable",
+       "pattern": "accountab\\w*"
+      }
+     ],
+     "models": [
+      "Unless executives are held accountable for misconduct, scandals will continue.",
+      "Unless there is genuine accountability for misconduct, corporate scandals will persist."
+     ],
+     "explain_vi": "*Unless* đã mang nghĩa phủ định nên không thêm *not*."
+    },
+    {
+     "item": "wipe out",
+     "source": "(1) The stock market crashed in 2008. (2) This destroyed the savings of millions of people.",
+     "task_vi": "Ghép bằng mệnh đề phân từ và dùng *wipe out*.",
+     "must_use": [
+      {
+       "label": "wiping out",
+       "pattern": ",\\s*wiping\\s+out"
+      }
+     ],
+     "models": [
+      "The stock market crashed in 2008, wiping out the savings of millions of people.",
+      "In 2008 the stock market crashed, wiping out millions of people's savings."
+     ],
+     "explain_vi": "*This destroyed…* thành *, wiping out…*."
+    },
+    {
+     "item": "erode social trust",
+     "source": "(1) Politicians lie repeatedly. (2) Society slowly stops trusting institutions.",
+     "task_vi": "Ghép bằng mệnh đề phân từ hoặc *thereby*, dùng *erode social trust*.",
+     "must_use": [
+      {
+       "label": "erode … trust",
+       "pattern": "erod\\w*[^.]{0,30}?trust"
+      },
+      {
+       "label": ", (thereby) V-ing",
+       "pattern": ",\\s*(thereby\\s+)?\\w+ing\\b"
+      }
+     ],
+     "models": [
+      "Politicians who lie repeatedly undermine institutions, thereby eroding social trust.",
+      "Repeated lies by politicians damage institutions, gradually eroding social trust."
+     ],
+     "explain_vi": "Mệnh đề phân từ nối hành động với hệ quả lâu dài."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Dịch ý Việt → câu Task 2",
+   "title_en": "Vietnamese idea to Task 2 sentence",
+   "purpose_vi": "Tự tìm từ phù hợp cho một ý.",
+   "instructions_vi": "Diễn đạt tự nhiên, không dịch từng chữ.",
+   "instructions_en": "Express naturally.",
+   "questions": [
+    {
+     "item": "instil moral values",
+     "source": "Gia đình là nơi đầu tiên bồi đắp giá trị đạo đức cho trẻ.",
+     "task_vi": "Dùng *instil*.",
+     "must_use": [
+      {
+       "label": "instil",
+       "pattern": "instill?\\w*"
+      }
+     ],
+     "models": [
+      "The family is the first place where moral values are instilled in children.",
+      "Families are the first to instil moral values in children."
+     ],
+     "explain_vi": "Bị động *values are instilled in* cũng rất tự nhiên."
+    },
+    {
+     "item": "ethical judgment",
+     "source": "Bác sĩ cần khả năng phán đoán đạo đức tốt khi phải quyết định ai được điều trị trước.",
+     "task_vi": "Dùng *ethical judgment*.",
+     "must_use": [
+      {
+       "label": "ethical judgment",
+       "pattern": "ethical judge?ment"
+      }
+     ],
+     "models": [
+      "Doctors need sound ethical judgment when deciding which patients to treat first.",
+      "Deciding whom to treat first requires sound ethical judgment from doctors."
+     ],
+     "explain_vi": "'ai được điều trị trước' = *which patients to treat first*."
+    },
+    {
+     "item": "earning power",
+     "source": "Học nghề có thể nâng cao đáng kể năng lực kiếm tiền của người trẻ.",
+     "task_vi": "Dùng *earning power*.",
+     "must_use": [
+      {
+       "label": "earning power",
+       "pattern": "earning power"
+      }
+     ],
+     "models": [
+      "Vocational training can significantly boost young people's earning power.",
+      "Apprenticeships can considerably increase the earning power of young people."
+     ],
+     "explain_vi": "*boost / increase earning power*."
+    },
+    {
+     "item": "meet basic living costs",
+     "source": "Ở các thành phố lớn, lương tối thiểu không đủ để trang trải chi phí sinh hoạt cơ bản.",
+     "task_vi": "Dùng *meet basic living costs*.",
+     "must_use": [
+      {
+       "label": "meet/cover … living costs",
+       "pattern": "(meet|cover)\\w*\\s+(\\w+\\s+){0,2}living costs"
+      }
+     ],
+     "models": [
+      "In major cities, the minimum wage is not enough to meet basic living costs.",
+      "In large cities, the minimum wage fails to cover basic living costs."
+     ],
+     "explain_vi": "'không đủ để' = *is not enough to / fails to*."
+    },
+    {
+     "item": "purely instrumental",
+     "source": "Với nhiều sinh viên, bằng đại học chỉ có giá trị như một công cụ để kiếm việc.",
+     "task_vi": "Dùng *purely instrumental*.",
+     "must_use": [
+      {
+       "label": "purely instrumental",
+       "pattern": "purely instrumental"
+      }
+     ],
+     "models": [
+      "For many students, the value of a degree is purely instrumental: it is simply a route to employment.",
+      "Many students see a university degree in purely instrumental terms, as a means of getting a job."
+     ],
+     "explain_vi": "*in purely instrumental terms* là một biến thể rất tự nhiên."
+    },
+    {
+     "item": "internal standards",
+     "source": "Người có chuẩn mực đạo đức bên trong vững vàng sẽ không gian lận dù không ai giám sát.",
+     "task_vi": "Dùng *internal / internalised standards*.",
+     "must_use": [
+      {
+       "label": "internal standards",
+       "pattern": "internal(ised|ized)?\\s+(moral\\s+)?standards"
+      }
+     ],
+     "models": [
+      "People with strong internalised moral standards do not cheat, even when no one is watching.",
+      "Those with firm internal standards refuse to cheat even without supervision."
+     ],
+     "explain_vi": "'dù không ai giám sát' = *even when no one is watching / even without supervision*."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 3,
+   "title_vi": "Câu nào tự nhiên hơn?",
+   "title_en": "Which version sounds more natural?",
+   "purpose_vi": "Chính xác quan trọng hơn hoa mỹ.",
+   "instructions_vi": "Chọn câu tốt hơn.",
+   "instructions_en": "Choose the better version.",
+   "questions": [
+    {
+     "item": "purely instrumental",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Money has purely instrumental value.",
+      "Money is purely instrumental and instrumentally useful as a tool."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 lặp nghĩa ba lần (*instrumental*, *instrumentally*, *tool*)."
+    },
+    {
+     "item": "personal autonomy",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "A stable job increases personal autonomy.",
+      "A stable job increases personal autonomies of people."
+     ],
+     "answer": 0,
+     "explain_vi": "*autonomy* không đếm được."
+    },
+    {
+     "item": "instil moral values",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Teachers instil values in pupils.",
+      "Teachers instil values to pupils."
+     ],
+     "answer": 0,
+     "explain_vi": "Giới từ đúng là *in*."
+    },
+    {
+     "item": "internal standards",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Internalised standards guide ethical behaviour.",
+      "A moral compass inside the heart always guides people like a lighthouse."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 chồng hai ẩn dụ sáo mòn."
+    },
+    {
+     "item": "accountability",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Leaders must be held accountable.",
+      "Leaders must be held accountability."
+     ],
+     "answer": 0,
+     "explain_vi": "Sau *be held* dùng tính từ."
+    },
+    {
+     "item": "ethical judgment",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Lawyers need sound ethical judgment.",
+      "Lawyers need sound ethic judgments of ethics."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 sai dạng từ và lặp nghĩa."
+    },
+    {
+     "item": "erode social trust",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Corruption erodes trust in institutions.",
+      "Corruption erodes trust on institutions."
+     ],
+     "answer": 0,
+     "explain_vi": "*trust in*."
+    },
+    {
+     "item": "wipe out",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The floods wiped out the harvest.",
+      "The floods wiped out away the harvest."
+     ],
+     "answer": 0,
+     "explain_vi": "Không thêm *away*."
+    },
+    {
+     "item": "earning power",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "A degree boosts earning power.",
+      "A degree boosts the power to earn powerful money."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 vụng và lặp từ."
+    },
+    {
+     "item": "meet basic living costs",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Many families struggle to meet basic living costs.",
+      "Many families struggle to afford for basic living costs."
+     ],
+     "answer": 0,
+     "explain_vi": "*afford* không đi với *for*."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "write",
+   "minutes": 5,
+   "title_vi": "Viết câu chủ đề + triển khai",
+   "title_en": "Topic sentence + development",
+   "purpose_vi": "Bạn tự chọn từ và cấu trúc cho ý của chính mình.",
+   "instructions_vi": "Viết 1 câu chủ đề và 2–3 câu triển khai. Thầy sẽ chấm phần này.",
+   "instructions_en": "Write; your teacher will mark this.",
+   "task_en": "Some people think that schools should teach students how to manage money rather than focusing on moral education. Write a topic sentence and 2–3 supporting sentences (70–100 words) giving YOUR view. Use at least 3 items from set C and 1 structure from Section 2.",
+   "task_vi": "Gợi ý: năng lực kiếm tiền, trang trải chi phí, giá trị đạo đức, trách nhiệm giải trình.",
+   "word_min": 70,
+   "word_max": 100,
+   "timer_minutes": 6,
+   "target_min": 3,
+   "checklist": [
+    "Dùng ≥ 3 mục của bộ C, đúng giới từ",
+    "Có ≥ 1 cấu trúc của Phần 2",
+    "Không câu nào chứa quá 2 mục"
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

@@ -1,0 +1,572 @@
+{
+ "meta": {
+  "topic_en": "Minimalism frames",
+  "topic_vi": "Khung lập luận · Minimalism",
+  "cycle": "A",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 4,
+  "day": 1,
+  "title_vi": "Nạp có chủ đích",
+  "title_en": "Noticing & first retrieval",
+  "theme": "slate",
+  "intro_vi": "Hôm nay bạn làm quen với 8 khung lập luận nhóm A–B (đặt vấn đề, sự đánh đổi, mô tả thay đổi). Bạn sẽ thấy chúng trong bài, hiểu cách dùng và tự gọi lại ngay trong buổi.",
+  "intro_en": "Meet 8 argument frames, see them in an essay, learn how they behave, and retrieve them straight away.",
+  "items": [
+   {
+    "item": "devote … at the expense of",
+    "pattern": "devot\\w*[^.]*?at the expense of",
+    "vi": "dồn nguồn lực cho A, hy sinh B"
+   },
+   {
+    "item": "the case for … rests on",
+    "pattern": "case (for|against)[^.]*?rests? on",
+    "vi": "lập luận ủng hộ X dựa trên Y"
+   },
+   {
+    "item": "a sensible response to the demands of",
+    "pattern": "sensible response to the demands of",
+    "vi": "cách ứng phó hợp lý trước áp lực của…"
+   },
+   {
+    "item": "sideline",
+    "pattern": "sidelin\\w*",
+    "vi": "gạt ra bên lề, xem nhẹ"
+   },
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "reshape",
+    "pattern": "reshap\\w*",
+    "vi": "định hình lại"
+   },
+   {
+    "item": "drive",
+    "pattern": "\\bdriv(e|es|ing|en)\\b|\\bdrove\\b",
+    "vi": "thúc đẩy, là động lực chính"
+   },
+   {
+    "item": "face a shrinking pool of",
+    "pattern": "shrinking pool of",
+    "vi": "nguồn [lựa chọn] ngày càng thu hẹp"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "pretest",
+   "minutes": 3,
+   "title_vi": "Bạn sẽ viết thế nào?",
+   "title_en": "Try it first",
+   "purpose_vi": "Tự viết trước bằng vốn hiện có giúp bạn thấy rõ khoảng cách giữa câu band 7 và câu band 8, nhờ đó nhớ khung lâu hơn.",
+   "instructions_vi": "Viết nhanh mỗi ý bằng tiếng Anh, không tra từ, rồi bấm xem câu band 8 để so sánh.",
+   "instructions_en": "Write each idea quickly, then reveal the band-8 version.",
+   "prompts": [
+    {
+     "item": "devote … at the expense of",
+     "vi": "Nhiều thành phố dồn ngân sách cho đường cao tốc nhưng lại bỏ bê giao thông công cộng.",
+     "model": "Many cities [[devote]] their budgets to motorways [[at the expense of]] public transport.",
+     "note_vi": "Một khung câu gói trọn cả hai vế 'dồn cho A' và 'làm thiệt B'. Không cần *but they ignore…*."
+    },
+    {
+     "item": "a false choice",
+     "vi": "Bắt người ta chọn giữa tăng trưởng kinh tế và lối sống tối giản là một lựa chọn sai, vì có thể có cả hai.",
+     "model": "Forcing people to choose between economic growth and a simpler lifestyle is [[a false choice]]; societies can pursue both.",
+     "note_vi": "*a false choice* bác bỏ chính cách đặt vấn đề. Đây là vũ khí rất mạnh cho đề *To what extent* và *Discuss both views*."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "vi": "Người trẻ ở các thành phố lớn có ngày càng ít lựa chọn nhà ở vừa túi tiền.",
+     "model": "Young people in major cities [[face a shrinking pool of]] affordable homes.",
+     "note_vi": "*fewer and fewer* là cách nói band 6–7. *a shrinking pool of* vừa gọn vừa học thuật."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "model_text",
+   "minutes": 5,
+   "title_vi": "Đọc đoạn mẫu band 9",
+   "title_en": "Notice the frames in context",
+   "purpose_vi": "Gặp cả 8 khung trong một bài lập luận thật giúp bạn thấy mỗi khung làm nhiệm vụ gì trong bài: mở đoạn, nhượng bộ, phản biện hay kết luận.",
+   "instructions_vi": "Đọc kỹ hai đoạn. Chú ý phần được tô màu và từ đứng trước hoặc sau nó. Sau đó trả lời câu hỏi.",
+   "instructions_en": "Read carefully and notice the highlighted frames.",
+   "question_en": "Some people believe that owning fewer possessions leads to a happier life. To what extent do you agree or disagree?",
+   "paragraphs": [
+    "[[The case for]] minimalism [[rests on]] a simple observation: beyond a certain point, additional possessions rarely make people happier. In many wealthy societies, households [[devote]] so much time to earning and spending that they do so [[at the expense of]] relationships, rest and health. Seen in this light, owning less is not an eccentric lifestyle but [[a sensible response to the demands of]] modern working life.",
+    "Nevertheless, it would be simplistic to treat consumption as the enemy. Consumer spending [[drives]] economic growth and sustains millions of jobs, and the rise of second-hand platforms is already [[reshaping]] the retail industry. A wholesale shift towards minimalism could easily [[sideline]] the shop workers whose livelihoods depend on that spending. Moreover, many young adults, who already [[face a shrinking pool of]] affordable homes, embrace a pared-down lifestyle out of necessity rather than conviction. Framing the debate as happiness versus prosperity is therefore [[a false choice]]: societies can consume more thoughtfully without abandoning growth altogether."
+   ],
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "q": "Trong đoạn 1, *at the expense of* nối điều gì với điều gì?",
+     "options": [
+      "what households spend time on (earning, spending) with what suffers (relationships, rest, health)",
+      "two equally positive outcomes",
+      "a problem with its solution"
+     ],
+     "answer": 0,
+     "explain_vi": "Khung *devote [time] to A at the expense of B*: A là thứ được dồn nguồn lực, B là thứ bị hy sinh. Đây là khung chuẩn cho mọi đề so sánh hai ưu tiên."
+    },
+    {
+     "item": "the case for … rests on",
+     "q": "Sau *The case for minimalism*, động từ nào được dùng?",
+     "options": [
+      "rests on",
+      "bases on",
+      "relies in",
+      "stands for"
+     ],
+     "answer": 0,
+     "explain_vi": "**rest on** là nội động từ, dùng ở thể chủ động. *base* phải dùng bị động (*is based on*), nên *bases on* sai. *relies in* sai giới từ."
+    },
+    {
+     "item": "a false choice",
+     "q": "Tác giả gọi 'happiness versus prosperity' là *a false choice* vì…",
+     "options": [
+      "societies can achieve both at once",
+      "prosperity matters more than happiness",
+      "happiness cannot be measured"
+     ],
+     "answer": 0,
+     "explain_vi": "*a false choice* nghĩa là đề bài ép chọn A hoặc B, trong khi thực tế có thể có cả hai. Vế sau dấu hai chấm (*societies can consume more thoughtfully without abandoning growth*) chứng minh điều đó."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "profiles",
+   "minutes": 8,
+   "title_vi": "Thẻ khung: đoán trước, lật sau",
+   "title_en": "Frame cards: guess, then reveal",
+   "purpose_vi": "Ở band 8, biết một khung nghĩa là biết từ đi kèm, giới từ, register và những bẫy hay gặp, không chỉ biết nghĩa.",
+   "instructions_vi": "Đọc câu ví dụ, đoán nghĩa trong đầu rồi mới bấm lật. Đọc kỹ phần bẫy cho người Việt.",
+   "instructions_en": "Read the example, guess, then reveal. Study the trap for Vietnamese learners.",
+   "cards": [
+    {
+     "item": "devote … at the expense of",
+     "pos": "frame",
+     "example": "Many governments [[devote]] vast sums to motorways [[at the expense of]] public transport.",
+     "en_def": "to give time, money or attention to A in a way that makes B suffer",
+     "vi": "dồn nguồn lực cho A và vì thế làm thiệt hại B",
+     "collocations": [
+      "devote time / resources / funds to sth",
+      "devote a large share of the budget to sth",
+      "at the expense of quality / public health / long-term growth"
+     ],
+     "pattern": "devote + **nguồn lực** + **to** + N / V-ing + **at the expense of** + N / V-ing",
+     "register": "Trang trọng. Rất hợp đoạn so sánh hai ưu tiên.",
+     "connotation": "Phê phán: B bị hy sinh một cách đáng tiếc.",
+     "pitfall_vi": "Sau *devote … to*, phải dùng **N hoặc V-ing**, vì *to* ở đây là giới từ. Người Việt hay viết *devote time to study*.",
+     "wrong": "Students devote too much time to memorise vocabulary at the expense of speaking.",
+     "right": "Students devote too much time to memorising vocabulary at the expense of speaking practice.",
+     "contrast_vi": "*at the cost of* gần nghĩa, nhấn vào cái giá phải trả. *instead of* trung tính, không có ý 'bị tổn hại'.",
+     "family": "devoted (adj); *at sb's expense* (chế giễu ai) là một nghĩa khác."
+    },
+    {
+     "item": "the case for … rests on",
+     "pos": "frame",
+     "example": "[[The case for]] a four-day week [[rests on]] evidence that well-rested employees are more productive.",
+     "en_def": "the main argument supporting X depends on Y",
+     "vi": "lập luận ủng hộ X dựa trên nền tảng Y",
+     "collocations": [
+      "the case for / against sth",
+      "make a strong case for sth",
+      "rests largely / primarily on",
+      "rest on the assumption that…"
+     ],
+     "pattern": "The case for/against + N / V-ing + **rests on** + N / the assumption that + clause",
+     "register": "Học thuật, khách quan",
+     "connotation": "Trung tính. Rất hợp làm câu mở đoạn trình bày quan điểm.",
+     "pitfall_vi": "Dùng *rest on*, không dùng *base on*, vì *base* phải ở thể bị động (*is based on*). *The case* là số ít, nên động từ là *rests*.",
+     "wrong": "The case for remote work bases on lower commuting costs.",
+     "right": "The case for remote work rests on lower commuting costs.",
+     "contrast_vi": "*The push for* mang giọng báo chí, chỉ việc vận động. *The case for* là lập luận lý tính, đúng giọng Task 2.",
+     "family": "a compelling / weak case; *make the case that…*"
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "pos": "frame",
+     "example": "For many families, downsizing is [[a sensible response to the demands of]] rising living costs.",
+     "en_def": "a reasonable, practical reaction to the pressures created by sth",
+     "vi": "một cách ứng phó hợp lý trước áp lực / đòi hỏi của…",
+     "collocations": [
+      "a sensible / pragmatic / measured response to",
+      "the demands of modern life / an ageing population / the job market"
+     ],
+     "pattern": "be / seem + **a sensible response to the demands of** + N",
+     "register": "Trang trọng nhưng ôn hòa",
+     "connotation": "Khen có chừng mực. Rất hợp đoạn nhượng bộ (*While X may be a sensible response to…, …*).",
+     "pitfall_vi": "Hai lỗi hay gặp: nhầm *sensible* (hợp lý) với *sensitive* (nhạy cảm), và viết *response for*. Giới từ đúng là **to**. *demands* luôn ở dạng số nhiều trong cụm này.",
+     "wrong": "Working from home is a sensitive answer for the demand of city life.",
+     "right": "Working from home is a sensible response to the demands of city life.",
+     "contrast_vi": "*a reasonable response* trung tính hơn. *a knee-jerk response* là phản ứng vội vàng, mang nghĩa tiêu cực.",
+     "family": "sensibly (adv)"
+    },
+    {
+     "item": "sideline",
+     "pos": "v",
+     "ipa": "/ˈsaɪdlaɪn/",
+     "example": "Exam-driven curricula often [[sideline]] arts education.",
+     "en_def": "to treat sth or sb as less important; to push them to the edge",
+     "vi": "gạt ra bên lề, xem nhẹ vai trò",
+     "collocations": [
+      "sideline arts education / preventive care",
+      "be sidelined in favour of sth",
+      "increasingly sidelined"
+     ],
+     "pattern": "sideline + N · **be sidelined (in favour of …)**, dạng bị động rất phổ biến",
+     "register": "Trung tính đến trang trọng",
+     "connotation": "Phê phán nhẹ: thứ bị gạt đi lẽ ra là quan trọng.",
+     "pitfall_vi": "Không thêm *out / away*. *sideline* là xem nhẹ chứ không phải xóa bỏ: thứ bị *sideline* vẫn còn tồn tại.",
+     "wrong": "The government sidelined out environmental concerns.",
+     "right": "Environmental concerns were sidelined in favour of economic growth.",
+     "contrast_vi": "*ignore* là phớt lờ hoàn toàn. *neglect* là bỏ bê, không chăm sóc. *sideline* là vẫn còn nhưng bị đẩy xuống hàng thứ yếu.",
+     "family": "*on the sidelines* = đứng ngoài cuộc"
+    },
+    {
+     "item": "a false choice",
+     "pos": "frame",
+     "example": "Choosing between economic growth and clean air is [[a false choice]].",
+     "en_def": "a situation presented as having only two options when both (or others) are possible",
+     "vi": "lựa chọn giả: bị ép chọn một trong hai, trong khi có thể có cả hai",
+     "collocations": [
+      "present / pose a false choice between A and B",
+      "a false dichotomy",
+      "This is a false choice."
+     ],
+     "pattern": "Choosing between A and B **is a false choice** · present **a false choice between** A and B",
+     "register": "Học thuật, giọng phản biện",
+     "connotation": "Bác bỏ cách đặt vấn đề. Rất mạnh trong đề *To what extent* và *Discuss both views*.",
+     "pitfall_vi": "Chủ ngữ phải là **sự lựa chọn hoặc cách đặt vấn đề**, không phải một trong hai vế. Viết *Economic growth is a false choice* là sai.",
+     "wrong": "Economic growth is a false choice.",
+     "right": "Forcing people to choose between economic growth and clean air is a false choice.",
+     "contrast_vi": "*a false dichotomy* đồng nghĩa và học thuật hơn. *a dilemma* là thế khó thật sự, khi phải chọn và cả hai đều có cái giá.",
+     "family": ""
+    },
+    {
+     "item": "reshape",
+     "pos": "v",
+     "ipa": "/ˌriːˈʃeɪp/",
+     "example": "Streaming services have [[reshaped]] how audiences consume music.",
+     "en_def": "to change the structure or nature of sth significantly",
+     "vi": "định hình lại, thay đổi cấu trúc hoặc cách vận hành",
+     "collocations": [
+      "reshape an industry / urban mobility / daily life",
+      "fundamentally / profoundly reshape",
+      "reshape how / the way people …"
+     ],
+     "pattern": "reshape + N · reshape **how** + S + V",
+     "register": "Trang trọng",
+     "connotation": "Trung tính. Mạnh và cụ thể hơn *change*.",
+     "pitfall_vi": "Không dùng cho thay đổi nhỏ (*reshape the price* là sai). Không viết *reshape sb to do sth*, mà dùng *reshape how S V*.",
+     "wrong": "Smartphones reshape people to read news online.",
+     "right": "Smartphones have reshaped how people read the news.",
+     "contrast_vi": "*transform* mạnh hơn, đổi hẳn bản chất. *alter* trung tính. *reshape* nhấn vào cấu trúc và cách vận hành.",
+     "family": "reshaping (n)"
+    },
+    {
+     "item": "drive",
+     "pos": "v",
+     "example": "Investment in research [[drives]] innovation.",
+     "en_def": "to be the main force that causes sth to happen or increase",
+     "vi": "thúc đẩy, là động lực chính tạo ra…",
+     "collocations": [
+      "drive growth / innovation / demand / productivity / change",
+      "drive up prices / costs",
+      "be driven by"
+     ],
+     "pattern": "drive + N · **drive up** + giá / chi phí · be driven by + N",
+     "register": "Trung tính đến trang trọng",
+     "connotation": "Trung tính: có thể tốt (*drive growth*) hoặc xấu (*drive up costs*).",
+     "pitfall_vi": "Lưu ý về bảng gốc: *drive job security* **không tự nhiên**. *job security* là một trạng thái, không phải thứ được 'đẩy lên'; hãy dùng *ensure / improve job security*. Với giá cả, *drive up housing costs* tự nhiên hơn *drive rising housing costs*.",
+     "wrong": "Automation drives job security.",
+     "right": "Automation drives productivity but threatens job security.",
+     "contrast_vi": "*boost* nhấn vào kết quả tăng lên. *drive* nhấn vào vai trò động lực, tức nguyên nhân. *fuel* gần nghĩa, hay dùng cho xu hướng xấu (*fuel inflation*).",
+     "family": "driver (n): *a key driver of growth*"
+    },
+    {
+     "item": "face a shrinking pool of",
+     "pos": "frame",
+     "example": "Rural hospitals [[face a shrinking pool of]] qualified doctors.",
+     "en_def": "to have fewer and fewer available options or candidates",
+     "vi": "đối mặt với nguồn [lựa chọn / ứng viên] ngày càng thu hẹp",
+     "collocations": [
+      "a shrinking pool of talent / applicants / affordable homes",
+      "a pool of qualified candidates",
+      "a dwindling pool of"
+     ],
+     "pattern": "face a shrinking pool of + **N số nhiều / không đếm được**",
+     "register": "Trang trọng. Rất hợp đề việc làm, nhà ở, giáo dục.",
+     "connotation": "Tiêu cực nhẹ, mô tả một xu hướng.",
+     "pitfall_vi": "Sau *of* phải là danh từ số nhiều hoặc không đếm được (*jobs, talent*). *pool* là số ít nên đi với *a*.",
+     "wrong": "Graduates face a shrinking pool of job.",
+     "right": "Graduates face a shrinking pool of entry-level jobs.",
+     "contrast_vi": "*fewer and fewer* là cách nói band 6–7. *a dwindling supply of* hay dùng cho hàng hóa, tài nguyên.",
+     "family": "talent pool (n)"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Nối khung với định nghĩa",
+   "title_en": "Match frames and definitions",
+   "purpose_vi": "Lần truy xuất đầu tiên: gắn hình thức của khung với nghĩa bằng định nghĩa tiếng Anh.",
+   "instructions_vi": "Chọn định nghĩa phù hợp cho từng khung, rồi bấm Kiểm tra. Cố gắng không kéo lên xem lại thẻ.",
+   "instructions_en": "Choose the right definition, then check.",
+   "left_label": "Frame",
+   "right_label": "Definition",
+   "pairs": [
+    {
+     "item": "devote … at the expense of",
+     "left": "devote … at the expense of",
+     "right": "to focus resources on one thing so that another suffers"
+    },
+    {
+     "item": "the case for … rests on",
+     "left": "the case for … rests on",
+     "right": "the main argument in favour depends on this"
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "left": "a sensible response to the demands of",
+     "right": "a reasonable reaction to pressures"
+    },
+    {
+     "item": "sideline",
+     "left": "sideline",
+     "right": "to push something into a less important position"
+    },
+    {
+     "item": "a false choice",
+     "left": "a false choice",
+     "right": "an either-or that is not really necessary"
+    },
+    {
+     "item": "reshape",
+     "left": "reshape",
+     "right": "to change the structure or nature of something"
+    },
+    {
+     "item": "drive",
+     "left": "drive",
+     "right": "to be the main force behind something"
+    },
+    {
+     "item": "face a shrinking pool of",
+     "left": "face a shrinking pool of",
+     "right": "to have fewer and fewer options available"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chọn từ đi kèm đúng",
+   "title_en": "Choose the natural collocation",
+   "purpose_vi": "Ở band 8, lỗi thường nằm ở giới từ và từ đi kèm chứ không nằm ở nghĩa.",
+   "instructions_vi": "Chọn phương án tự nhiên nhất. Đọc kỹ phần giải thích sau mỗi câu.",
+   "instructions_en": "Choose the most natural option.",
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "q": "Schools that devote most lesson time ___ exam preparation risk neglecting creativity.",
+     "options": [
+      "to",
+      "for",
+      "on",
+      "in"
+     ],
+     "answer": 0,
+     "explain_vi": "Khung cố định là **devote sth to sth**. *spend time on* thì đi với *on*, nên người học hay nhầm hai khung này."
+    },
+    {
+     "item": "the case for … rests on",
+     "q": "The case for a sugar tax ___ the link between sugary drinks and obesity.",
+     "options": [
+      "rests on",
+      "bases on",
+      "relies in",
+      "stands for"
+     ],
+     "answer": 0,
+     "explain_vi": "**rest on** là chủ động. *base* phải ở thể bị động (*is based on*). *stand for* nghĩa là 'viết tắt của' hoặc 'đại diện cho'."
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "q": "Flexible working hours are a sensible response ___ of modern family life.",
+     "options": [
+      "to the demands",
+      "for the demands",
+      "to the demand",
+      "with the demands"
+     ],
+     "answer": 0,
+     "explain_vi": "Giới từ **to** và danh từ số nhiều **demands**, vì 'những đòi hỏi, áp lực' thường không chỉ có một."
+    },
+    {
+     "item": "sideline",
+     "q": "In many schools, physical education has been ___ in favour of core academic subjects.",
+     "options": [
+      "sidelined",
+      "sidelined out",
+      "sided",
+      "lined aside"
+     ],
+     "answer": 0,
+     "explain_vi": "**be sidelined in favour of sth** là cách dùng bị động rất tự nhiên. Không thêm *out*."
+    },
+    {
+     "item": "a false choice",
+     "q": "Which subject fits best: '___ is a false choice.'",
+     "options": [
+      "Choosing between career success and family life",
+      "Career success",
+      "Family life",
+      "A good career"
+     ],
+     "answer": 0,
+     "explain_vi": "Chủ ngữ phải là **sự lựa chọn giữa hai vế**, không phải một vế đơn lẻ."
+    },
+    {
+     "item": "reshape",
+     "q": "Online learning has ___ universities deliver their courses.",
+     "options": [
+      "reshaped how",
+      "reshaped that",
+      "reshaped to",
+      "reshaped about"
+     ],
+     "answer": 0,
+     "explain_vi": "**reshape how S V**. *reshape that / to / about* không tồn tại."
+    },
+    {
+     "item": "drive",
+     "q": "Demand from overseas investors has ___ housing prices in the capital.",
+     "options": [
+      "driven up",
+      "driven",
+      "driven to",
+      "driven on"
+     ],
+     "answer": 0,
+     "explain_vi": "Với giá cả, dùng cụm động từ **drive up**. *drive prices* không có *up* nghe cụt. *drive growth / demand* thì không cần *up*."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "q": "Employers in the tech sector face a shrinking pool of ___.",
+     "options": [
+      "skilled applicants",
+      "skilled applicant",
+      "skill applicant",
+      "applicants skilled"
+     ],
+     "answer": 0,
+     "explain_vi": "Sau *pool of* là danh từ **số nhiều**: *applicants*. *skilled* (tính từ) đứng trước danh từ."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Điền phần còn thiếu (có gợi ý)",
+   "title_en": "Gap-fill with first-letter hints",
+   "purpose_vi": "Tự gõ ra phần cố định của khung giúp bạn nhớ đúng hình thức, nhất là giới từ và số ít hay số nhiều.",
+   "instructions_vi": "Gõ đúng phần còn thiếu của khung rồi nhấn Enter. Chỉ bấm Gợi ý khi thật sự bí.",
+   "instructions_en": "Type the missing part of the frame and press Enter.",
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "text": "Developing countries sometimes devote scarce resources to prestige projects ___ basic healthcare.",
+     "answers": [
+      "at the expense of"
+     ],
+     "hint": "a_ t__ e______ o_",
+     "explain_vi": "**at the expense of** + thứ bị hy sinh (*basic healthcare*)."
+    },
+    {
+     "item": "the case for … rests on",
+     "text": "The case for banning cars from city centres ___ on evidence that air quality improves quickly.",
+     "answers": [
+      "rests"
+     ],
+     "hint": "r____ (chia động từ!)",
+     "explain_vi": "*The case* là số ít nên dùng **rests**."
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "text": "Building smaller homes may be a sensible response to the ___ of rapid urbanisation.",
+     "answers": [
+      "demands"
+     ],
+     "hint": "d______ (số nhiều)",
+     "explain_vi": "**the demands of** + N, luôn ở dạng số nhiều."
+    },
+    {
+     "item": "sideline",
+     "text": "Vocational training has long been ___ by policymakers who equate success with a university degree.",
+     "answers": [
+      "sidelined"
+     ],
+     "hint": "s________",
+     "explain_vi": "Bị động: **has been sidelined by**."
+    },
+    {
+     "item": "a false choice",
+     "text": "Pitting public health against economic recovery presents a ___ choice.",
+     "answers": [
+      "false"
+     ],
+     "hint": "f____",
+     "explain_vi": "**present a false choice**: *pitting A against B* chính là cách tạo ra lựa chọn giả."
+    },
+    {
+     "item": "reshape",
+     "text": "Ride-sharing apps have ___ urban mobility in less than a decade.",
+     "answers": [
+      "reshaped"
+     ],
+     "hint": "r_______",
+     "explain_vi": "**reshape urban mobility**: thay đổi cách cả thành phố di chuyển."
+    },
+    {
+     "item": "drive",
+     "text": "Cheap credit can ___ consumer demand, at least in the short term.",
+     "answers": [
+      "drive"
+     ],
+     "hint": "d____",
+     "explain_vi": "**drive demand**. Sau *can* là động từ nguyên mẫu."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "text": "As fewer students choose teaching, schools face a shrinking ___ of qualified staff.",
+     "answers": [
+      "pool"
+     ],
+     "hint": "p___",
+     "explain_vi": "**a shrinking pool of qualified staff**. *staff* là danh từ tập hợp nên dùng được ở đây."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

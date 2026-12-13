@@ -1,0 +1,375 @@
+{
+ "meta": {
+  "topic_en": "Minimalism frames",
+  "topic_vi": "Khung lập luận · Minimalism",
+  "cycle": "A",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "slate",
+  "intro_vi": "Buổi cuối của chu kỳ A. Bạn gọi lại khung thật nhanh, dùng chúng ở những chủ đề khác, rồi viết một đoạn thân bài có bấm giờ như trong phòng thi.",
+  "intro_en": "Final session of cycle A: fast retrieval, transfer, and a timed body paragraph.",
+  "items": [
+   {
+    "item": "devote … at the expense of",
+    "pattern": "devot\\w*[^.]*?at the expense of",
+    "vi": "dồn nguồn lực cho A, hy sinh B"
+   },
+   {
+    "item": "the case for … rests on",
+    "pattern": "case (for|against)[^.]*?rests? on",
+    "vi": "lập luận ủng hộ X dựa trên Y"
+   },
+   {
+    "item": "a sensible response to the demands of",
+    "pattern": "sensible response to the demands of",
+    "vi": "cách ứng phó hợp lý trước áp lực của…"
+   },
+   {
+    "item": "sideline",
+    "pattern": "sidelin\\w*",
+    "vi": "gạt ra bên lề, xem nhẹ"
+   },
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "reshape",
+    "pattern": "reshap\\w*",
+    "vi": "định hình lại"
+   },
+   {
+    "item": "drive",
+    "pattern": "\\bdriv(e|es|ing|en)\\b|\\bdrove\\b",
+    "vi": "thúc đẩy, là động lực chính"
+   },
+   {
+    "item": "face a shrinking pool of",
+    "pattern": "shrinking pool of",
+    "vi": "nguồn [lựa chọn] ngày càng thu hẹp"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 4,
+   "title_vi": "Gọi lại tốc độ",
+   "title_en": "Speed retrieval",
+   "purpose_vi": "Sau một tuần mà vẫn gọi lại nhanh được nghĩa là khung đã đi vào trí nhớ dài hạn. Cố làm trong 3–4 phút.",
+   "instructions_vi": "Điền phần còn thiếu của **một trong 8 khung**. Không có gợi ý, làm thật nhanh.",
+   "instructions_en": "Fill in ONE of the 8 frames. No hints, work fast.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "text": "Rapid industrialisation has often come ___ clean air and water.",
+     "answers": [
+      "at the expense of"
+     ],
+     "hint": "",
+     "explain_vi": "*come at the expense of*: một biến thể rất phổ biến của khung."
+    },
+    {
+     "item": "the case for … rests on",
+     "text": "The case ___ raising the minimum wage rests on fairness as much as on economics.",
+     "answers": [
+      "for"
+     ],
+     "hint": "",
+     "explain_vi": "**The case for**."
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "text": "Night schools were a sensible response to the ___ of an industrialising workforce.",
+     "answers": [
+      "demands"
+     ],
+     "hint": "",
+     "explain_vi": "**the demands of**, số nhiều."
+    },
+    {
+     "item": "sideline",
+     "text": "Too often, the people most affected by a policy are ___ when decisions are made.",
+     "answers": [
+      "sidelined"
+     ],
+     "hint": "",
+     "explain_vi": "Bị động **are sidelined**."
+    },
+    {
+     "item": "a false choice",
+     "text": "The supposed trade-off between privacy and security is largely a ___ choice.",
+     "answers": [
+      "false"
+     ],
+     "hint": "",
+     "explain_vi": "*supposed trade-off* (sự đánh đổi được cho là có) gợi ý **a false choice**."
+    },
+    {
+     "item": "reshape",
+     "text": "Self-driving vehicles could ___ the logistics industry within a generation.",
+     "answers": [
+      "reshape"
+     ],
+     "hint": "",
+     "explain_vi": "**reshape an industry**."
+    },
+    {
+     "item": "drive",
+     "text": "Consumer spending makes up most of the economy, so it is the main factor ___ growth.",
+     "answers": [
+      "driving"
+     ],
+     "hint": "",
+     "explain_vi": "*the main factor driving growth*."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "text": "Universities in small cities face a ___ pool of applicants.",
+     "answers": [
+      "shrinking"
+     ],
+     "hint": "",
+     "explain_vi": "**a shrinking pool of applicants**."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn khung cho ý lập luận",
+   "title_en": "Match ideas to frames",
+   "purpose_vi": "Khi viết, bạn đi từ **ý** đến **khung**. Phần này luyện đúng chiều đó.",
+   "instructions_vi": "Mỗi ý (viết đơn giản) cần một khung để nâng lên band 8. Chọn khung phù hợp nhất.",
+   "instructions_en": "Match each plain idea to the best frame.",
+   "left_label": "Idea",
+   "right_label": "Best frame",
+   "pairs": [
+    {
+     "item": "devote … at the expense of",
+     "left": "Cities spend on roads, and as a result buses get worse.",
+     "right": "devote … at the expense of"
+    },
+    {
+     "item": "the case for … rests on",
+     "left": "Supporters of the policy mainly rely on one reason.",
+     "right": "the case for … rests on"
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "left": "Given rising costs, sharing a flat is a reasonable reaction.",
+     "right": "a sensible response to the demands of"
+    },
+    {
+     "item": "sideline",
+     "left": "Art classes still exist but are treated as unimportant.",
+     "right": "sideline"
+    },
+    {
+     "item": "a false choice",
+     "left": "You don't really have to pick only one of the two options.",
+     "right": "a false choice"
+    },
+    {
+     "item": "reshape",
+     "left": "E-books have changed how the whole publishing business works.",
+     "right": "reshape"
+    },
+    {
+     "item": "drive",
+     "left": "Investment in research is the main engine behind new products.",
+     "right": "drive"
+    },
+    {
+     "item": "face a shrinking pool of",
+     "left": "There are fewer and fewer candidates to choose from.",
+     "right": "face a shrinking pool of"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 6,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer to other Task 2 topics",
+   "purpose_vi": "Dùng khung ở chủ đề mới là cách hiệu quả nhất để khung trở nên 'linh hoạt' (flexibly), đúng như yêu cầu của band 8.",
+   "instructions_vi": "Viết lại từng câu bằng khung được yêu cầu. Mỗi câu thuộc một chủ đề khác.",
+   "instructions_en": "Rewrite each sentence with the required frame.",
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "source": "[Health] Health systems spend most of their money on hospitals, so prevention gets too little.",
+     "task_vi": "Chủ đề Y tế: dùng *devote … to … at the expense of*.",
+     "must_use": [
+      {
+       "label": "devote … to",
+       "pattern": "devot\\w*[^.]*?\\bto\\b"
+      },
+      {
+       "label": "at the expense of",
+       "pattern": "at the expense of"
+      }
+     ],
+     "models": [
+      "Many health systems devote most of their funding to hospitals at the expense of preventive care.",
+      "Health systems often devote the bulk of their budgets to hospital treatment at the expense of prevention."
+     ],
+     "explain_vi": "*preventive care* là collocation chuẩn trong đề y tế."
+    },
+    {
+     "item": "the case for … rests on",
+     "source": "[Education] People who support school uniforms mainly argue that uniforms reduce bullying.",
+     "task_vi": "Chủ đề Giáo dục: dùng *The case for … rests on*.",
+     "must_use": [
+      {
+       "label": "The case for … rests on",
+       "pattern": "case for[^.]*?rests? on"
+      }
+     ],
+     "models": [
+      "The case for school uniforms rests largely on their potential to reduce bullying.",
+      "The case for school uniforms rests on the claim that they reduce bullying."
+     ],
+     "explain_vi": "*rests on the claim that…* là cách khách quan để trình bày lập luận của phía bên kia."
+    },
+    {
+     "item": "a false choice",
+     "source": "[Technology] Some people think we must choose between using technology and protecting children, but we can do both.",
+     "task_vi": "Chủ đề Công nghệ: dùng *a false choice*.",
+     "must_use": [
+      {
+       "label": "a false choice",
+       "pattern": "false (choice|dichotomy)"
+      }
+     ],
+     "models": [
+      "Choosing between digital innovation and children's safety is a false choice.",
+      "Pitting technology against child safety is a false choice; it is possible to embrace one while protecting the other."
+     ],
+     "explain_vi": "*Pitting A against B* là cách mở câu rất hay đi kèm *a false choice*."
+    },
+    {
+     "item": "sideline",
+     "source": "[Crime] Prisons focus on punishment and treat rehabilitation as unimportant.",
+     "task_vi": "Chủ đề Tội phạm: dùng *sideline*.",
+     "must_use": [
+      {
+       "label": "sideline",
+       "pattern": "sidelin\\w*"
+      }
+     ],
+     "models": [
+      "Many prison systems sideline rehabilitation in favour of punishment.",
+      "Rehabilitation is often sidelined in prisons that prioritise punishment."
+     ],
+     "explain_vi": "Cặp *sideline A in favour of B* diễn đạt rất gọn một sự đánh đổi."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "minutes": 2,
+   "title_vi": "Chuyển giao nhanh",
+   "title_en": "Quick transfer check",
+   "purpose_vi": "Bốn khung còn lại, mỗi khung trong một chủ đề mới.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "a sensible response to the demands of",
+     "q": "[Work] A four-day week could be ___ to the demands of an always-on work culture.",
+     "options": [
+      "a sensible response",
+      "a sensitive response",
+      "a sensible answer for",
+      "a sensible reply of"
+     ],
+     "answer": 0,
+     "explain_vi": "**a sensible response to** dùng được ở mọi chủ đề: công việc, y tế, đô thị…"
+    },
+    {
+     "item": "reshape",
+     "q": "[Media] Podcasts have ___ how younger audiences follow the news.",
+     "options": [
+      "reshaped",
+      "sidelined",
+      "driven up",
+      "rested on"
+     ],
+     "answer": 0,
+     "explain_vi": "**reshape how S V**: thay đổi cách cả một nhóm người làm một việc."
+    },
+    {
+     "item": "drive",
+     "q": "[Economy] Electronics exports continue to ___ Vietnam's economic growth.",
+     "options": [
+      "drive",
+      "sideline",
+      "reshape to",
+      "rest on"
+     ],
+     "answer": 0,
+     "explain_vi": "**drive growth**."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "q": "[Healthcare] Rural clinics face a shrinking ___ of trained nurses.",
+     "options": [
+      "pool",
+      "lake",
+      "source",
+      "group"
+     ],
+     "answer": 0,
+     "explain_vi": "Cụm cố định là **pool**. *source* và *group* không đi trong khung này."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối chu kỳ: dùng khung đúng, nhanh và tự nhiên dưới áp lực thời gian. Bài mẫu chỉ hiện ra sau khi bạn nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, hãy tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer and write. After submitting, use the checklist and compare.",
+   "task_en": "Some people believe that governments should encourage citizens to buy less and live more simply. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words) developing ONE clear argument.",
+   "task_vi": "Dùng ít nhất 5 khung của chu kỳ **một cách tự nhiên** và ít nhất 2 cấu trúc đã học ở Buổi 3 (While…, What … is…, phân từ chỉ kết quả, Not only…).",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 khung, mỗi khung đúng giới từ và từ đi kèm",
+    "Không câu nào chứa quá 2 khung",
+    "Có ≥ 2 cấu trúc đã học, cấu trúc 'đánh dấu' (đảo ngữ, câu chẻ) chỉ dùng 1 lần",
+    "Đoạn có 1 ý chính rõ ràng, được giải thích và có ví dụ hoặc hệ quả",
+    "Đọc lại: có khung nào chỉ để 'khoe' không? Nếu có, thay bằng cách nói đơn giản hơn"
+   ],
+   "model": "Encouraging people to consume less is, to my mind, [[a sensible response to the demands of]] a planet with finite resources, but governments should promote it with care. [[The case for]] such campaigns [[rests on]] a well-documented pattern: once basic needs are met, further spending adds little to well-being, yet it [[drives]] waste, debt and emissions. While this argument is persuasive, consumer spending also sustains millions of retail and manufacturing jobs, and an abrupt shift towards minimalism would leave many low-skilled workers [[facing a shrinking pool of]] employment options. A government that [[devoted]] its entire publicity budget to anti-consumption messages [[at the expense of]] retraining programmes would therefore risk [[sidelining]] the very people least able to adapt. In any case, framing the issue as prosperity versus sustainability is [[a false choice]]. Policies that reward repair, rental and second-hand markets can [[reshape]] consumption patterns while keeping people in work, thereby allowing economies to grow in a more sustainable direction.",
+   "model_note_vi": "Bài mẫu dùng đủ 8 khung nhưng không câu nào có quá 2 khung. Có 2 cấu trúc: *While …* (nhượng bộ) và *, thereby allowing …* (phân từ chỉ kết quả). Lưu ý *facing a shrinking pool of*: khung vẫn đúng khi *face* đổi thành V-ing sau *leave sb*. Lập luận đi theo trình tự: quan điểm → cơ sở → nhượng bộ → rủi ro → bác bỏ cách đặt vấn đề → giải pháp."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

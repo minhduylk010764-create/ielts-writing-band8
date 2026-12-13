@@ -1,0 +1,521 @@
+{
+ "meta": {
+  "topic_en": "Minimalism frames",
+  "topic_vi": "Khung lập luận · Minimalism",
+  "cycle": "B",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 4,
+  "day": 1,
+  "title_vi": "Nạp có chủ đích",
+  "title_en": "Noticing & first retrieval",
+  "theme": "teal",
+  "intro_vi": "Chu kỳ B: 7 khung của nhóm C (đánh giá giá trị và tư duy phản biện). Đây là những khung giúp đoạn văn của bạn nghe 'chín' và khách quan như band 8.",
+  "intro_en": "Cycle B: 7 critical-thinking frames that make your evaluation sound mature and objective.",
+  "items": [
+   {
+    "item": "play out / unfold in practice",
+    "pattern": "(unfold\\w*|play\\w*\\s+out|work\\w*)\\b[^.]{0,40}?\\bin practice",
+    "vi": "diễn ra trên thực tế (chứ không chỉ trên lý thuyết)"
+   },
+   {
+    "item": "prove its lasting value",
+    "pattern": "prov\\w*\\s+(its|their)\\s+lasting value",
+    "vi": "chứng tỏ giá trị bền vững"
+   },
+   {
+    "item": "navigate",
+    "pattern": "navigat\\w*",
+    "vi": "xoay xở, định hướng trong (hệ thống phức tạp)"
+   },
+   {
+    "item": "weigh conflicting …",
+    "pattern": "weigh\\w*[^.]*?conflicting",
+    "vi": "cân nhắc những [ưu tiên / nguồn tin] mâu thuẫn"
+   },
+   {
+    "item": "test … against evidence",
+    "pattern": "test\\w*[^.]*?against[^.]*?evidence",
+    "vi": "kiểm chứng bằng bằng chứng"
+   },
+   {
+    "item": "exercise sound judgment",
+    "pattern": "exercis\\w*\\s+(sound|good)\\s+judge?ment",
+    "vi": "đưa ra phán đoán sáng suốt"
+   },
+   {
+    "item": "no less … than",
+    "pattern": "no less \\w+ than",
+    "vi": "không hề kém … hơn"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "pretest",
+   "minutes": 3,
+   "title_vi": "Bạn sẽ viết thế nào?",
+   "title_en": "Try it first",
+   "purpose_vi": "Tự viết trước bằng vốn hiện có giúp bạn thấy khoảng cách giữa câu band 7 và câu band 8.",
+   "instructions_vi": "Viết nhanh mỗi ý bằng tiếng Anh, không tra từ, rồi bấm xem câu band 8.",
+   "instructions_en": "Write each idea first, then reveal.",
+   "prompts": [
+    {
+     "item": "weigh conflicting …",
+     "vi": "Các nhà hoạch định chính sách phải cân nhắc những ưu tiên mâu thuẫn nhau giữa kinh tế và môi trường.",
+     "model": "Policymakers must [[weigh conflicting]] economic and environmental priorities.",
+     "note_vi": "*think about … which go against each other* chỉ còn hai từ: *weigh conflicting*."
+    },
+    {
+     "item": "test … against evidence",
+     "vi": "Người tiêu dùng nên kiểm chứng những lời quảng cáo bằng bằng chứng thực tế.",
+     "model": "Consumers should [[test]] advertising claims [[against]] real [[evidence]].",
+     "note_vi": "Giới từ là **against** (đối chiếu với), không phải *with* hay *by*."
+    },
+    {
+     "item": "no less … than",
+     "vi": "Khả năng phán đoán sáng suốt cũng quan trọng không kém kỹ năng chuyên môn.",
+     "model": "[[Exercising sound judgment]] is [[no less]] vital [[than]] mastering technical skills.",
+     "note_vi": "Hai khung trong một câu: *exercise sound judgment* và *no less … than*. Lưu ý hai vế song song (V-ing … V-ing)."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "model_text",
+   "minutes": 5,
+   "title_vi": "Đọc đoạn mẫu band 9",
+   "title_en": "Notice the frames in context",
+   "purpose_vi": "Nhóm C là các khung của tư duy phản biện. Chúng thường xuất hiện ở đoạn đánh giá và đoạn kết luận.",
+   "instructions_vi": "Đọc kỹ hai đoạn, chú ý phần được tô màu và từ đi kèm, rồi trả lời câu hỏi.",
+   "instructions_en": "Read and notice the highlighted frames.",
+   "question_en": "Some people argue that, in a world of constant information and consumer choice, the most important skill is the ability to think critically. To what extent do you agree or disagree?",
+   "paragraphs": [
+    "In a world saturated with advertising and online information, the ability to think critically has arguably never mattered more. Every day, ordinary citizens must [[navigate]] a flood of product reviews, news stories and social media posts, many of which offer contradictory advice. Thinking critically means learning to [[weigh conflicting]] sources rather than trusting the loudest voice, and to [[test]] bold claims [[against evidence]] before acting on them. Consider minimalism: its promise of greater happiness sounds appealing, but what matters is how it [[plays out in practice]] rather than in theory, for a single parent on a low income as much as for a wealthy influencer.",
+    "This is not to say that factual knowledge has lost its importance; a solid grasp of history and science continues to [[prove its lasting value]], since one cannot evaluate a claim without knowing something about the subject. Nevertheless, knowledge alone is not enough. The capacity to [[exercise sound judgment]] when the facts are incomplete is [[no less]] essential [[than]] the facts themselves, and arguably more so in an era when information is cheap but wisdom is scarce."
+   ],
+   "questions": [
+    {
+     "item": "navigate",
+     "q": "Trong đoạn 1, *navigate* đi kèm cái gì?",
+     "options": [
+      "a direct object: navigate a flood of …",
+      "the preposition through",
+      "the preposition in"
+     ],
+     "answer": 0,
+     "explain_vi": "**navigate + N** là đủ, không cần *through* hay *in*. Ở đây tân ngữ là *a flood of product reviews…* (một 'biển' thông tin)."
+    },
+    {
+     "item": "no less … than",
+     "q": "*no less essential than the facts themselves* nghĩa là…",
+     "options": [
+      "at least as essential as the facts",
+      "less essential than the facts",
+      "not essential at all"
+     ],
+     "answer": 0,
+     "explain_vi": "*no less … than* nghĩa là 'không hề kém', tức ít nhất cũng ngang bằng. Cấu trúc này ngầm phản bác ý cho rằng kỹ năng phán đoán kém quan trọng hơn."
+    },
+    {
+     "item": "prove its lasting value",
+     "q": "Vì sao *value* trong *prove its lasting value* không có -s?",
+     "options": [
+      "It is uncountable in this meaning",
+      "It is a verb here",
+      "Because 'its' is singular"
+     ],
+     "answer": 0,
+     "explain_vi": "*value* (giá trị nói chung) là danh từ **không đếm được**. *values* (số nhiều) mang nghĩa khác: các giá trị đạo đức, quan niệm sống."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "profiles",
+   "minutes": 8,
+   "title_vi": "Thẻ khung: đoán trước, lật sau",
+   "title_en": "Frame cards: guess, then reveal",
+   "purpose_vi": "Biết một khung ở mức band 8 nghĩa là biết từ đi kèm, giới từ, số ít hay số nhiều, và những bẫy hay gặp.",
+   "instructions_vi": "Đọc câu ví dụ, đoán nghĩa rồi mới lật. Đọc kỹ phần bẫy.",
+   "instructions_en": "Read, guess, reveal.",
+   "cards": [
+    {
+     "item": "play out / unfold in practice",
+     "pos": "frame",
+     "example": "Rent controls look fair on paper, but they often [[play out]] very differently [[in practice]].",
+     "en_def": "to happen or develop in real situations, as opposed to in theory",
+     "vi": "diễn ra trên thực tế (chứ không chỉ trên lý thuyết)",
+     "collocations": [
+      "play out in practice (phổ biến nhất)",
+      "work in practice",
+      "unfold over time",
+      "in practice rather than in theory"
+     ],
+     "pattern": "how / the way + S + **play(s) out / unfold(s) in practice** (rather than in theory)",
+     "register": "Trang trọng",
+     "connotation": "Trung tính. Nhấn vào khoảng cách giữa lý thuyết và thực tế.",
+     "pitfall_vi": "Lưu ý về bảng gốc: *unfold in practice* đúng ngữ pháp nhưng **ít gặp hơn** *play out in practice* hay *work in practice*. *unfold* hợp nhất với sự kiện diễn biến theo thời gian (*as the crisis unfolded*). Trong Task 2, ưu tiên *play out in practice*; dùng *unfold* khi muốn đa dạng. Không viết *in the practice*.",
+     "wrong": "The policy unfolds in the practice very bad.",
+     "right": "The policy plays out very differently in practice.",
+     "contrast_vi": "*in theory … in practice* là cặp đối lập kinh điển. *in reality* trung tính hơn.",
+     "family": "practical (adj), practically (adv)"
+    },
+    {
+     "item": "prove its lasting value",
+     "pos": "frame",
+     "example": "Despite the digital revolution, printed books continue to [[prove their lasting value]].",
+     "en_def": "to show over time that it remains useful or important",
+     "vi": "chứng tỏ giá trị bền vững theo thời gian",
+     "collocations": [
+      "prove its lasting value / its worth",
+      "of lasting value",
+      "continue to prove"
+     ],
+     "pattern": "S + (continue to) prove + **its / their** + lasting value",
+     "register": "Trang trọng",
+     "connotation": "Tích cực. Rất hợp để bảo vệ những thứ 'truyền thống'.",
+     "pitfall_vi": "*value* (giá trị) **không đếm được**, nên không thêm -s. Tính từ sở hữu phải khớp với chủ ngữ: *libraries … their*, *the library … its*.",
+     "wrong": "Public libraries prove its lasting values.",
+     "right": "Public libraries continue to prove their lasting value.",
+     "contrast_vi": "*prove its worth* gần nghĩa. *remain relevant* trung tính hơn. *values* (số nhiều) là các giá trị đạo đức, một nghĩa khác.",
+     "family": "valuable (adj); invaluable (adj) = vô giá, **không phải** 'không có giá trị'"
+    },
+    {
+     "item": "navigate",
+     "pos": "v",
+     "ipa": "/ˈnævɪɡeɪt/",
+     "example": "Older adults often struggle to [[navigate]] online banking systems.",
+     "en_def": "to find your way successfully through a complex situation or system",
+     "vi": "xoay xở, định hướng trong một hệ thống hoặc hoàn cảnh phức tạp",
+     "collocations": [
+      "navigate a complex system / the job market / online spaces",
+      "navigate everyday life",
+      "help sb navigate sth"
+     ],
+     "pattern": "navigate + N (không cần *through* hay *in*)",
+     "register": "Trung tính đến trang trọng",
+     "connotation": "Trung tính, ngầm cho thấy hoàn cảnh phức tạp.",
+     "pitfall_vi": "*navigate through* chấp nhận được nhưng thừa. *navigate in the system* là sai.",
+     "wrong": "Migrants find it hard to navigate in the healthcare system.",
+     "right": "Migrants often find it hard to navigate the healthcare system.",
+     "contrast_vi": "*deal with* chung chung. *cope with* nhấn vào việc chịu đựng. *navigate* nhấn vào việc tìm đường trong sự phức tạp.",
+     "family": "navigation (n)"
+    },
+    {
+     "item": "weigh conflicting …",
+     "pos": "frame",
+     "example": "Judges must [[weigh conflicting]] testimonies before reaching a verdict.",
+     "en_def": "to consider and compare things that disagree with each other",
+     "vi": "cân nhắc, đối chiếu những [lợi ích / ưu tiên / nguồn tin] mâu thuẫn nhau",
+     "collocations": [
+      "weigh conflicting priorities / interests / evidence / sources",
+      "weigh A against B",
+      "weigh up the pros and cons"
+     ],
+     "pattern": "weigh + conflicting + **N số nhiều / không đếm được** · weigh A **against** B",
+     "register": "Trang trọng",
+     "connotation": "Trung tính. Thể hiện sự cân nhắc thấu đáo.",
+     "pitfall_vi": "Danh từ đếm được sau *conflicting* phải ở dạng số nhiều, vì cần ít nhất 2 thứ mới mâu thuẫn được. Không thêm *about*.",
+     "wrong": "Parents must weigh about conflicting interest.",
+     "right": "Parents must weigh conflicting advice from doctors and the internet.",
+     "contrast_vi": "*balance competing interests* gần nghĩa. *consider* nhẹ hơn, không có ý đối chiếu.",
+     "family": "*carry weight* = có sức nặng"
+    },
+    {
+     "item": "test … against evidence",
+     "pos": "frame",
+     "example": "Journalists should [[test]] official [[claims against evidence]] gathered on the ground.",
+     "en_def": "to check whether claims are true by comparing them with facts",
+     "vi": "kiểm chứng tuyên bố / giả định bằng bằng chứng thực tế",
+     "collocations": [
+      "test claims / assumptions / hypotheses against evidence",
+      "test sth against reality / data",
+      "put sth to the test"
+     ],
+     "pattern": "test + **claims / assumptions** + **against** + (the) evidence / data",
+     "register": "Học thuật",
+     "connotation": "Trung tính, giọng khoa học.",
+     "pitfall_vi": "Giới từ là **against**, không phải *with* hay *by*. *evidence* không đếm được, nên không viết *evidences*.",
+     "wrong": "We should test these claims with evidences.",
+     "right": "We should test these claims against the evidence.",
+     "contrast_vi": "*verify* là xác minh một điều cụ thể. *test against* nhấn vào quá trình đối chiếu.",
+     "family": "testable (adj)"
+    },
+    {
+     "item": "exercise sound judgment",
+     "pos": "frame",
+     "example": "Teenagers need to [[exercise sound judgment]] about what they share online.",
+     "en_def": "to make sensible, well-considered decisions",
+     "vi": "vận dụng khả năng phán đoán sáng suốt",
+     "collocations": [
+      "exercise sound / good judgment",
+      "exercise caution / restraint",
+      "use one's judgment"
+     ],
+     "pattern": "exercise + sound judgment (+ about / when / in + V-ing)",
+     "register": "Trang trọng",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "*judgment* (Mỹ) và *judgement* (Anh) đều đúng, nhưng phải thống nhất cả bài. Động từ đi kèm là *exercise*, không dùng *do judgment*.",
+     "wrong": "Young people should do good judgement online.",
+     "right": "Young people should exercise sound judgment online.",
+     "contrast_vi": "*make a judgment* là đưa ra một phán đoán cụ thể. *exercise judgment* là vận dụng năng lực phán đoán nói chung.",
+     "family": "judicious (adj) = sáng suốt"
+    },
+    {
+     "item": "no less … than",
+     "pos": "frame",
+     "example": "Emotional intelligence is [[no less]] important [[than]] academic ability.",
+     "en_def": "just as … as (emphatic)",
+     "vi": "không hề kém … hơn (quan trọng hoặc giá trị chẳng kém)",
+     "collocations": [
+      "no less important / vital / valuable than",
+      "be no less true of"
+     ],
+     "pattern": "S + be + **no less** + adj + **than** + N / V-ing",
+     "register": "Trang trọng, nhấn mạnh",
+     "connotation": "Rất hợp để chốt đoạn.",
+     "pitfall_vi": "Không viết *no less more important*, và tránh *not less important than* (yếu và kém tự nhiên). Hai vế so sánh phải song song (V-ing với V-ing, N với N).",
+     "wrong": "Exercising judgment is no less vital than to master skills.",
+     "right": "Exercising judgment is no less vital than mastering technical skills.",
+     "contrast_vi": "*as … as* trung tính. *no less … than* nhấn mạnh và ngầm phản bác ý 'cái này kém hơn'. *no more … than* nghĩa ngược lại: không hơn gì.",
+     "family": ""
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Nối khung với định nghĩa",
+   "title_en": "Match frames and definitions",
+   "purpose_vi": "Lần truy xuất đầu tiên: gắn hình thức của khung với nghĩa.",
+   "instructions_vi": "Chọn định nghĩa phù hợp, rồi bấm Kiểm tra.",
+   "instructions_en": "Match and check.",
+   "left_label": "Frame",
+   "right_label": "Definition",
+   "pairs": [
+    {
+     "item": "play out / unfold in practice",
+     "left": "play out / unfold in practice",
+     "right": "to happen in real life, not just on paper"
+    },
+    {
+     "item": "prove its lasting value",
+     "left": "prove its lasting value",
+     "right": "to keep showing that it is useful over time"
+    },
+    {
+     "item": "navigate",
+     "left": "navigate",
+     "right": "to find your way through something complex"
+    },
+    {
+     "item": "weigh conflicting …",
+     "left": "weigh conflicting …",
+     "right": "to compare and judge things that disagree"
+    },
+    {
+     "item": "test … against evidence",
+     "left": "test … against evidence",
+     "right": "to check whether something is true using facts"
+    },
+    {
+     "item": "exercise sound judgment",
+     "left": "exercise sound judgment",
+     "right": "to make wise, well-considered decisions"
+    },
+    {
+     "item": "no less … than",
+     "left": "no less … than",
+     "right": "at least as … as; equally"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chọn từ đi kèm đúng",
+   "title_en": "Choose the natural collocation",
+   "purpose_vi": "Ở nhóm C, bẫy chủ yếu nằm ở giới từ (*against, than*) và số ít hay số nhiều (*value, evidence*).",
+   "instructions_vi": "Chọn phương án tự nhiên nhất.",
+   "instructions_en": "Choose the most natural option.",
+   "questions": [
+    {
+     "item": "play out / unfold in practice",
+     "q": "Rent controls often play ___ very differently in practice.",
+     "options": [
+      "out",
+      "on",
+      "up",
+      "in"
+     ],
+     "answer": 0,
+     "explain_vi": "Cụm động từ là **play out**: diễn ra."
+    },
+    {
+     "item": "prove its lasting value",
+     "q": "Apprenticeships continue to prove their lasting ___.",
+     "options": [
+      "value",
+      "values",
+      "valuable",
+      "valuing"
+     ],
+     "answer": 0,
+     "explain_vi": "*value* không đếm được trong nghĩa này."
+    },
+    {
+     "item": "navigate",
+     "q": "Many elderly people struggle to navigate ___ digital government services.",
+     "options": [
+      "∅ (no preposition)",
+      "in",
+      "at",
+      "for"
+     ],
+     "answer": 0,
+     "explain_vi": "**navigate + N**, không cần giới từ."
+    },
+    {
+     "item": "weigh conflicting …",
+     "q": "Doctors must weigh conflicting ___ when advising patients.",
+     "options": [
+      "priorities",
+      "priority",
+      "prioritise",
+      "prior"
+     ],
+     "answer": 0,
+     "explain_vi": "Sau *conflicting* là danh từ **số nhiều**."
+    },
+    {
+     "item": "test … against evidence",
+     "q": "Scientists test their hypotheses ___ experimental evidence.",
+     "options": [
+      "against",
+      "with",
+      "by",
+      "to"
+     ],
+     "answer": 0,
+     "explain_vi": "**test sth against evidence**."
+    },
+    {
+     "item": "exercise sound judgment",
+     "q": "Leaders must ___ sound judgment in a crisis.",
+     "options": [
+      "exercise",
+      "do",
+      "practise",
+      "train"
+     ],
+     "answer": 0,
+     "explain_vi": "Collocation cố định là **exercise judgment**."
+    },
+    {
+     "item": "no less … than",
+     "q": "Creativity is no less valuable ___ technical knowledge.",
+     "options": [
+      "than",
+      "as",
+      "to",
+      "from"
+     ],
+     "answer": 0,
+     "explain_vi": "*no less* là dạng so sánh hơn, nên đi với **than**."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Điền phần còn thiếu (có gợi ý)",
+   "title_en": "Gap-fill with first-letter hints",
+   "purpose_vi": "Tự gõ ra phần cố định của khung giúp bạn nhớ đúng hình thức.",
+   "instructions_vi": "Gõ phần còn thiếu rồi nhấn Enter. Chỉ dùng Gợi ý khi bí.",
+   "instructions_en": "Type the missing part.",
+   "questions": [
+    {
+     "item": "play out / unfold in practice",
+     "text": "Economists know little about how a universal basic income would ___ in practice rather than in theory.",
+     "answers": [
+      "unfold",
+      "play out",
+      "work"
+     ],
+     "hint": "u_____ (hoặc p___ o__)",
+     "explain_vi": "Cả *unfold*, *play out* và *work* đều đúng. *play out* phổ biến nhất."
+    },
+    {
+     "item": "prove its lasting value",
+     "text": "Traditional crafts continue to ___ their lasting value in an age of mass production.",
+     "answers": [
+      "prove"
+     ],
+     "hint": "p____",
+     "explain_vi": "**continue to prove their lasting value**."
+    },
+    {
+     "item": "navigate",
+     "text": "Newly arrived migrants often struggle to ___ an unfamiliar legal system.",
+     "answers": [
+      "navigate"
+     ],
+     "hint": "n_______",
+     "explain_vi": "**navigate a system**."
+    },
+    {
+     "item": "weigh conflicting …",
+     "text": "City planners must ___ conflicting interests when deciding where to build.",
+     "answers": [
+      "weigh"
+     ],
+     "hint": "w____",
+     "explain_vi": "**weigh conflicting interests**."
+    },
+    {
+     "item": "test … against evidence",
+     "text": "Readers should test health claims ___ evidence from reliable studies.",
+     "answers": [
+      "against"
+     ],
+     "hint": "a______",
+     "explain_vi": "**test … against evidence**."
+    },
+    {
+     "item": "exercise sound judgment",
+     "text": "Children cannot be expected to ___ sound judgment about online risks without guidance.",
+     "answers": [
+      "exercise"
+     ],
+     "hint": "e_______",
+     "explain_vi": "**exercise sound judgment**."
+    },
+    {
+     "item": "no less … than",
+     "text": "Learning to cook is no ___ useful than learning to code.",
+     "answers": [
+      "less"
+     ],
+     "hint": "l___",
+     "explain_vi": "**no less useful than**. Hai vế song song: *learning to cook* và *learning to code*."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

@@ -1,0 +1,566 @@
+{
+ "meta": {
+  "topic_en": "Money & morality set C",
+  "topic_vi": "Tiền bạc & đạo đức",
+  "cycle": "C",
+  "total_cycles": 2,
+  "session": 2,
+  "total_sessions": 4,
+  "day": 2,
+  "title_vi": "Củng cố cách dùng",
+  "title_en": "Consolidating use",
+  "theme": "amber",
+  "intro_vi": "Không có thẻ từ. Tự gọi lại 10 mục, rồi luyện giới từ, họ từ, sắc thái và tự viết câu.",
+  "intro_en": "Retrieve, refine, write.",
+  "items": [
+   {
+    "item": "purely instrumental",
+    "pattern": "purely instrumental",
+    "vi": "thuần túy mang tính công cụ"
+   },
+   {
+    "item": "personal autonomy",
+    "pattern": "personal autonomy",
+    "vi": "quyền tự chủ cá nhân"
+   },
+   {
+    "item": "instil moral values",
+    "pattern": "instill?\\w*\\s+(\\w+\\s+){0,2}values",
+    "vi": "bồi đắp giá trị đạo đức"
+   },
+   {
+    "item": "internal standards",
+    "pattern": "internal(ised|ized)?\\s+(moral\\s+)?standards",
+    "vi": "chuẩn mực nội tại"
+   },
+   {
+    "item": "accountability",
+    "pattern": "accountab\\w*",
+    "vi": "trách nhiệm giải trình"
+   },
+   {
+    "item": "ethical judgment",
+    "pattern": "ethical judge?ment",
+    "vi": "khả năng phán đoán đạo đức"
+   },
+   {
+    "item": "erode social trust",
+    "pattern": "erod\\w*[^.]{0,30}?trust",
+    "vi": "làm xói mòn niềm tin xã hội"
+   },
+   {
+    "item": "wipe out",
+    "pattern": "\\bwip(e|es|ed|ing)\\b[^.]{0,30}?\\bout\\b",
+    "vi": "quét sạch, làm mất trắng"
+   },
+   {
+    "item": "earning power",
+    "pattern": "earning power",
+    "vi": "năng lực kiếm tiền"
+   },
+   {
+    "item": "meet basic living costs",
+    "pattern": "(meet|cover)\\w*\\s+(\\w+\\s+){0,2}living costs",
+    "vi": "trang trải chi phí sinh hoạt cơ bản"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 4,
+   "title_vi": "Gọi lại từ trí nhớ",
+   "title_en": "Retrieval warm-up",
+   "purpose_vi": "Sau một ngày, nỗ lực nhớ lại chính là lúc trí nhớ được củng cố.",
+   "instructions_vi": "Điền một mục của bộ C. Gợi ý là nghĩa tiếng Việt.",
+   "instructions_en": "Fill in a set-C item. Vietnamese hints only.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "purely instrumental",
+     "text": "Critics argue that if education is seen as purely ___, its civic purpose is lost.",
+     "answers": [
+      "instrumental"
+     ],
+     "hint": "mang tính công cụ",
+     "explain_vi": "**purely instrumental**."
+    },
+    {
+     "item": "personal autonomy",
+     "text": "Owning a home can increase a family's sense of security and personal ___.",
+     "answers": [
+      "autonomy"
+     ],
+     "hint": "quyền tự chủ",
+     "explain_vi": "**personal autonomy**."
+    },
+    {
+     "item": "instil moral values",
+     "text": "Sport can ___ values such as teamwork and fair play in children.",
+     "answers": [
+      "instil",
+      "instill"
+     ],
+     "hint": "bồi đắp, gieo mầm",
+     "explain_vi": "**instil values in** sb."
+    },
+    {
+     "item": "internal standards",
+     "text": "Laws work best when citizens already hold strong internal ___.",
+     "answers": [
+      "standards"
+     ],
+     "hint": "chuẩn mực (số nhiều)",
+     "explain_vi": "**internal standards**."
+    },
+    {
+     "item": "accountability",
+     "text": "Public officials who misuse funds must face full ___.",
+     "answers": [
+      "accountability"
+     ],
+     "hint": "trách nhiệm giải trình",
+     "explain_vi": "*face accountability*."
+    },
+    {
+     "item": "ethical judgment",
+     "text": "Artificial intelligence cannot yet replace human ___ judgment in courts.",
+     "answers": [
+      "ethical"
+     ],
+     "hint": "đạo đức (adj)",
+     "explain_vi": "**ethical judgment**."
+    },
+    {
+     "item": "erode social trust",
+     "text": "Tax evasion by the wealthy can ___ social trust.",
+     "answers": [
+      "erode"
+     ],
+     "hint": "xói mòn",
+     "explain_vi": "**erode social trust**."
+    },
+    {
+     "item": "wipe out",
+     "text": "Gambling debts can wipe ___ a family's savings within months.",
+     "answers": [
+      "out"
+     ],
+     "hint": "(tiểu từ)",
+     "explain_vi": "**wipe out**."
+    },
+    {
+     "item": "earning power",
+     "text": "Graduates in engineering tend to enjoy higher earning ___.",
+     "answers": [
+      "power"
+     ],
+     "hint": "năng lực (kiếm tiền)",
+     "explain_vi": "**earning power**."
+    },
+    {
+     "item": "meet basic living costs",
+     "text": "Minimum wages should be high enough to ___ basic living costs.",
+     "answers": [
+      "meet",
+      "cover"
+     ],
+     "hint": "trang trải",
+     "explain_vi": "**meet / cover living costs**."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "mcq",
+   "minutes": 5,
+   "title_vi": "Phân biệt chính xác",
+   "title_en": "Precision: near-synonyms",
+   "purpose_vi": "Band 8 cần dùng từ chính xác. Biết khi nào **không** dùng một từ quan trọng ngang với biết khi nào dùng nó.",
+   "instructions_vi": "Chọn phương án chính xác nhất. Đáp án đúng có khi không phải từ của bộ.",
+   "instructions_en": "Choose the most precise option.",
+   "questions": [
+    {
+     "item": "purely instrumental",
+     "q": "Which describes something valued for its own sake?",
+     "options": [
+      "intrinsic value",
+      "purely instrumental value",
+      "earning power",
+      "accountability"
+     ],
+     "answer": 0,
+     "explain_vi": "*intrinsic* (tự thân) là đối lập của *instrumental* (công cụ)."
+    },
+    {
+     "item": "personal autonomy",
+     "q": "'She was ___ in setting up the charity.' (= played a key role)",
+     "options": [
+      "instrumental",
+      "purely instrumental",
+      "autonomous",
+      "accountable"
+     ],
+     "answer": 0,
+     "explain_vi": "*be instrumental in doing sth* là một nghĩa khác của *instrumental*: đóng vai trò then chốt."
+    },
+    {
+     "item": "instil moral values",
+     "q": "Which verb best shows values becoming part of a child over time?",
+     "options": [
+      "instil",
+      "teach",
+      "inform",
+      "transmit to"
+     ],
+     "answer": 0,
+     "explain_vi": "*instil* nhấn vào quá trình lâu dài, giá trị trở thành một phần con người. *teach* chỉ là truyền đạt."
+    },
+    {
+     "item": "internal standards",
+     "q": "Which is LESS natural in academic writing?",
+     "options": [
+      "a moral compass that always points north",
+      "internalised moral standards",
+      "personal principles",
+      "internal standards of conduct"
+     ],
+     "answer": 0,
+     "explain_vi": "*a moral compass that always points north* là ẩn dụ sáo mòn và kéo dài. Các phương án còn lại đều trực tiếp và chính xác."
+    },
+    {
+     "item": "accountability",
+     "q": "Which phrase is correct?",
+     "options": [
+      "be held accountable for",
+      "be held accountability for",
+      "hold accountability on",
+      "be accountable of"
+     ],
+     "answer": 0,
+     "explain_vi": "**be held accountable for**."
+    },
+    {
+     "item": "ethical judgment",
+     "q": "Which is the adjective?",
+     "options": [
+      "ethical",
+      "ethics",
+      "ethic",
+      "ethicality"
+     ],
+     "answer": 0,
+     "explain_vi": "*ethical* (adj). *ethics* (n) là các nguyên tắc đạo đức."
+    },
+    {
+     "item": "erode social trust",
+     "q": "A single huge scandal destroyed public trust overnight. Best verb?",
+     "options": [
+      "shattered",
+      "eroded",
+      "wiped",
+      "instilled"
+     ],
+     "answer": 0,
+     "explain_vi": "*erode* là quá trình chậm, dần dần. Với cú sốc đột ngột thì dùng **shatter**."
+    },
+    {
+     "item": "wipe out",
+     "q": "Which sentence is correct?",
+     "options": [
+      "The crash wiped them out.",
+      "The crash wiped out them.",
+      "The crash wiped off them out.",
+      "The crash wiped them away out."
+     ],
+     "answer": 0,
+     "explain_vi": "Với cụm động từ tách được, đại từ phải đứng giữa: *wipe them out*."
+    },
+    {
+     "item": "earning power",
+     "q": "Which phrase means 'the money someone actually receives'?",
+     "options": [
+      "income",
+      "earning power",
+      "living costs",
+      "autonomy"
+     ],
+     "answer": 0,
+     "explain_vi": "*income* là thu nhập thực tế. *earning power* là khả năng kiếm tiền."
+    },
+    {
+     "item": "meet basic living costs",
+     "q": "Which phrase means 'the general level of prices in a country'?",
+     "options": [
+      "the cost of living",
+      "basic living costs",
+      "earning power",
+      "wipe out"
+     ],
+     "answer": 0,
+     "explain_vi": "*the cost of living* là mức giá sinh hoạt chung. *living costs* là các khoản chi của mỗi người."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "judge",
+   "minutes": 5,
+   "title_vi": "Câu này có tự nhiên không?",
+   "title_en": "Natural or not?",
+   "purpose_vi": "Đây là lỗi thật của học viên band 7. Tự phát hiện được lỗi thì bạn sẽ không mắc nó trong bài viết.",
+   "instructions_vi": "Quyết định câu có tự nhiên không.",
+   "instructions_en": "Natural or not?",
+   "questions": [
+    {
+     "item": "purely instrumental",
+     "sentence": "The value of money is purely instrumental.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "personal autonomy",
+     "sentence": "Higher wages give workers an autonomy for their lives.",
+     "natural": false,
+     "explain_vi": "*autonomy* không đếm được, và giới từ đúng là *over*.",
+     "fix": "Higher wages give workers greater autonomy over their lives."
+    },
+    {
+     "item": "instil moral values",
+     "sentence": "Parents should instil moral values to their children.",
+     "natural": false,
+     "explain_vi": "Giới từ đúng là *in / into*.",
+     "fix": "Parents should instil moral values in their children."
+    },
+    {
+     "item": "internal standards",
+     "sentence": "Internalised moral standards guide behaviour when no one is watching.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "accountability",
+     "sentence": "Politicians must be held accountability for broken promises.",
+     "natural": false,
+     "explain_vi": "Sau *be held* phải dùng tính từ *accountable*.",
+     "fix": "Politicians must be held accountable for broken promises."
+    },
+    {
+     "item": "ethical judgment",
+     "sentence": "Nurses need sound ethical judgment.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "erode social trust",
+     "sentence": "The bribery scandal eroded public trust on the police.",
+     "natural": false,
+     "explain_vi": "Niềm tin **vào** ai đó là *trust in*.",
+     "fix": "The bribery scandal eroded public trust in the police."
+    },
+    {
+     "item": "wipe out",
+     "sentence": "Hyperinflation wiped out the savings of the middle class.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "earning power",
+     "sentence": "A degree increases a person's earn power.",
+     "natural": false,
+     "explain_vi": "Cụm đúng là *earning power*.",
+     "fix": "A degree increases a person's earning power."
+    },
+    {
+     "item": "meet basic living costs",
+     "sentence": "Many students cannot afford for basic living costs.",
+     "natural": false,
+     "explain_vi": "*afford* không đi với *for*. Tốt hơn nữa là dùng *meet*.",
+     "fix": "Many students cannot meet basic living costs."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "gap",
+   "minutes": 4,
+   "title_vi": "Họ từ và giới từ",
+   "title_en": "Word family & prepositions",
+   "purpose_vi": "Dùng được họ từ giúp câu linh hoạt hơn và tránh lặp từ.",
+   "instructions_vi": "Điền đúng dạng từ hoặc giới từ.",
+   "instructions_en": "Fill in the form or preposition.",
+   "questions": [
+    {
+     "item": "accountability",
+     "text": "Directors who break the law should be held ___ for their decisions.",
+     "answers": [
+      "accountable"
+     ],
+     "hint": "tính từ của accountability",
+     "explain_vi": "**accountable**."
+    },
+    {
+     "item": "erode social trust",
+     "text": "The gradual ___ of trust in the media is a serious concern.",
+     "answers": [
+      "erosion"
+     ],
+     "hint": "danh từ của erode",
+     "explain_vi": "**the erosion of** + N."
+    },
+    {
+     "item": "personal autonomy",
+     "text": "Self-driving vehicles are designed to operate ___.",
+     "answers": [
+      "autonomously"
+     ],
+     "hint": "trạng từ của autonomy",
+     "explain_vi": "**autonomously**."
+    },
+    {
+     "item": "ethical judgment",
+     "text": "Companies should behave ___, not merely legally.",
+     "answers": [
+      "ethically"
+     ],
+     "hint": "trạng từ của ethical",
+     "explain_vi": "**ethically**."
+    },
+    {
+     "item": "instil moral values",
+     "text": "Volunteering can instil a sense of responsibility ___ teenagers.",
+     "answers": [
+      "in",
+      "into"
+     ],
+     "hint": "giới từ",
+     "explain_vi": "**instil sth in / into sb**."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "rewrite",
+   "minutes": 10,
+   "title_vi": "Nâng câu band 6.5 lên band 8",
+   "title_en": "Upgrade the sentence",
+   "purpose_vi": "Tự đặt từ vào câu của chính mình.",
+   "instructions_vi": "Viết lại câu, bấm Kiểm tra, so với mẫu và tự đánh giá. Phần này sẽ được gửi cho thầy.",
+   "instructions_en": "Rewrite, check, compare.",
+   "questions": [
+    {
+     "item": "purely instrumental",
+     "source": "Money is only useful because we can use it to get other things.",
+     "task_vi": "Dùng *purely instrumental*.",
+     "must_use": [
+      {
+       "label": "purely instrumental",
+       "pattern": "purely instrumental"
+      }
+     ],
+     "models": [
+      "The value of money is purely instrumental.",
+      "Money matters, but its worth is purely instrumental."
+     ],
+     "explain_vi": "Ý 'chỉ hữu ích vì giúp ta đạt thứ khác' gói gọn trong hai từ."
+    },
+    {
+     "item": "instil moral values",
+     "source": "Schools should teach children good moral values from when they are young.",
+     "task_vi": "Dùng *instil … in*.",
+     "must_use": [
+      {
+       "label": "instil … values",
+       "pattern": "instill?\\w*\\s+(\\w+\\s+){0,2}values"
+      },
+      {
+       "label": "in / into",
+       "pattern": "\\b(in|into)\\b"
+      }
+     ],
+     "models": [
+      "Schools should instil moral values in children from an early age.",
+      "Schools have a duty to instil sound moral values in pupils from a young age."
+     ],
+     "explain_vi": "*from when they are young* thành *from an early age*."
+    },
+    {
+     "item": "accountability",
+     "source": "Bosses who make bad decisions should have to explain them and take the blame.",
+     "task_vi": "Dùng *be held accountable* hoặc *accountability*.",
+     "must_use": [
+      {
+       "label": "accountable / accountability",
+       "pattern": "accountab\\w*"
+      }
+     ],
+     "models": [
+      "Executives should be held accountable for poor decisions.",
+      "Greater accountability is needed for executives who make poor decisions."
+     ],
+     "explain_vi": "Cả vế *explain them and take the blame* chính là nghĩa của *accountable*."
+    },
+    {
+     "item": "erode social trust",
+     "source": "When rich people avoid paying tax, ordinary people slowly stop trusting society.",
+     "task_vi": "Dùng *erode social trust*.",
+     "must_use": [
+      {
+       "label": "erode … trust",
+       "pattern": "erod\\w*[^.]{0,30}?trust"
+      }
+     ],
+     "models": [
+      "Tax avoidance by the wealthy gradually erodes social trust.",
+      "When the rich avoid paying tax, it slowly erodes social trust."
+     ],
+     "explain_vi": "Mệnh đề *When rich people avoid paying tax* được danh từ hóa thành *Tax avoidance by the wealthy*."
+    },
+    {
+     "item": "earning power",
+     "source": "University graduates can usually make more money than other people.",
+     "task_vi": "Dùng *earning power*.",
+     "must_use": [
+      {
+       "label": "earning power",
+       "pattern": "earning power"
+      }
+     ],
+     "models": [
+      "A degree tends to increase a graduate's earning power.",
+      "University graduates generally enjoy greater earning power."
+     ],
+     "explain_vi": "*make more money* thành *greater earning power*."
+    },
+    {
+     "item": "meet basic living costs",
+     "source": "Many old people do not have enough money to pay for food, rent and bills.",
+     "task_vi": "Dùng *meet / cover basic living costs*.",
+     "must_use": [
+      {
+       "label": "meet/cover … living costs",
+       "pattern": "(meet|cover)\\w*\\s+(\\w+\\s+){0,2}living costs"
+      }
+     ],
+     "models": [
+      "Many elderly people struggle to meet basic living costs.",
+      "Many pensioners cannot cover basic living costs."
+     ],
+     "explain_vi": "Liệt kê *food, rent and bills* được gói thành *basic living costs*."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

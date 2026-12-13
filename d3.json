@@ -1,0 +1,590 @@
+{
+ "meta": {
+  "topic_en": "Education & cross-topic frames set D",
+  "topic_vi": "Giáo dục, kỹ năng & khung lập luận",
+  "cycle": "D",
+  "total_cycles": 2,
+  "session": 3,
+  "total_sessions": 4,
+  "day": 4,
+  "title_vi": "Sản xuất có kiểm soát + cấu trúc",
+  "title_en": "Controlled production with structures",
+  "theme": "indigo",
+  "intro_vi": "Ghép 10 mục vào 3 cấu trúc nhấn mạnh và ôn xen kẽ các khung của bộ A, B, C.",
+  "intro_en": "Combine; review A, B, C.",
+  "items": [
+   {
+    "item": "structured access to",
+    "pattern": "structured access to",
+    "vi": "quyền tiếp cận có hệ thống"
+   },
+   {
+    "item": "cultivate technical competence",
+    "pattern": "cultivat\\w*\\s+(\\w+\\s+){0,2}competence",
+    "vi": "trau dồi năng lực chuyên môn"
+   },
+   {
+    "item": "ease pressure on",
+    "pattern": "eas(e|es|ed|ing)\\s+(the\\s+)?pressure\\s+on",
+    "vi": "giảm tải áp lực cho…"
+   },
+   {
+    "item": "well-intentioned",
+    "pattern": "well-intentioned",
+    "vi": "có thiện ý, có ý định tốt"
+   },
+   {
+    "item": "come at the expense of",
+    "pattern": "c(ome|omes|ame|oming)\\s+at the expense of",
+    "vi": "đánh đổi bằng việc làm tổn hại X"
+   },
+   {
+    "item": "elevate … above",
+    "pattern": "elevat\\w*[^.]*?\\babove\\b",
+    "vi": "đề cao X lên trên Y"
+   },
+   {
+    "item": "treat … as competing goals",
+    "pattern": "treat\\w*[^.]*?as competing (goals|priorities|aims)",
+    "vi": "xem X và Y như hai mục tiêu loại trừ nhau"
+   },
+   {
+    "item": "put … above",
+    "pattern": "\\bput(s|ting)?\\b[^.]*?\\babove\\b",
+    "vi": "đặt X lên trên Y (ưu tiên)"
+   },
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   },
+   {
+    "item": "let alone",
+    "pattern": "let alone",
+    "vi": "huống chi là…"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "devote … at the expense of",
+    "pattern": "devot\\w*[^.]*?at the expense of",
+    "vi": "dồn nguồn lực cho A, hy sinh B"
+   },
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "weigh conflicting …",
+    "pattern": "weigh\\w*[^.]*?conflicting",
+    "vi": "cân nhắc những [ưu tiên / nguồn tin] mâu thuẫn"
+   },
+   {
+    "item": "accountability",
+    "pattern": "accountab\\w*",
+    "vi": "trách nhiệm giải trình"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại không gợi ý + ôn xen kẽ",
+   "title_en": "No-hint retrieval + review",
+   "purpose_vi": "Trộn khung mới với khung cũ giúp bạn chọn đúng giữa nhiều lựa chọn.",
+   "instructions_vi": "Điền một mục của bộ D hoặc khung đã học. Không có gợi ý.",
+   "instructions_en": "Fill in; no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "structured access to",
+     "text": "Night schools provide working adults with structured ___ to qualifications.",
+     "answers": [
+      "access"
+     ],
+     "hint": "",
+     "explain_vi": "**structured access to**."
+    },
+    {
+     "item": "cultivate technical competence",
+     "text": "Medical training must ___ technical competence as well as empathy.",
+     "answers": [
+      "cultivate"
+     ],
+     "hint": "",
+     "explain_vi": "**cultivate competence**."
+    },
+    {
+     "item": "ease pressure on",
+     "text": "Raising the retirement age would ease ___ on pension funds.",
+     "answers": [
+      "pressure"
+     ],
+     "hint": "",
+     "explain_vi": "**ease pressure on**."
+    },
+    {
+     "item": "well-intentioned",
+     "text": "Price controls, though ___, often cause shortages.",
+     "answers": [
+      "well-intentioned"
+     ],
+     "hint": "",
+     "explain_vi": "**well-intentioned**."
+    },
+    {
+     "item": "come at the expense of",
+     "text": "Cheap flights come ___ the expense of the climate.",
+     "answers": [
+      "at"
+     ],
+     "hint": "",
+     "explain_vi": "**come at the expense of**."
+    },
+    {
+     "item": "elevate … above",
+     "text": "League tables ___ rankings above genuine learning.",
+     "answers": [
+      "elevate"
+     ],
+     "hint": "",
+     "explain_vi": "**elevate X above Y**."
+    },
+    {
+     "item": "treat … as competing goals",
+     "text": "Treating equity and excellence as ___ goals is misguided.",
+     "answers": [
+      "competing"
+     ],
+     "hint": "",
+     "explain_vi": "**competing goals**."
+    },
+    {
+     "item": "put … above",
+     "text": "Some media outlets ___ clicks above accuracy.",
+     "answers": [
+      "put"
+     ],
+     "hint": "",
+     "explain_vi": "**put X above Y**."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "text": "Assessment should strengthen rather than ___ curiosity.",
+     "answers": [
+      "undermine"
+     ],
+     "hint": "",
+     "explain_vi": "**rather than undermine**."
+    },
+    {
+     "item": "let alone",
+     "text": "Rural schools struggle to hire teachers, let ___ specialists.",
+     "answers": [
+      "alone"
+     ],
+     "hint": "",
+     "explain_vi": "**let alone**."
+    },
+    {
+     "item": "devote … at the expense of",
+     "text": "Schools devote hours to test practice ___ the arts.",
+     "answers": [
+      "at the expense of"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **devote … at the expense of**."
+    },
+    {
+     "item": "a false choice",
+     "text": "Choosing between skills and values is a ___ choice.",
+     "answers": [
+      "false"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A: **a false choice**."
+    },
+    {
+     "item": "weigh conflicting …",
+     "text": "Universities must ___ conflicting demands from employers and students.",
+     "answers": [
+      "weigh"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn B."
+    },
+    {
+     "item": "accountability",
+     "text": "Schools need greater ___ for how they spend public money.",
+     "answers": [
+      "accountability"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "structures",
+   "minutes": 3,
+   "title_vi": "3 cấu trúc cho các khung đánh đổi",
+   "title_en": "Three structures for trade-off frames",
+   "purpose_vi": "Các khung đánh đổi mạnh nhất khi đặt trong cấu trúc nhấn mạnh hoặc phản biện.",
+   "instructions_vi": "Đọc công thức, ví dụ và lỗi hay gặp.",
+   "instructions_en": "Study.",
+   "cards": [
+    {
+     "name_en": "Gerund subject",
+     "name_vi": "Danh động từ làm chủ ngữ",
+     "form": "V-ing + X + … + V(số ít)",
+     "function_vi": "Biến cả một hành động thành chủ ngữ để đánh giá nó.",
+     "example": "[[Elevating]] exam results [[above]] wellbeing undermines the purpose of school.",
+     "pitfall_vi": "Động từ chính chia số ít."
+    },
+    {
+     "name_en": "Rather than + V-ing (front)",
+     "name_vi": "Rather than đầu câu",
+     "form": "Rather than + V-ing …, S + should + V …",
+     "function_vi": "Bác bỏ một cách làm rồi đề xuất cách khác.",
+     "example": "Rather than [[treating]] skills and values [[as competing goals]], schools should integrate them.",
+     "pitfall_vi": "Ở đầu câu, sau *Rather than* dùng V-ing."
+    },
+    {
+     "name_en": "Concessive 'Adj as it is/was'",
+     "name_vi": "Đảo ngữ nhượng bộ",
+     "form": "Adj + as + S + be, S + V …",
+     "function_vi": "Thừa nhận ưu điểm rồi chỉ ra hạn chế, nghe rất 'band 8'.",
+     "example": "[[Well-intentioned]] as the reform was, it [[came at the expense of]] teacher wellbeing.",
+     "pitfall_vi": "Không dùng *Although* cùng lúc. Mỗi bài chỉ dùng 1 lần."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Ghép câu: khung + cấu trúc",
+   "title_en": "Combine: frame + structure",
+   "purpose_vi": "Xử lý cùng lúc từ vựng và ngữ pháp.",
+   "instructions_vi": "Ghép theo đúng cấu trúc và khung được yêu cầu.",
+   "instructions_en": "Combine.",
+   "questions": [
+    {
+     "item": "elevate … above",
+     "source": "(1) Schools elevate exam results above wellbeing. (2) This undermines the purpose of education.",
+     "task_vi": "Ghép bằng danh động từ làm chủ ngữ.",
+     "must_use": [
+      {
+       "label": "Elevating … above",
+       "pattern": "^\\s*elevating\\b[^.]*\\babove\\b"
+      }
+     ],
+     "models": [
+      "Elevating exam results above wellbeing undermines the purpose of education.",
+      "Elevating test scores above student wellbeing undermines the very purpose of schooling."
+     ],
+     "explain_vi": "Danh động từ làm chủ ngữ nên động từ chia số ít."
+    },
+    {
+     "item": "treat … as competing goals",
+     "source": "(1) Schools should not treat skills and values as opposites. (2) They should integrate them.",
+     "task_vi": "Ghép bằng *Rather than V-ing …,* và dùng *as competing goals*.",
+     "must_use": [
+      {
+       "label": "Rather than V-ing",
+       "pattern": "^\\s*rather than\\s+\\w+ing\\b"
+      },
+      {
+       "label": "as competing goals",
+       "pattern": "as competing (goals|priorities|aims)"
+      }
+     ],
+     "models": [
+      "Rather than treating skills and values as competing goals, schools should integrate them.",
+      "Rather than treating skills and values as competing goals, educators should design curricula that combine both."
+     ],
+     "explain_vi": "*Rather than* + V-ing ở đầu câu."
+    },
+    {
+     "item": "well-intentioned",
+     "source": "(1) The reform had good intentions. (2) It damaged teacher wellbeing.",
+     "task_vi": "Ghép bằng *Well-intentioned as …,* và dùng *come at the expense of*.",
+     "must_use": [
+      {
+       "label": "Well-intentioned as …",
+       "pattern": "^\\s*well-intentioned as\\b"
+      },
+      {
+       "label": "come at the expense of",
+       "pattern": "c(ome|omes|ame|oming)\\s+at the expense of"
+      }
+     ],
+     "models": [
+      "Well-intentioned as the reform was, it came at the expense of teacher wellbeing.",
+      "Well-intentioned as it was, the reform came at the expense of teachers' wellbeing."
+     ],
+     "explain_vi": "Đảo ngữ nhượng bộ cộng khung đánh đổi."
+    },
+    {
+     "item": "let alone",
+     "source": "(1) Many families cannot pay for school uniforms. (2) Private tuition is even more impossible.",
+     "task_vi": "Gộp bằng *let alone*.",
+     "must_use": [
+      {
+       "label": "let alone",
+       "pattern": "let alone"
+      }
+     ],
+     "models": [
+      "Many families cannot afford school uniforms, let alone private tuition.",
+      "Many households struggle to pay for uniforms, let alone private tutoring."
+     ],
+     "explain_vi": "Cùng dạng ngữ pháp hai vế: *uniforms* / *private tuition*."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 6,
+   "title_vi": "Dịch ý Việt → câu Task 2",
+   "title_en": "Vietnamese idea to Task 2 sentence",
+   "purpose_vi": "Tự tìm khung phù hợp cho một ý.",
+   "instructions_vi": "Diễn đạt tự nhiên.",
+   "instructions_en": "Express naturally.",
+   "questions": [
+    {
+     "item": "structured access to",
+     "source": "Thư viện công cung cấp cho người thu nhập thấp quyền tiếp cận bài bản với tri thức.",
+     "task_vi": "Dùng *structured access to*.",
+     "must_use": [
+      {
+       "label": "structured access to",
+       "pattern": "structured access to"
+      }
+     ],
+     "models": [
+      "Public libraries give low-income people structured access to knowledge.",
+      "Public libraries provide structured access to knowledge for people on low incomes."
+     ],
+     "explain_vi": "*people on low incomes* là cách nói tự nhiên."
+    },
+    {
+     "item": "cultivate technical competence",
+     "source": "Các trường nghề trau dồi năng lực chuyên môn mà nền kinh tế đang cần.",
+     "task_vi": "Dùng *cultivate technical competence*.",
+     "must_use": [
+      {
+       "label": "cultivate … competence",
+       "pattern": "cultivat\\w*\\s+(\\w+\\s+){0,2}competence"
+      }
+     ],
+     "models": [
+      "Vocational schools cultivate the technical competence that the economy needs.",
+      "Vocational colleges cultivate technical competence that employers are short of."
+     ],
+     "explain_vi": "*that the economy needs* là mệnh đề quan hệ."
+    },
+    {
+     "item": "ease pressure on",
+     "source": "Dịch vụ khám bệnh từ xa có thể giảm tải cho các bệnh viện tuyến trên.",
+     "task_vi": "Dùng *ease pressure on*.",
+     "must_use": [
+      {
+       "label": "ease pressure on",
+       "pattern": "eas(e|es|ed|ing)\\s+(the\\s+)?pressure\\s+on"
+      }
+     ],
+     "models": [
+      "Telemedicine can ease pressure on major hospitals.",
+      "Remote consultations could ease the pressure on central hospitals."
+     ],
+     "explain_vi": "'bệnh viện tuyến trên' = *major / central hospitals*."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "source": "Thi cử nên củng cố chứ không làm suy yếu niềm hứng thú học tập.",
+     "task_vi": "Dùng *strengthen rather than undermine*.",
+     "must_use": [
+      {
+       "label": "strengthen rather than undermine",
+       "pattern": "strengthen\\w*\\s+rather than undermin\\w*"
+      }
+     ],
+     "models": [
+      "Exams should strengthen rather than undermine students' motivation to learn.",
+      "Assessment should strengthen rather than undermine a love of learning."
+     ],
+     "explain_vi": "Hai động từ cùng dạng."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Câu nào tự nhiên hơn?",
+   "title_en": "Which version sounds more natural?",
+   "purpose_vi": "Chính xác quan trọng hơn hoa mỹ.",
+   "instructions_vi": "Chọn câu tốt hơn.",
+   "instructions_en": "Choose the better version.",
+   "questions": [
+    {
+     "item": "come at the expense of",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Cheap goods come at the expense of workers.",
+      "Cheap goods come at the expense and cost of workers' sacrifice."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 lặp nghĩa."
+    },
+    {
+     "item": "elevate … above",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Elevating grades above wellbeing is harmful.",
+      "Elevating grades than wellbeing are harmful."
+     ],
+     "answer": 0,
+     "explain_vi": "Dùng *above*, và động từ chia số ít."
+    },
+    {
+     "item": "put … above",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Some firms put profit above safety.",
+      "Some firms put profit than safety on top."
+     ],
+     "answer": 0,
+     "explain_vi": "Dùng *put X above Y*."
+    },
+    {
+     "item": "cultivate technical competence",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Training cultivates technical competence.",
+      "Training cultivates technical competences of skills."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 lặp nghĩa (*competences of skills*)."
+    },
+    {
+     "item": "structured access to",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Schools provide structured access to knowledge.",
+      "Schools provide structured access for knowledge."
+     ],
+     "answer": 0,
+     "explain_vi": "Dùng *access to*."
+    },
+    {
+     "item": "treat … as competing goals",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Don't treat growth and equality as competing goals.",
+      "Don't treat growth as a competing goal."
+     ],
+     "answer": 0,
+     "explain_vi": "Cần hai đối tượng."
+    },
+    {
+     "item": "ease pressure on",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Night buses ease pressure on taxis.",
+      "Night buses ease pressure for taxis."
+     ],
+     "answer": 0,
+     "explain_vi": "Dùng *ease pressure on*."
+    },
+    {
+     "item": "well-intentioned",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The rule was well-intentioned but unworkable.",
+      "The rule was good-intentioned but unworkable."
+     ],
+     "answer": 0,
+     "explain_vi": "Dạng đúng là *well-intentioned*."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Apps should strengthen rather than undermine reading habits.",
+      "Apps should strengthen rather than undermining reading habits."
+     ],
+     "answer": 0,
+     "explain_vi": "Hai động từ phải cùng dạng."
+    },
+    {
+     "item": "let alone",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Few villages have a library, let alone a bookshop.",
+      "Most villages have a library, let alone a bookshop."
+     ],
+     "answer": 0,
+     "explain_vi": "*let alone* chỉ đi sau ý phủ định hoặc khó khăn."
+    },
+    {
+     "item": "come at the expense of",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Faster delivery often comes at the expense of drivers' safety.",
+      "Delivery drivers often come at the expense of faster safety."
+     ],
+     "answer": 0,
+     "explain_vi": "Chủ ngữ phải là lợi ích (*Faster delivery*)."
+    },
+    {
+     "item": "put … above",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Good leaders never put self-interest above duty.",
+      "Good leaders never put self-interest on above duty."
+     ],
+     "answer": 0,
+     "explain_vi": "Dùng *put X above Y*, không thêm *on*."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "write",
+   "minutes": 5,
+   "title_vi": "Viết câu chủ đề + triển khai",
+   "title_en": "Topic sentence + development",
+   "purpose_vi": "Bạn tự chọn khung và cấu trúc cho ý của chính mình.",
+   "instructions_vi": "Viết 1 câu chủ đề và 2–3 câu triển khai. Thầy sẽ chấm phần này.",
+   "instructions_en": "Write; your teacher will mark this.",
+   "task_en": "Some people think universities should focus on preparing students for jobs. Write a topic sentence and 2–3 supporting sentences (70–100 words) giving YOUR view. Use at least 3 items from set D and 1 structure from Section 2.",
+   "task_vi": "Gợi ý: kỹ năng chuyên môn, tư duy phản biện, áp lực việc làm, đánh đổi.",
+   "word_min": 70,
+   "word_max": 100,
+   "timer_minutes": 6,
+   "target_min": 3,
+   "checklist": [
+    "Dùng ≥ 3 mục của bộ D, đúng giới từ",
+    "Có ≥ 1 cấu trúc của Phần 2",
+    "Không câu nào chứa quá 2 khung"
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

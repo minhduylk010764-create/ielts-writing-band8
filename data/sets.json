@@ -1,4 +1,67 @@
 [
- {"id": "A", "start": "2026-12-13", "topic": "Minimalism frames 1–8 (đánh đổi & thay đổi)", "items": ["devote … at the expense of", "the case for … rests on", "a sensible response to the demands of", "sideline", "a false choice", "reshape", "drive", "face a shrinking pool of"]},
- {"id": "B", "start": "2026-12-13", "topic": "Minimalism frames 9–14 (tư duy phản biện)", "items": ["play out / unfold in practice", "prove its lasting value", "navigate", "weigh conflicting …", "test … against evidence", "exercise sound judgment", "no less … than"]}
+ {
+  "id": "A",
+  "start": "2026-12-13",
+  "topic": "Minimalism frames 1–8 (đánh đổi & thay đổi)",
+  "items": [
+   "devote … at the expense of",
+   "the case for … rests on",
+   "a sensible response to the demands of",
+   "sideline",
+   "a false choice",
+   "reshape",
+   "drive",
+   "face a shrinking pool of"
+  ]
+ },
+ {
+  "id": "B",
+  "start": "2026-12-13",
+  "topic": "Minimalism frames 9–14 (tư duy phản biện)",
+  "items": [
+   "play out / unfold in practice",
+   "prove its lasting value",
+   "navigate",
+   "weigh conflicting …",
+   "test … against evidence",
+   "exercise sound judgment",
+   "no less … than"
+  ]
+ },
+ {
+  "id": "C",
+  "start": "2026-12-14",
+  "topic": "Tiền bạc & đạo đức (Money & morality)",
+  "source": "Danh sách thầy gửi 13/12",
+  "items": [
+   "purely instrumental",
+   "personal autonomy",
+   "instil moral values",
+   "internal standards",
+   "accountability",
+   "ethical judgment",
+   "erode social trust",
+   "wipe out",
+   "earning power",
+   "meet basic living costs"
+  ]
+ },
+ {
+  "id": "D",
+  "start": "2026-12-15",
+  "topic": "Giáo dục, kỹ năng & khung lập luận",
+  "source": "Danh sách thầy gửi 13/12",
+  "items": [
+   "structured access to",
+   "cultivate technical competence",
+   "ease pressure on",
+   "well-intentioned",
+   "come at the expense of",
+   "elevate … above",
+   "treat … as competing goals",
+   "put … above",
+   "strengthen rather than undermine",
+   "let alone"
+  ]
+ }
 ]
