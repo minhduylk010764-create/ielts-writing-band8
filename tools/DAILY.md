@@ -3,6 +3,7 @@
 Mục tiêu: Minh Duy tự luyện từ vựng / khung lập luận Writing Task 2 band 8+ mỗi ngày ~40 phút, deadline 23:30 (giờ Việt Nam), đến ngày thi 07/01/2027. Mỗi file HTML thầy làm hết khoảng 10 phút, nên mỗi ngày cần ~4 file.
 
 ## Nhịp lịch
+- Danh sách từ thầy tự gửi trong chat được ưu tiên: Claude soạn và xếp chúng vào các ngày gần nhất còn trống. Tác vụ hằng ngày chỉ tự soạn bộ mới cho ngày **chưa có bộ nào bắt đầu**.
 - Mỗi ngày từ 14/12/2026 đến 31/12/2026 bắt đầu **đúng 1 bộ mới** (bộ C, D, E… theo thứ tự chữ cái). Mỗi bộ có 4 buổi vào ngày bắt đầu +0, +1, +3, +7, nên khi đã chạy đều, mỗi ngày có ~4 bài.
 - Từ 01/01/2027 trở đi: không mở bộ mới. Chỉ còn các buổi ôn của các bộ cũ.
 - Bộ A và B (khung Minimalism) bắt đầu 13/12/2026.
@@ -19,7 +20,7 @@ Mục tiêu: Minh Duy tự luyện từ vựng / khung lập luận Writing Task
    - Chạy `python3 tools/publish.py --set <ID> --start <YYYY-MM-DD hôm nay> --topic "<Chủ đề VN/EN ngắn>" data/sets/<ID>/*.json`. Sửa JSON cho đến khi build không còn ERROR.
    - Thêm bộ vào `data/sets.json`.
 6. Commit và push lên `main`. GitHub Pages tự đăng sau 1–2 phút. Kiểm tra một link bài mới mở được (HTTP 200).
-7. Thêm các dòng `SHEET_ROWS` mà publish.py in ra vào tab `Lịch luyện` (append, cột A:M). Cột H phải là công thức `=HYPERLINK("<url>","Mở bài")` với dấu **phẩy** (locale en_GB). Sau đó sắp xếp vùng A5:M theo cột A tăng dần rồi cột D.
+7. Ghi các dòng `SHEET_ROWS` mà publish.py in ra vào tab `Lịch luyện`. **Không dùng append**, vì cột J có checkbox kéo dài tới hàng 1000 nên append sẽ ghi xuống tận cuối. Hãy đọc cột A từ hàng 5, tìm hàng trống đầu tiên rồi ghi vào đó (update_values, cột A:M). Cột H phải là công thức `=HYPERLINK("<url>","Mở bài")` với dấu **phẩy** (locale en_GB). Sau đó sắp xếp vùng dữ liệu (từ hàng 5 đến hàng cuối có dữ liệu) theo cột A tăng dần rồi cột D (sortRange).
 8. Không xóa hay sửa dữ liệu thầy đã nhập (cột J, K, L, M).
 9. Báo lại ngắn gọn: bộ mới (chủ đề + danh sách mục), số bài hôm nay, số bài quá hạn.
 
