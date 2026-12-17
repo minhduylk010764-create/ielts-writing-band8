@@ -1,0 +1,445 @@
+{
+ "meta": {
+  "topic_en": "Technology and free time set G",
+  "topic_vi": "Công nghệ & thời gian rảnh",
+  "cycle": "G",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "ocean",
+  "intro_vi": "Buổi cuối bộ: gọi lại nhanh, dùng ở chủ đề mới, và viết đoạn thân bài có bấm giờ.",
+  "intro_en": "Final session.",
+  "items": [
+   {
+    "item": "free up time",
+    "pattern": "free\\w*\\s+up\\b|free\\w*\\s+(\\w+\\s+){0,3}up\\b",
+    "vi": "giải phóng thời gian"
+   },
+   {
+    "item": "liberate … from",
+    "pattern": "liberat\\w*[^.]{0,40}?\\bfrom\\b",
+    "vi": "giải phóng ai khỏi"
+   },
+   {
+    "item": "augmented by",
+    "pattern": "augment\\w*",
+    "vi": "được tăng cường (bởi)"
+   },
+   {
+    "item": "the integration of … into",
+    "pattern": "integrat\\w*",
+    "vi": "sự tích hợp … vào"
+   },
+   {
+    "item": "supposedly",
+    "pattern": "supposedly",
+    "vi": "được cho là (nhưng chưa chắc)"
+   },
+   {
+    "item": "dedicate … to",
+    "pattern": "dedicat\\w*[^.]{0,40}?\\bto\\b",
+    "vi": "dành (thời gian, nguồn lực) cho"
+   },
+   {
+    "item": "work expands to fill the time available",
+    "pattern": "expand\\w*\\s+to fill",
+    "vi": "việc cứ phình ra lấp đầy thời gian (định luật Parkinson)"
+   },
+   {
+    "item": "with regard to",
+    "pattern": "with regard to|in regard to|regarding",
+    "vi": "xét về, đối với"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "come at the expense of",
+    "pattern": "c(ome|omes|ame|oming)\\s+at the expense of",
+    "vi": "đánh đổi bằng việc làm tổn hại X"
+   },
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại tốc độ",
+   "title_en": "Speed retrieval",
+   "purpose_vi": "Gọi lại nhanh là dấu hiệu từ đã đi vào trí nhớ dài hạn.",
+   "instructions_vi": "Điền một mục, không gợi ý, làm thật nhanh.",
+   "instructions_en": "Fast, no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "free up time",
+     "text": "Remote work can ___ up hours that were once spent commuting.",
+     "answers": [
+      "free"
+     ],
+     "hint": "",
+     "explain_vi": "**free up**."
+    },
+    {
+     "item": "liberate … from",
+     "text": "Self-checkout machines have not ___ shop staff from their workload.",
+     "answers": [
+      "liberated"
+     ],
+     "hint": "",
+     "explain_vi": "**liberate from**."
+    },
+    {
+     "item": "augmented by",
+     "text": "Classroom teaching ___ by virtual reality could make science more vivid.",
+     "answers": [
+      "augmented"
+     ],
+     "hint": "",
+     "explain_vi": "**augmented by**."
+    },
+    {
+     "item": "the integration of … into",
+     "text": "The rapid ___ of AI into journalism worries many writers.",
+     "answers": [
+      "integration"
+     ],
+     "hint": "",
+     "explain_vi": "**integration of … into**."
+    },
+    {
+     "item": "supposedly",
+     "text": "The ___ paperless office still uses huge amounts of paper.",
+     "answers": [
+      "supposedly"
+     ],
+     "hint": "",
+     "explain_vi": "**supposedly paperless**."
+    },
+    {
+     "item": "dedicate … to",
+     "text": "Few adults ___ time to learning new skills after work.",
+     "answers": [
+      "dedicate"
+     ],
+     "hint": "",
+     "explain_vi": "**dedicate time to**."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "text": "Students given a week for an essay often find that the task ___ to fill it.",
+     "answers": [
+      "expands"
+     ],
+     "hint": "",
+     "explain_vi": "**expands to fill**."
+    },
+    {
+     "item": "with regard to",
+     "text": "With ___ to public transport, cities have made great progress.",
+     "answers": [
+      "regard"
+     ],
+     "hint": "",
+     "explain_vi": "**with regard to**."
+    },
+    {
+     "item": "come at the expense of",
+     "text": "Always-on connectivity can come at the expense ___ rest.",
+     "answers": [
+      "of"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "text": "AI should strengthen rather than ___ human skills.",
+     "answers": [
+      "undermine"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn từ cho ý lập luận",
+   "title_en": "Match ideas to items",
+   "purpose_vi": "Đi từ **ý** đến **từ**, đúng chiều bạn làm khi viết bài.",
+   "instructions_vi": "Chọn mục phù hợp nhất cho mỗi ý.",
+   "instructions_en": "Match each idea to an item.",
+   "left_label": "Idea",
+   "right_label": "Best item",
+   "pairs": [
+    {
+     "item": "free up time",
+     "left": "Machines give people extra hours for other things.",
+     "right": "free up time"
+    },
+    {
+     "item": "liberate … from",
+     "left": "Machines remove the burden of boring housework.",
+     "right": "liberate … from"
+    },
+    {
+     "item": "augmented by",
+     "left": "AI is added to an old machine to make it smarter.",
+     "right": "augmented by"
+    },
+    {
+     "item": "the integration of … into",
+     "left": "AI is built into the software people already use.",
+     "right": "the integration of … into"
+    },
+    {
+     "item": "supposedly",
+     "left": "People say it gives us free time, but I doubt it.",
+     "right": "supposedly"
+    },
+    {
+     "item": "dedicate … to",
+     "left": "Give your hours to one particular activity.",
+     "right": "dedicate … to"
+    },
+    {
+     "item": "work expands to fill the time available",
+     "left": "Extra time just gets filled with more tasks.",
+     "right": "work expands to fill the time available"
+    },
+    {
+     "item": "with regard to",
+     "left": "Talking specifically about this one area…",
+     "right": "with regard to"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer check",
+   "purpose_vi": "Dùng từ ở chủ đề mới để từ trở nên linh hoạt.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "free up time",
+     "q": "[Health] Telemedicine can ___ doctors' time for complex cases.",
+     "options": [
+      "free up",
+      "liberate up",
+      "dedicate up",
+      "augment"
+     ],
+     "answer": 0,
+     "explain_vi": "**free up time**."
+    },
+    {
+     "item": "liberate … from",
+     "q": "[Education] Online tools could ___ teachers from hours of marking.",
+     "options": [
+      "liberate",
+      "dedicate",
+      "augment",
+      "integrate"
+     ],
+     "answer": 0,
+     "explain_vi": "**liberate sb from**."
+    },
+    {
+     "item": "augmented by",
+     "q": "[Work] Rather than replacing staff, AI should ___ their skills.",
+     "options": [
+      "augment",
+      "liberate",
+      "free up",
+      "dedicate"
+     ],
+     "answer": 0,
+     "explain_vi": "**augment skills**."
+    },
+    {
+     "item": "the integration of … into",
+     "q": "[Culture] Successful ___ of migrants into society requires language classes.",
+     "options": [
+      "integration",
+      "augmentation",
+      "liberation",
+      "dedication"
+     ],
+     "answer": 0,
+     "explain_vi": "**integration into**."
+    },
+    {
+     "item": "supposedly",
+     "q": "[Transport] The ___ eco-friendly buses still run on diesel.",
+     "options": [
+      "supposedly",
+      "dedicated",
+      "augmented",
+      "liberated"
+     ],
+     "answer": 0,
+     "explain_vi": "**supposedly**."
+    },
+    {
+     "item": "dedicate … to",
+     "q": "[Environment] Cities should ___ more space to cycling lanes.",
+     "options": [
+      "dedicate",
+      "liberate",
+      "augment",
+      "free up of"
+     ],
+     "answer": 0,
+     "explain_vi": "**dedicate … to**."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "q": "[Education] Longer deadlines don't help; the task simply ___ to fill the time.",
+     "options": [
+      "expands",
+      "swells",
+      "liberates",
+      "dedicates"
+     ],
+     "answer": 0,
+     "explain_vi": "**expands to fill**."
+    },
+    {
+     "item": "with regard to",
+     "q": "[Health] With ___ to mental health, social media has mixed effects.",
+     "options": [
+      "regard",
+      "regards",
+      "regarding",
+      "regarded"
+     ],
+     "answer": 0,
+     "explain_vi": "**With regard to**."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 5,
+   "title_vi": "Viết lại ở chủ đề mới",
+   "title_en": "Transfer rewrite",
+   "purpose_vi": "Tự sản xuất ở ngữ cảnh mới.",
+   "instructions_vi": "Viết lại bằng mục được yêu cầu.",
+   "instructions_en": "Rewrite with the required item.",
+   "questions": [
+    {
+     "item": "liberate … from",
+     "source": "[Health] Wearable devices mean patients do not have to visit hospital so often.",
+     "task_vi": "Chủ đề Y tế: dùng *liberate … from*.",
+     "must_use": [
+      {
+       "label": "liberate … from",
+       "pattern": "liberat\\w*[^.]{0,40}?\\bfrom\\b"
+      }
+     ],
+     "models": [
+      "Wearable devices have liberated many patients from frequent hospital visits."
+     ],
+     "explain_vi": "*frequent hospital visits*."
+    },
+    {
+     "item": "the integration of … into",
+     "source": "[Education] Schools are now putting AI into their lessons.",
+     "task_vi": "Chủ đề Giáo dục: dùng *the integration of … into*.",
+     "must_use": [
+      {
+       "label": "integration",
+       "pattern": "integrat\\w*"
+      }
+     ],
+     "models": [
+      "The integration of AI into lessons is accelerating.",
+      "Schools are integrating AI into everyday lessons."
+     ],
+     "explain_vi": "*integrate A into B*."
+    },
+    {
+     "item": "free up time",
+     "source": "[Transport] Self-driving cars will give commuters extra hours each week.",
+     "task_vi": "Chủ đề Giao thông: dùng *free up time*.",
+     "must_use": [
+      {
+       "label": "free up",
+       "pattern": "free\\w*\\s+up\\b|free\\w*\\s+(\\w+\\s+){0,3}up\\b"
+      }
+     ],
+     "models": [
+      "Self-driving cars could free up hours each week for commuters.",
+      "Autonomous vehicles may free up commuters' time for work or rest."
+     ],
+     "explain_vi": "*autonomous vehicles* là xe tự lái."
+    },
+    {
+     "item": "with regard to",
+     "source": "[Environment] When it comes to plastic waste, progress has been slow.",
+     "task_vi": "Chủ đề Môi trường: dùng *with regard to*.",
+     "must_use": [
+      {
+       "label": "with regard to",
+       "pattern": "with regard to|in regard to|regarding"
+      }
+     ],
+     "models": [
+      "With regard to plastic waste, progress has been slow."
+     ],
+     "explain_vi": "Thay *When it comes to* bằng *With regard to* trang trọng hơn."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối bộ: dùng từ đúng, nhanh và tự nhiên. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer and write.",
+   "task_en": "Some people think that modern technology has made life more stressful rather than easier. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words) developing ONE clear argument.",
+   "task_vi": "Dùng ít nhất 5 mục của bộ **một cách tự nhiên** và ít nhất 2 cấu trúc đã học.",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục, đúng collocation",
+    "Không câu nào chứa quá 2 mục",
+    "Có ≥ 2 cấu trúc đã học",
+    "Có 1 ý chính, giải thích và ví dụ"
+   ],
+   "model": "It is true that technology has [[liberated]] people [[from]] much of the physical drudgery that once filled their days. Dishwashers, robot vacuums and washing machines [[augmented by]] AI have [[freed up]] hours that previous generations spent on household chores. [[With regard to]] work, however, the picture is far less positive. The [[integration]] of smartphones and messaging apps [[into]] professional life means that employees are expected to remain reachable long after they leave the office. Consequently, the [[supposedly]] liberated time is frequently [[dedicated to]] answering emails, attending online meetings or completing tasks that would once have waited until the next morning. Even though digital tools allow individual tasks to be finished more quickly, [[work expands to fill the time available]], and the boundary between working hours and rest gradually disappears. Many surveys now link this 'always-on' culture to rising levels of burnout. Technology, therefore, has made life easier in the home but considerably more stressful at work.",
+   "model_note_vi": "Bài mẫu dùng đủ 8 mục, không câu nào có quá 2 mục. Có 2 cấu trúc: *Even though…* và *With regard to…* để chuyển ý. Lập luận: nhượng bộ (việc nhà) → đối lập (công việc) → cơ chế → hệ quả → bằng chứng → kết luận."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

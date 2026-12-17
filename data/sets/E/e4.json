@@ -1,0 +1,480 @@
+{
+ "meta": {
+  "topic_en": "Youth curfews & crime set E",
+  "topic_vi": "Giới nghiêm thanh thiếu niên & tội phạm",
+  "cycle": "E",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "slate",
+  "intro_vi": "Buổi cuối bộ: gọi lại nhanh, dùng ở chủ đề mới, và viết đoạn thân bài có bấm giờ.",
+  "intro_en": "Final session.",
+  "items": [
+   {
+    "item": "contemplate",
+    "pattern": "contemplat\\w*",
+    "vi": "cân nhắc, xem xét (một biện pháp)"
+   },
+   {
+    "item": "impose a curfew",
+    "pattern": "impos\\w*\\s+(a\\s+)?(\\w+\\s+){0,2}curfews?",
+    "vi": "áp lệnh giới nghiêm"
+   },
+   {
+    "item": "a spike in",
+    "pattern": "spikes?\\s+in",
+    "vi": "sự tăng vọt (đột ngột)"
+   },
+   {
+    "item": "spark public outcry",
+    "pattern": "(spark|cause|trigger|provok)\\w*\\s+(\\w+\\s+){0,2}(outcry|uproar)",
+    "vi": "gây làn sóng phẫn nộ"
+   },
+   {
+    "item": "deter … from",
+    "pattern": "deter\\w*[^.]*?\\bfrom\\b",
+    "vi": "răn đe, ngăn ai làm gì"
+   },
+   {
+    "item": "questionable at best",
+    "pattern": "questionable at best|at best questionable",
+    "vi": "đáng ngờ, khó thuyết phục"
+   },
+   {
+    "item": "engender a sense of",
+    "pattern": "engender\\w*\\s+(\\w+\\s+){0,2}(sense|feeling)s?\\s+of|engender\\w*",
+    "vi": "tạo ra, gây ra (cảm giác…)"
+   },
+   {
+    "item": "proactive measures",
+    "pattern": "proactive (measures|policies|approach|steps)",
+    "vi": "biện pháp chủ động (phòng ngừa)"
+   },
+   {
+    "item": "chaperone",
+    "pattern": "chaperon\\w*",
+    "vi": "đi kèm, giám hộ (người lớn đi cùng)"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "accountability",
+    "pattern": "accountab\\w*",
+    "vi": "trách nhiệm giải trình"
+   },
+   {
+    "item": "well-intentioned",
+    "pattern": "well-intentioned",
+    "vi": "có thiện ý, có ý định tốt"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại tốc độ",
+   "title_en": "Speed retrieval",
+   "purpose_vi": "Gọi lại nhanh là dấu hiệu từ đã đi vào trí nhớ dài hạn.",
+   "instructions_vi": "Điền một mục, không gợi ý, làm thật nhanh.",
+   "instructions_en": "Fast, no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "contemplate",
+     "text": "Some schools are ___ a four-day week to cut costs.",
+     "answers": [
+      "contemplating"
+     ],
+     "hint": "",
+     "explain_vi": "**contemplate + N**."
+    },
+    {
+     "item": "impose a curfew",
+     "text": "Rather than imposing a ___, cities could fund late-night youth centres.",
+     "answers": [
+      "curfew"
+     ],
+     "hint": "",
+     "explain_vi": "**impose a curfew**."
+    },
+    {
+     "item": "a spike in",
+     "text": "Social media trends can cause a sudden ___ in demand for certain products.",
+     "answers": [
+      "spike"
+     ],
+     "hint": "",
+     "explain_vi": "**a spike in demand**."
+    },
+    {
+     "item": "spark public outcry",
+     "text": "The leaked documents ___ public outcry about government surveillance.",
+     "answers": [
+      "sparked",
+      "provoked",
+      "triggered"
+     ],
+     "hint": "",
+     "explain_vi": "**spark public outcry**."
+    },
+    {
+     "item": "deter … from",
+     "text": "Tough penalties are meant to act as a ___ to dangerous driving.",
+     "answers": [
+      "deterrent"
+     ],
+     "hint": "",
+     "explain_vi": "**act as a deterrent to**."
+    },
+    {
+     "item": "questionable at best",
+     "text": "The economic benefits of hosting the Olympics are ___ at best.",
+     "answers": [
+      "questionable"
+     ],
+     "hint": "",
+     "explain_vi": "**questionable at best**."
+    },
+    {
+     "item": "engender a sense of",
+     "text": "Being watched all the time can engender a ___ of resentment.",
+     "answers": [
+      "sense"
+     ],
+     "hint": "",
+     "explain_vi": "**a sense of resentment**."
+    },
+    {
+     "item": "proactive measures",
+     "text": "Funding youth clubs is a more ___ way to reduce street crime.",
+     "answers": [
+      "proactive"
+     ],
+     "hint": "",
+     "explain_vi": "**proactive**."
+    },
+    {
+     "item": "chaperone",
+     "text": "Unaccompanied minors are ___ by airline staff.",
+     "answers": [
+      "chaperoned"
+     ],
+     "hint": "",
+     "explain_vi": "**be chaperoned by**."
+    },
+    {
+     "item": "accountability",
+     "text": "Holding parents legally responsible would increase ___ within families.",
+     "answers": [
+      "accountability"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "well-intentioned",
+     "text": "Even ___ curfews can criminalise innocent teenagers.",
+     "answers": [
+      "well-intentioned"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn từ cho ý lập luận",
+   "title_en": "Match ideas to items",
+   "purpose_vi": "Đi từ **ý** đến **từ**, đúng chiều bạn làm khi viết bài.",
+   "instructions_vi": "Chọn mục phù hợp nhất cho mỗi ý.",
+   "instructions_en": "Match each idea to an item.",
+   "left_label": "Idea",
+   "right_label": "Best item",
+   "pairs": [
+    {
+     "item": "contemplate",
+     "left": "The government is seriously thinking about a new rule.",
+     "right": "contemplate"
+    },
+    {
+     "item": "impose a curfew",
+     "left": "Teenagers are officially banned from going out after 10 p.m.",
+     "right": "impose a curfew"
+    },
+    {
+     "item": "a spike in",
+     "left": "Crime suddenly rose sharply last year.",
+     "right": "a spike in"
+    },
+    {
+     "item": "spark public outcry",
+     "left": "People across the country were furious and protested.",
+     "right": "spark public outcry"
+    },
+    {
+     "item": "deter … from",
+     "left": "Cameras make thieves too scared to steal.",
+     "right": "deter … from"
+    },
+    {
+     "item": "questionable at best",
+     "left": "It's very doubtful that this policy works.",
+     "right": "questionable at best"
+    },
+    {
+     "item": "engender a sense of",
+     "left": "Constant monitoring makes teens feel resentful.",
+     "right": "engender a sense of"
+    },
+    {
+     "item": "proactive measures",
+     "left": "Act early to stop problems before they happen.",
+     "right": "proactive measures"
+    },
+    {
+     "item": "chaperone",
+     "left": "An adult must go out with the teenager.",
+     "right": "chaperone"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer check",
+   "purpose_vi": "Dùng từ ở chủ đề mới để từ trở nên linh hoạt.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "contemplate",
+     "q": "[Education] Several states are ___ banning smartphones in classrooms.",
+     "options": [
+      "contemplating",
+      "deterring",
+      "chaperoning",
+      "sparking"
+     ],
+     "answer": 0,
+     "explain_vi": "**contemplate + V-ing**."
+    },
+    {
+     "item": "impose a curfew",
+     "q": "[Health] During the pandemic, many countries ___ curfews to slow infection.",
+     "options": [
+      "imposed",
+      "contemplated about",
+      "deterred",
+      "sparked"
+     ],
+     "answer": 0,
+     "explain_vi": "**impose curfews**."
+    },
+    {
+     "item": "a spike in",
+     "q": "[Economy] The drought caused a ___ in food prices.",
+     "options": [
+      "spike",
+      "curfew",
+      "deterrent",
+      "chaperone"
+     ],
+     "answer": 0,
+     "explain_vi": "**a spike in prices**."
+    },
+    {
+     "item": "spark public outcry",
+     "q": "[Environment] Plans to drill in the national park ___ public outcry.",
+     "options": [
+      "sparked",
+      "deterred",
+      "contemplated",
+      "stunted"
+     ],
+     "answer": 0,
+     "explain_vi": "**spark public outcry**."
+    },
+    {
+     "item": "deter … from",
+     "q": "[Health] Graphic warnings on cigarette packets ___ young people from smoking.",
+     "options": [
+      "deter",
+      "spark",
+      "impose",
+      "chaperone"
+     ],
+     "answer": 0,
+     "explain_vi": "**deter sb from V-ing**."
+    },
+    {
+     "item": "questionable at best",
+     "q": "[Media] The claim that advertising has no effect on children is ___.",
+     "options": [
+      "questionable at best",
+      "questionable in best",
+      "at best of questionable",
+      "best questionable"
+     ],
+     "answer": 0,
+     "explain_vi": "Trật tự cố định: *questionable at best*."
+    },
+    {
+     "item": "engender a sense of",
+     "q": "[Work] Micromanagement tends to ___ a sense of distrust among staff.",
+     "options": [
+      "engender",
+      "deter",
+      "impose",
+      "spike"
+     ],
+     "answer": 0,
+     "explain_vi": "**engender a sense of distrust**."
+    },
+    {
+     "item": "proactive measures",
+     "q": "[Health] A ___ approach to obesity would focus on school meals.",
+     "options": [
+      "proactive",
+      "questionable",
+      "spiked",
+      "imposed"
+     ],
+     "answer": 0,
+     "explain_vi": "**a proactive approach**."
+    },
+    {
+     "item": "chaperone",
+     "q": "[Tourism] Young volunteers abroad should be ___ by experienced staff.",
+     "options": [
+      "chaperoned",
+      "deterred",
+      "contemplated",
+      "engendered"
+     ],
+     "answer": 0,
+     "explain_vi": "**be chaperoned by**."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 5,
+   "title_vi": "Viết lại ở chủ đề mới",
+   "title_en": "Transfer rewrite",
+   "purpose_vi": "Tự sản xuất ở ngữ cảnh mới.",
+   "instructions_vi": "Viết lại bằng mục được yêu cầu.",
+   "instructions_en": "Rewrite with the required item.",
+   "questions": [
+    {
+     "item": "impose a curfew",
+     "source": "[Technology] Some parents stop their children from using phones after 9 p.m.",
+     "task_vi": "Chủ đề Công nghệ: dùng *impose a (digital) curfew on*.",
+     "must_use": [
+      {
+       "label": "impose … curfew",
+       "pattern": "impos\\w*\\s+(a\\s+)?(\\w+\\s+){0,2}curfews?"
+      }
+     ],
+     "models": [
+      "Some parents impose a digital curfew on their children after 9 p.m.",
+      "Some parents impose a 9 p.m. phone curfew on their children."
+     ],
+     "explain_vi": "*a digital curfew* là cách dùng sáng tạo, rất tự nhiên."
+    },
+    {
+     "item": "engender a sense of",
+     "source": "[Work] When bosses watch employees all the time, workers start to feel they are not trusted.",
+     "task_vi": "Chủ đề Công việc: dùng *engender a sense of*.",
+     "must_use": [
+      {
+       "label": "engender",
+       "pattern": "engender\\w*"
+      }
+     ],
+     "models": [
+      "Constant monitoring by managers can engender a sense of distrust among employees.",
+      "Excessive workplace surveillance tends to engender a sense of being distrusted."
+     ],
+     "explain_vi": "*constant monitoring* thay cho *watch … all the time*."
+    },
+    {
+     "item": "spark public outcry",
+     "source": "[Environment] People were very angry when the government allowed mining in the forest.",
+     "task_vi": "Chủ đề Môi trường: dùng *spark public outcry*.",
+     "must_use": [
+      {
+       "label": "spark … outcry",
+       "pattern": "(spark|cause|trigger|provok)\\w*\\s+(\\w+\\s+){0,2}(outcry|uproar)"
+      }
+     ],
+     "models": [
+      "The decision to allow mining in the forest sparked public outcry.",
+      "Permitting mining in the forest provoked widespread public outcry."
+     ],
+     "explain_vi": "Chủ ngữ danh từ hóa *The decision to…*."
+    },
+    {
+     "item": "a spike in",
+     "source": "[Health] Many more people suddenly went to hospital during the heatwave.",
+     "task_vi": "Chủ đề Y tế: dùng *a spike in*.",
+     "must_use": [
+      {
+       "label": "a spike in",
+       "pattern": "spikes?\\s+in"
+      }
+     ],
+     "models": [
+      "The heatwave caused a spike in hospital admissions.",
+      "Hospitals saw a sharp spike in admissions during the heatwave."
+     ],
+     "explain_vi": "*hospital admissions* là collocation chuẩn."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối bộ: dùng từ đúng, nhanh và tự nhiên. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer and write.",
+   "task_en": "Some people believe that the best way to reduce youth crime is to give longer prison sentences. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words) developing ONE clear argument.",
+   "task_vi": "Dùng ít nhất 5 mục của bộ **một cách tự nhiên** và ít nhất 2 cấu trúc đã học.",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục, đúng collocation",
+    "Không câu nào chứa quá 2 mục",
+    "Có ≥ 2 cấu trúc đã học",
+    "Có 1 ý chính, giải thích và ví dụ"
+   ],
+   "model": "Proponents of harsher sentences argue that the threat of a long prison term will [[deter]] young people [[from]] committing serious offences, particularly after a [[spike in]] violent crime has [[sparked public outcry]]. However, the deterrent effect of longer sentences is [[questionable at best]]. Most young offenders act impulsively, often under peer pressure, and rarely calculate the legal consequences of their actions. Moreover, placing teenagers alongside hardened criminals may [[engender a sense of]] alienation that makes reoffending more, not less, likely. Rather than [[contemplating]] ever-tougher punishments, governments should take [[proactive measures]] that address the root causes of youth crime, such as funding mentoring schemes, after-school clubs and vocational training. In Scotland, for example, a public health approach to knife crime, which treated violence as a preventable disease, contributed to a dramatic fall in youth homicides. Compared with longer prison terms, such early intervention is both cheaper and far more likely to keep young people out of the justice system altogether.",
+   "model_note_vi": "Bài mẫu dùng 7 mục, không câu nào có quá 2 mục. Có 3 cấu trúc: *Rather than contemplating…*, *Compared with…* và mệnh đề *which* bổ sung thông tin. Ví dụ Scotland là ví dụ thật, rất hợp cho đề tội phạm thanh thiếu niên."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

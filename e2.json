@@ -1,0 +1,474 @@
+{
+ "meta": {
+  "topic_en": "Youth curfews & crime set E",
+  "topic_vi": "Giới nghiêm thanh thiếu niên & tội phạm",
+  "cycle": "E",
+  "total_cycles": 2,
+  "session": 2,
+  "total_sessions": 4,
+  "day": 2,
+  "title_vi": "Củng cố cách dùng",
+  "title_en": "Consolidating use",
+  "theme": "slate",
+  "intro_vi": "Không có thẻ từ. Tự gọi lại các mục rồi luyện collocation, sắc thái và tự viết câu.",
+  "intro_en": "Retrieve, refine, write.",
+  "items": [
+   {
+    "item": "contemplate",
+    "pattern": "contemplat\\w*",
+    "vi": "cân nhắc, xem xét (một biện pháp)"
+   },
+   {
+    "item": "impose a curfew",
+    "pattern": "impos\\w*\\s+(a\\s+)?(\\w+\\s+){0,2}curfews?",
+    "vi": "áp lệnh giới nghiêm"
+   },
+   {
+    "item": "a spike in",
+    "pattern": "spikes?\\s+in",
+    "vi": "sự tăng vọt (đột ngột)"
+   },
+   {
+    "item": "spark public outcry",
+    "pattern": "(spark|cause|trigger|provok)\\w*\\s+(\\w+\\s+){0,2}(outcry|uproar)",
+    "vi": "gây làn sóng phẫn nộ"
+   },
+   {
+    "item": "deter … from",
+    "pattern": "deter\\w*[^.]*?\\bfrom\\b",
+    "vi": "răn đe, ngăn ai làm gì"
+   },
+   {
+    "item": "questionable at best",
+    "pattern": "questionable at best|at best questionable",
+    "vi": "đáng ngờ, khó thuyết phục"
+   },
+   {
+    "item": "engender a sense of",
+    "pattern": "engender\\w*\\s+(\\w+\\s+){0,2}(sense|feeling)s?\\s+of|engender\\w*",
+    "vi": "tạo ra, gây ra (cảm giác…)"
+   },
+   {
+    "item": "proactive measures",
+    "pattern": "proactive (measures|policies|approach|steps)",
+    "vi": "biện pháp chủ động (phòng ngừa)"
+   },
+   {
+    "item": "chaperone",
+    "pattern": "chaperon\\w*",
+    "vi": "đi kèm, giám hộ (người lớn đi cùng)"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại từ trí nhớ",
+   "title_en": "Retrieval warm-up",
+   "purpose_vi": "Sau một ngày, nỗ lực nhớ lại chính là lúc trí nhớ được củng cố.",
+   "instructions_vi": "Điền một mục của bộ. Gợi ý là nghĩa tiếng Việt.",
+   "instructions_en": "Vietnamese hints only.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "contemplate",
+     "text": "The government is ___ raising the driving age to 18.",
+     "answers": [
+      "contemplating"
+     ],
+     "hint": "cân nhắc (V-ing)",
+     "explain_vi": "**contemplate + V-ing**."
+    },
+    {
+     "item": "impose a curfew",
+     "text": "Several towns have ___ a youth curfew during the holiday season.",
+     "answers": [
+      "imposed"
+     ],
+     "hint": "áp (lệnh), quá khứ phân từ",
+     "explain_vi": "*have imposed a curfew*."
+    },
+    {
+     "item": "a spike in",
+     "text": "There was a sudden ___ in youth unemployment after the factory closed.",
+     "answers": [
+      "spike"
+     ],
+     "hint": "sự tăng vọt",
+     "explain_vi": "**a sudden spike in**."
+    },
+    {
+     "item": "spark public outcry",
+     "text": "The decision to close the hospital ___ public outcry.",
+     "answers": [
+      "sparked",
+      "provoked",
+      "triggered"
+     ],
+     "hint": "gây ra (quá khứ)",
+     "explain_vi": "**spark / provoke public outcry**."
+    },
+    {
+     "item": "deter … from",
+     "text": "Street lighting can deter criminals ___ targeting pedestrians.",
+     "answers": [
+      "from"
+     ],
+     "hint": "giới từ",
+     "explain_vi": "**deter … from**."
+    },
+    {
+     "item": "questionable at best",
+     "text": "The claim that curfews reduce crime is questionable ___ best.",
+     "answers": [
+      "at"
+     ],
+     "hint": "giới từ",
+     "explain_vi": "**questionable at best**."
+    },
+    {
+     "item": "engender a sense of",
+     "text": "Fair treatment by the police can ___ trust in local communities.",
+     "answers": [
+      "engender"
+     ],
+     "hint": "tạo ra, gây nên",
+     "explain_vi": "**engender trust**."
+    },
+    {
+     "item": "proactive measures",
+     "text": "Governments should adopt ___ measures rather than wait for a crisis.",
+     "answers": [
+      "proactive"
+     ],
+     "hint": "chủ động, phòng ngừa",
+     "explain_vi": "**proactive measures**."
+    },
+    {
+     "item": "chaperone",
+     "text": "Younger students must be ___ by a teacher on field trips.",
+     "answers": [
+      "chaperoned"
+     ],
+     "hint": "được đi kèm, giám hộ",
+     "explain_vi": "**be chaperoned by**."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "mcq",
+   "minutes": 5,
+   "title_vi": "Phân biệt chính xác",
+   "title_en": "Precision",
+   "purpose_vi": "Band 8 cần dùng từ chính xác: biết khi nào **không** dùng một từ cũng quan trọng.",
+   "instructions_vi": "Chọn phương án chính xác nhất. Đáp án đúng có khi không phải từ của bộ.",
+   "instructions_en": "Choose the most precise option.",
+   "questions": [
+    {
+     "item": "contemplate",
+     "q": "Which verb suggests a policy is only being seriously considered, not yet decided?",
+     "options": [
+      "contemplate",
+      "enforce",
+      "enact",
+      "impose"
+     ],
+     "answer": 0,
+     "explain_vi": "*enforce / enact / impose* đều là đã thực hiện. *contemplate* là mới cân nhắc."
+    },
+    {
+     "item": "impose a curfew",
+     "q": "Which verb means 'to make people obey a curfew that already exists'?",
+     "options": [
+      "enforce",
+      "impose",
+      "implement",
+      "contemplate"
+     ],
+     "answer": 0,
+     "explain_vi": "*impose* là ban hành. **enforce** là thực thi."
+    },
+    {
+     "item": "a spike in",
+     "q": "Which word best describes a sudden increase that may drop back quickly?",
+     "options": [
+      "spike",
+      "surge",
+      "growth",
+      "expansion"
+     ],
+     "answer": 0,
+     "explain_vi": "**spike** là tăng vọt đột ngột rồi có thể giảm. *surge* thường kéo dài hơn."
+    },
+    {
+     "item": "spark public outcry",
+     "q": "Strong negative reaction AGAINST a decision that was just announced:",
+     "options": [
+      "backlash",
+      "outcry over nothing",
+      "approval",
+      "consensus"
+     ],
+     "answer": 0,
+     "explain_vi": "*backlash* là phản ứng dữ dội chống lại một quyết định mới."
+    },
+    {
+     "item": "deter … from",
+     "q": "Which noun means 'something that discourages crime'?",
+     "options": [
+      "a deterrent",
+      "a determination",
+      "a detergent",
+      "a detention"
+     ],
+     "answer": 0,
+     "explain_vi": "**deterrent**. *detergent* là bột giặt, một bẫy chính tả buồn cười."
+    },
+    {
+     "item": "questionable at best",
+     "q": "Which phrase is the most measured, academic criticism?",
+     "options": [
+      "questionable at best",
+      "totally stupid",
+      "a big fail",
+      "really bad"
+     ],
+     "answer": 0,
+     "explain_vi": "Giọng học thuật: phê phán nhưng có chừng mực."
+    },
+    {
+     "item": "engender a sense of",
+     "q": "Constant, close examination of someone's behaviour is best called…",
+     "options": [
+      "scrutiny",
+      "oversight",
+      "overlook",
+      "view"
+     ],
+     "answer": 0,
+     "explain_vi": "*scrutiny*. *oversight* có thể nghĩa là sơ suất, còn *overlook* là bỏ sót."
+    },
+    {
+     "item": "proactive measures",
+     "q": "Opposite of a 'proactive' approach?",
+     "options": [
+      "reactive",
+      "inactive",
+      "productive",
+      "protective"
+     ],
+     "answer": 0,
+     "explain_vi": "**reactive**: chỉ phản ứng sau khi sự việc xảy ra."
+    },
+    {
+     "item": "chaperone",
+     "q": "Which verb means 'to watch over people in general', not necessarily going out with them?",
+     "options": [
+      "supervise",
+      "chaperone",
+      "accompany",
+      "escort"
+     ],
+     "answer": 0,
+     "explain_vi": "*supervise* là giám sát chung. *chaperone* là đi kèm."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "judge",
+   "minutes": 6,
+   "title_vi": "Câu này có tự nhiên không?",
+   "title_en": "Natural or not?",
+   "purpose_vi": "Rất nhiều câu ở đây lấy từ chính những lỗi trong bài mẫu ban đầu.",
+   "instructions_vi": "Quyết định câu có tự nhiên không.",
+   "instructions_en": "Natural or not?",
+   "questions": [
+    {
+     "item": "contemplate",
+     "sentence": "Lawmakers are contemplating to introduce a youth curfew.",
+     "natural": false,
+     "explain_vi": "Sau *contemplate* dùng V-ing.",
+     "fix": "Lawmakers are contemplating introducing a youth curfew."
+    },
+    {
+     "item": "impose a curfew",
+     "sentence": "A temporary implementation of the curfew is justifiable.",
+     "natural": false,
+     "explain_vi": "Câu của bài mẫu gốc. Với lệnh cấm, dùng *enforcement*.",
+     "fix": "A temporary enforcement of the curfew is justifiable."
+    },
+    {
+     "item": "a spike in",
+     "sentence": "Recent years have seen a spike of teenager-targeting crimes.",
+     "natural": false,
+     "explain_vi": "Sai giới từ, và cụm danh từ ghép bị vụng (lỗi của bài mẫu).",
+     "fix": "Recent years have seen a spike in crimes targeting teenagers."
+    },
+    {
+     "item": "spark public outcry",
+     "sentence": "The tragedy caused immense social uproar.",
+     "natural": false,
+     "explain_vi": "Lỗi collocation của bài mẫu gốc.",
+     "fix": "The tragedy sparked widespread public outcry."
+    },
+    {
+     "item": "deter … from",
+     "sentence": "The company of an adult can deter perpetrators to harm the young.",
+     "natural": false,
+     "explain_vi": "Sau *deter sb* là *from + V-ing*.",
+     "fix": "The company of an adult can deter perpetrators from harming the young."
+    },
+    {
+     "item": "questionable at best",
+     "sentence": "This makes the effectiveness of the initiative questionable at best.",
+     "natural": true,
+     "explain_vi": "Câu đúng (từ bài mẫu)."
+    },
+    {
+     "item": "engender a sense of",
+     "sentence": "The inescapable oversight of adults can engender a sense of privacy invasion.",
+     "natural": false,
+     "explain_vi": "Câu gốc của bài mẫu: *oversight* không đúng nghĩa ở đây.",
+     "fix": "The inescapable scrutiny of adults can engender a sense that their privacy is being invaded."
+    },
+    {
+     "item": "proactive measures",
+     "sentence": "Rather than following this rigid route, more proactive policies should be enacted.",
+     "natural": false,
+     "explain_vi": "Câu gốc của bài mẫu: *route* không đúng nghĩa.",
+     "fix": "Rather than adopting this rigid approach, governments should enact more proactive policies."
+    },
+    {
+     "item": "chaperone",
+     "sentence": "Assigning adults to monitor adolescents at night has many downsides.",
+     "natural": false,
+     "explain_vi": "Đúng ngữ pháp nhưng dài dòng; một động từ chính xác tốt hơn.",
+     "fix": "Chaperoning teenagers at night has many drawbacks."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 11,
+   "title_vi": "Nâng câu band 6.5 lên band 8",
+   "title_en": "Upgrade the sentence",
+   "purpose_vi": "Tự đặt từ vào câu của chính mình.",
+   "instructions_vi": "Viết lại câu, bấm Kiểm tra, so với mẫu và tự đánh giá. Phần này sẽ được gửi cho thầy.",
+   "instructions_en": "Rewrite, check, compare.",
+   "questions": [
+    {
+     "item": "contemplate",
+     "source": "The government is thinking seriously about stopping teenagers from going out at night.",
+     "task_vi": "Dùng *contemplate + V-ing*.",
+     "must_use": [
+      {
+       "label": "contemplate",
+       "pattern": "contemplat\\w*"
+      }
+     ],
+     "models": [
+      "The government is contemplating banning teenagers from going out at night.",
+      "The government is contemplating a night-time curfew for teenagers."
+     ],
+     "explain_vi": "*thinking seriously about* thành *contemplating*."
+    },
+    {
+     "item": "spark public outcry",
+     "source": "Many people were very angry and protested after the attack.",
+     "task_vi": "Dùng *spark public outcry*.",
+     "must_use": [
+      {
+       "label": "spark … outcry",
+       "pattern": "(spark|cause|trigger|provok)\\w*\\s+(\\w+\\s+){0,2}(outcry|uproar)"
+      }
+     ],
+     "models": [
+      "The attack sparked widespread public outcry.",
+      "The attack provoked a public outcry."
+     ],
+     "explain_vi": "Cả vế *very angry and protested* gói trong *public outcry*."
+    },
+    {
+     "item": "deter … from",
+     "source": "If there are police on the streets, criminals will be too afraid to attack people.",
+     "task_vi": "Dùng *deter … from + V-ing*.",
+     "must_use": [
+      {
+       "label": "deter … from",
+       "pattern": "deter\\w*[^.]*?\\bfrom\\b"
+      }
+     ],
+     "models": [
+      "Police patrols deter criminals from attacking people.",
+      "Visible police patrols can deter offenders from targeting pedestrians."
+     ],
+     "explain_vi": "Mệnh đề *If…* thành chủ ngữ *Police patrols*."
+    },
+    {
+     "item": "questionable at best",
+     "source": "It is not clear at all that this policy works.",
+     "task_vi": "Dùng *questionable at best*.",
+     "must_use": [
+      {
+       "label": "questionable at best",
+       "pattern": "questionable at best"
+      }
+     ],
+     "models": [
+      "The effectiveness of this policy is questionable at best.",
+      "This policy's effectiveness is questionable at best."
+     ],
+     "explain_vi": "Danh từ hóa *the effectiveness of*."
+    },
+    {
+     "item": "proactive measures",
+     "source": "Instead of waiting for crime to happen, the government should act early.",
+     "task_vi": "Dùng *proactive measures / approach*.",
+     "must_use": [
+      {
+       "label": "proactive …",
+       "pattern": "proactive (measures|policies|approach|steps)"
+      }
+     ],
+     "models": [
+      "Rather than reacting to crime, the government should take proactive measures.",
+      "The government should adopt a proactive approach to crime prevention."
+     ],
+     "explain_vi": "*act early* thành *take proactive measures*."
+    },
+    {
+     "item": "impose a curfew",
+     "source": "The city made a rule that teenagers cannot go outside after 10 p.m.",
+     "task_vi": "Dùng *impose a curfew on*.",
+     "must_use": [
+      {
+       "label": "impose … curfew",
+       "pattern": "impos\\w*\\s+(a\\s+)?(\\w+\\s+){0,2}curfews?"
+      }
+     ],
+     "models": [
+      "The city imposed a night-time curfew on teenagers.",
+      "The city imposed a curfew on under-18s after 10 p.m."
+     ],
+     "explain_vi": "*made a rule that … cannot go outside* thành *imposed a curfew on*."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

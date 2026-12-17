@@ -1,0 +1,526 @@
+{
+ "meta": {
+  "topic_en": "Youth curfews & crime set E",
+  "topic_vi": "Giới nghiêm thanh thiếu niên & tội phạm",
+  "cycle": "E",
+  "total_cycles": 2,
+  "session": 3,
+  "total_sessions": 4,
+  "day": 4,
+  "title_vi": "Sản xuất có kiểm soát + cấu trúc",
+  "title_en": "Controlled production with structures",
+  "theme": "slate",
+  "intro_vi": "Ghép các mục vào cấu trúc band 8, soát lỗi lần hai và viết đoạn ngắn.",
+  "intro_en": "Combine, check, write.",
+  "items": [
+   {
+    "item": "contemplate",
+    "pattern": "contemplat\\w*",
+    "vi": "cân nhắc, xem xét (một biện pháp)"
+   },
+   {
+    "item": "impose a curfew",
+    "pattern": "impos\\w*\\s+(a\\s+)?(\\w+\\s+){0,2}curfews?",
+    "vi": "áp lệnh giới nghiêm"
+   },
+   {
+    "item": "a spike in",
+    "pattern": "spikes?\\s+in",
+    "vi": "sự tăng vọt (đột ngột)"
+   },
+   {
+    "item": "spark public outcry",
+    "pattern": "(spark|cause|trigger|provok)\\w*\\s+(\\w+\\s+){0,2}(outcry|uproar)",
+    "vi": "gây làn sóng phẫn nộ"
+   },
+   {
+    "item": "deter … from",
+    "pattern": "deter\\w*[^.]*?\\bfrom\\b",
+    "vi": "răn đe, ngăn ai làm gì"
+   },
+   {
+    "item": "questionable at best",
+    "pattern": "questionable at best|at best questionable",
+    "vi": "đáng ngờ, khó thuyết phục"
+   },
+   {
+    "item": "engender a sense of",
+    "pattern": "engender\\w*\\s+(\\w+\\s+){0,2}(sense|feeling)s?\\s+of|engender\\w*",
+    "vi": "tạo ra, gây ra (cảm giác…)"
+   },
+   {
+    "item": "proactive measures",
+    "pattern": "proactive (measures|policies|approach|steps)",
+    "vi": "biện pháp chủ động (phòng ngừa)"
+   },
+   {
+    "item": "chaperone",
+    "pattern": "chaperon\\w*",
+    "vi": "đi kèm, giám hộ (người lớn đi cùng)"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "accountability",
+    "pattern": "accountab\\w*",
+    "vi": "trách nhiệm giải trình"
+   },
+   {
+    "item": "well-intentioned",
+    "pattern": "well-intentioned",
+    "vi": "có thiện ý, có ý định tốt"
+   },
+   {
+    "item": "come at the expense of",
+    "pattern": "c(ome|omes|ame|oming)\\s+at the expense of",
+    "vi": "đánh đổi bằng việc làm tổn hại X"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 6,
+   "title_vi": "Gọi lại không gợi ý + ôn xen kẽ",
+   "title_en": "No-hint retrieval + review",
+   "purpose_vi": "Trộn từ mới với từ cũ giúp bạn chọn đúng giữa nhiều lựa chọn.",
+   "instructions_vi": "Điền một mục của bộ này hoặc của các bộ trước. Không có gợi ý.",
+   "instructions_en": "Fill in; no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "contemplate",
+     "text": "Before ___ such a drastic measure, governments should consult young people.",
+     "answers": [
+      "contemplating"
+     ],
+     "hint": "",
+     "explain_vi": "Giới từ *Before* + V-ing."
+    },
+    {
+     "item": "impose a curfew",
+     "text": "Once a curfew is ___, police must have the resources to enforce it.",
+     "answers": [
+      "imposed"
+     ],
+     "hint": "",
+     "explain_vi": "*is imposed*: bị động."
+    },
+    {
+     "item": "a spike in",
+     "text": "Ticket prices often ___ just before major holidays.",
+     "answers": [
+      "spike"
+     ],
+     "hint": "",
+     "explain_vi": "*spike* cũng dùng được như động từ."
+    },
+    {
+     "item": "spark public outcry",
+     "text": "Plans to cut school meals sparked a public ___ over child poverty.",
+     "answers": [
+      "outcry"
+     ],
+     "hint": "",
+     "explain_vi": "*an outcry over* + N."
+    },
+    {
+     "item": "deter … from",
+     "text": "CCTV cameras alone rarely ___ determined offenders.",
+     "answers": [
+      "deter"
+     ],
+     "hint": "",
+     "explain_vi": "*deter* + N (không cần *from*)."
+    },
+    {
+     "item": "questionable at best",
+     "text": "Given the lack of data, the scheme's impact remains ___ at best.",
+     "answers": [
+      "questionable"
+     ],
+     "hint": "",
+     "explain_vi": "**questionable at best**."
+    },
+    {
+     "item": "engender a sense of",
+     "text": "Open communication between parents and teens ___ mutual respect.",
+     "answers": [
+      "engenders"
+     ],
+     "hint": "",
+     "explain_vi": "**engender** + N (số ít → -s)."
+    },
+    {
+     "item": "proactive measures",
+     "text": "Schools are taking ___ steps to prevent cyberbullying.",
+     "answers": [
+      "proactive"
+     ],
+     "hint": "",
+     "explain_vi": "**proactive steps**."
+    },
+    {
+     "item": "chaperone",
+     "text": "Few working parents have time to ___ their children every evening.",
+     "answers": [
+      "chaperone"
+     ],
+     "hint": "",
+     "explain_vi": "**chaperone** (v)."
+    },
+    {
+     "item": "accountability",
+     "text": "Police forces must face full ___ for how they treat young people.",
+     "answers": [
+      "accountability"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "well-intentioned",
+     "text": "Curfews, though ___, may push teenagers into more dangerous situations.",
+     "answers": [
+      "well-intentioned"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    },
+    {
+     "item": "come at the expense of",
+     "text": "Safety should not come at the ___ of young people's freedom.",
+     "answers": [
+      "expense"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "structures",
+   "minutes": 3,
+   "title_vi": "Cấu trúc cho bộ này",
+   "title_en": "Structures",
+   "purpose_vi": "Cấu trúc phục vụ lập luận, không phải để làm câu trông phức tạp.",
+   "instructions_vi": "Đọc công thức, ví dụ và lỗi hay gặp.",
+   "instructions_en": "Study.",
+   "cards": [
+    {
+     "name_en": "Compared with …, …",
+     "name_vi": "So sánh với Compared with",
+     "form": "Compared with + N, S + V (comparative) …",
+     "function_vi": "So sánh hai giải pháp một cách gọn gàng (có trong bài mẫu).",
+     "example": "Compared with [[chaperoning]] teenagers, police patrols are likely to be far more effective.",
+     "pitfall_vi": "Không viết *Compare with*. Mệnh đề chính phải có từ so sánh."
+    },
+    {
+     "name_en": "Albeit + adj/phrase",
+     "name_vi": "Nhượng bộ với albeit",
+     "form": "…, albeit + adj / adv / N phrase …",
+     "function_vi": "Thừa nhận nhanh một ưu điểm mà không cần mệnh đề (có trong kết bài mẫu).",
+     "example": "[[Imposing a curfew]] may be useful, albeit only in the short term.",
+     "pitfall_vi": "*albeit* không đi với mệnh đề đầy đủ có S + V."
+    },
+    {
+     "name_en": "Which-clause of evaluation",
+     "name_vi": "Mệnh đề which đánh giá",
+     "form": "S + V …, which makes + O + adj",
+     "function_vi": "Kết luận một ý bằng lời đánh giá.",
+     "example": "Adults are also victims of crime, which makes this measure [[questionable at best]].",
+     "pitfall_vi": "*which* thay cho cả mệnh đề trước, nên phải có dấu phẩy."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Ghép câu: từ + cấu trúc",
+   "title_en": "Combine: item + structure",
+   "purpose_vi": "Xử lý cùng lúc từ vựng và ngữ pháp.",
+   "instructions_vi": "Ghép theo đúng cấu trúc và từ được yêu cầu.",
+   "instructions_en": "Combine.",
+   "questions": [
+    {
+     "item": "chaperone",
+     "source": "(1) Requiring adults to accompany teenagers may help. (2) It only helps in the short term.",
+     "task_vi": "Ghép bằng *albeit* và dùng *chaperone*.",
+     "must_use": [
+      {
+       "label": "albeit",
+       "pattern": "\\balbeit\\b"
+      },
+      {
+       "label": "chaperone",
+       "pattern": "chaperon\\w*"
+      }
+     ],
+     "models": [
+      "Chaperoning teenagers may help, albeit only in the short term.",
+      "Requiring adults to chaperone teenagers may be useful, albeit only temporarily."
+     ],
+     "explain_vi": "*albeit* + cụm trạng từ, không phải mệnh đề."
+    },
+    {
+     "item": "questionable at best",
+     "source": "(1) Adults are also frequent victims of crime. (2) So the effectiveness of curfews is very doubtful.",
+     "task_vi": "Ghép bằng *, which makes …* và dùng *questionable at best*.",
+     "must_use": [
+      {
+       "label": ", which makes",
+       "pattern": ",\\s*which makes"
+      },
+      {
+       "label": "questionable at best",
+       "pattern": "questionable at best"
+      }
+     ],
+     "models": [
+      "Adults are also frequent victims of crime, which makes the effectiveness of curfews questionable at best."
+     ],
+     "explain_vi": "*which* thay cho cả mệnh đề trước."
+    },
+    {
+     "item": "proactive measures",
+     "source": "(1) Police patrols prevent crime before it happens. (2) Curfews are less effective.",
+     "task_vi": "Ghép bằng *Compared with …,* và dùng *proactive measures*.",
+     "must_use": [
+      {
+       "label": "Compared with",
+       "pattern": "^\\s*compared with\\b"
+      },
+      {
+       "label": "proactive",
+       "pattern": "proactive (measures|policies|approach|steps)"
+      }
+     ],
+     "models": [
+      "Compared with curfews, proactive measures such as police patrols are far more effective.",
+      "Compared with a curfew, proactive measures like police patrols are likely to prove more effective."
+     ],
+     "explain_vi": "Mệnh đề chính có từ so sánh *more effective*."
+    },
+    {
+     "item": "deter … from",
+     "source": "(1) Streetlights make attackers afraid. (2) They do not attack pedestrians.",
+     "task_vi": "Gộp thành một câu bằng *deter … from*.",
+     "must_use": [
+      {
+       "label": "deter … from",
+       "pattern": "deter\\w*[^.]*?\\bfrom\\b"
+      }
+     ],
+     "models": [
+      "Streetlights deter attackers from targeting pedestrians.",
+      "Better street lighting can deter offenders from attacking pedestrians."
+     ],
+     "explain_vi": "*deter sb from + V-ing*."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Câu nào tự nhiên hơn?",
+   "title_en": "Which version sounds more natural?",
+   "purpose_vi": "Chính xác quan trọng hơn hoa mỹ.",
+   "instructions_vi": "Chọn câu tốt hơn.",
+   "instructions_en": "Choose the better version.",
+   "questions": [
+    {
+     "item": "contemplate",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Officials are contemplating a ban on e-scooters.",
+      "Officials are contemplating about a ban on e-scooters."
+     ],
+     "answer": 0,
+     "explain_vi": "Không dùng *about* sau *contemplate*."
+    },
+    {
+     "item": "impose a curfew",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The authorities lifted the curfew after a month.",
+      "The authorities removed off the curfew after a month."
+     ],
+     "answer": 0,
+     "explain_vi": "Dỡ bỏ lệnh giới nghiêm là *lift a curfew*."
+    },
+    {
+     "item": "a spike in",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Online fraud has seen a sharp spike in recent months.",
+      "Online fraud has seen a sharp spike up of recent months."
+     ],
+     "answer": 0,
+     "explain_vi": "Không có *spike up of*."
+    },
+    {
+     "item": "spark public outcry",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The ban provoked a public outcry.",
+      "The ban provoked a public outcry crying out loudly."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 lặp nghĩa (*outcry … crying out*)."
+    },
+    {
+     "item": "deter … from",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Long sentences may deter people from reoffending.",
+      "Long sentences may deter people from reoffend."
+     ],
+     "answer": 0,
+     "explain_vi": "Sau *from* là V-ing."
+    },
+    {
+     "item": "questionable at best",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Its value is questionable at best.",
+      "Its value is at best very questionably questionable."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 lặp từ."
+    },
+    {
+     "item": "engender a sense of",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The policy engendered a sense of injustice.",
+      "The policy engendered people to feel injustice."
+     ],
+     "answer": 0,
+     "explain_vi": "*engender* không đi với *sb to do*."
+    },
+    {
+     "item": "proactive measures",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Police are taking a proactive approach to knife crime.",
+      "Police are taking a proactive route of knife crime."
+     ],
+     "answer": 0,
+     "explain_vi": "Dùng *approach to*."
+    },
+    {
+     "item": "chaperone",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Minors must be chaperoned by an adult.",
+      "Minors must be chaperoned with an adult person."
+     ],
+     "answer": 0,
+     "explain_vi": "*by an adult*; *person* thừa."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "judge",
+   "minutes": 4,
+   "title_vi": "Soát lỗi lần hai",
+   "title_en": "Natural or not? (round 2)",
+   "purpose_vi": "Ngữ cảnh mới, lỗi tinh vi hơn.",
+   "instructions_vi": "Quyết định câu có tự nhiên không.",
+   "instructions_en": "Natural or not?",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "contemplate",
+     "sentence": "Few parents would contemplate leaving young children alone at night.",
+     "natural": true,
+     "explain_vi": "*would contemplate + V-ing*: câu chuẩn."
+    },
+    {
+     "item": "impose a curfew",
+     "sentence": "Curfews are difficult to enforce without extra police officers.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "a spike in",
+     "sentence": "A spike in petrol prices hit low-income commuters hardest.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "spark public outcry",
+     "sentence": "The new tax sparked public outcry among small business owners.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "deter … from",
+     "sentence": "Higher taxes on cigarettes deter many teenagers from smoking.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "questionable at best",
+     "sentence": "The link between video games and violence is questionable at best.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "engender a sense of",
+     "sentence": "Social media can engender feelings of inadequacy among young users.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "proactive measures",
+     "sentence": "Parliament enacted new proactive policies on youth employment.",
+     "natural": true,
+     "explain_vi": "*enact policies*: đúng collocation."
+    },
+    {
+     "item": "chaperone",
+     "sentence": "Many parents volunteer to act as chaperones at school dances.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "write",
+   "minutes": 5,
+   "title_vi": "Viết câu chủ đề + triển khai",
+   "title_en": "Topic sentence + development",
+   "purpose_vi": "Bạn tự chọn từ và cấu trúc cho ý của chính mình.",
+   "instructions_vi": "Viết 1 câu chủ đề và 2–3 câu triển khai. Thầy sẽ chấm phần này.",
+   "instructions_en": "Write; your teacher will mark this.",
+   "task_en": "Should parents be legally responsible for crimes committed by their teenage children? Write a topic sentence and 2–3 supporting sentences (70–100 words). Use at least 3 items from set E and 1 structure from Section 2.",
+   "task_vi": "",
+   "word_min": 70,
+   "word_max": 100,
+   "timer_minutes": 6,
+   "target_min": 3,
+   "checklist": [
+    "Dùng ≥ 3 mục của bộ, đúng collocation",
+    "Có ≥ 1 cấu trúc của Phần 2",
+    "Không câu nào chứa quá 2 mục"
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "meta": {
+  "topic_en": "Quality of life then and now set F",
+  "topic_vi": "Chất lượng sống xưa và nay",
+  "cycle": "F",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 4,
+  "day": 1,
+  "title_vi": "Nạp có chủ đích",
+  "title_en": "Noticing & first retrieval",
+  "theme": "terracotta",
+  "intro_vi": "Bộ F: 9 mục trích từ bài mẫu *People in the 21st century have a better life quality*, gồm cả các chỗ sửa trong comment (citizens today, below the poverty line, lawlessness, stunt, promote, disconnected from…).",
+  "intro_en": "Set F: 9 items from the 21st-century quality-of-life sample, including corrections.",
+  "items": [
+   {
+    "item": "higher living standards",
+    "pattern": "(higher|rising|better|improved)\\s+(living standards|standards of living)",
+    "vi": "mức sống cao hơn"
+   },
+   {
+    "item": "in material terms",
+    "pattern": "in material terms",
+    "vi": "xét về mặt vật chất"
+   },
+   {
+    "item": "below the poverty line",
+    "pattern": "below the poverty line",
+    "vi": "dưới mức nghèo"
+   },
+   {
+    "item": "lawlessness",
+    "pattern": "lawlessness",
+    "vi": "tình trạng vô pháp luật"
+   },
+   {
+    "item": "in the aggregate",
+    "pattern": "in the aggregate",
+    "vi": "xét tổng thể, cộng dồn lại"
+   },
+   {
+    "item": "a decent job with prospects",
+    "pattern": "decent jobs?( with (good )?prospects)?",
+    "vi": "công việc tử tế, có triển vọng"
+   },
+   {
+    "item": "stunt growth",
+    "pattern": "stunt\\w*[^.]{0,25}?(growth|development)",
+    "vi": "kìm hãm sự phát triển"
+   },
+   {
+    "item": "insular lifestyles",
+    "pattern": "insular (lifestyles?|communities|lives|life)",
+    "vi": "lối sống khép kín"
+   },
+   {
+    "item": "feel disconnected and isolated from",
+    "pattern": "feel\\w*\\s+(\\w+\\s+){0,2}(disconnected|isolated)",
+    "vi": "cảm thấy lạc lõng, cô lập"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "pretest",
+   "minutes": 3,
+   "title_vi": "Bạn sẽ viết thế nào?",
+   "title_en": "Try it first",
+   "purpose_vi": "Tự viết trước rồi so với câu band 8 giúp bạn thấy rõ mình đang thiếu từ nào.",
+   "instructions_vi": "Viết nhanh mỗi ý bằng tiếng Anh, không tra từ, rồi bấm xem câu band 8.",
+   "instructions_en": "Write first, then reveal.",
+   "prompts": [
+    {
+     "item": "in material terms",
+     "vi": "Cuộc sống ngày nay tốt hơn về mặt vật chất, nhưng chưa chắc về mặt tinh thần.",
+     "model": "Life today is better [[in material terms]], but not necessarily in emotional ones.",
+     "note_vi": "Bài gốc viết *materialistic terms*. *materialistic* là chạy theo vật chất, khác nghĩa."
+    },
+    {
+     "item": "below the poverty line",
+     "vi": "Ngày xưa, phần lớn dân số sống dưới mức nghèo.",
+     "model": "In the past, the majority of the population lived [[below the poverty line]].",
+     "note_vi": "Giới từ chuẩn là *below*, không phải *under*."
+    },
+    {
+     "item": "stunt growth",
+     "vi": "Mặc cảm tự ti có thể kìm hãm sự phát triển cá nhân.",
+     "model": "Inferiority complexes can [[stunt]] personal [[growth]].",
+     "note_vi": "*stunt* chính xác hơn *limit*."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "model_text",
+   "minutes": 5,
+   "title_vi": "Đọc lại bài mẫu (đã nâng cấp)",
+   "title_en": "Notice the items in context",
+   "purpose_vi": "Đoạn văn dựa trên bài mẫu thầy gửi, đã sửa những chỗ chưa tự nhiên. Các mục được tô màu.",
+   "instructions_vi": "Đọc kỹ, chú ý phần tô màu và từ đi kèm, rồi trả lời câu hỏi.",
+   "instructions_en": "Read and notice.",
+   "question_en": "People living in the 21st century have a better quality of life than people who lived in previous times. To what extent do you agree or disagree?",
+   "paragraphs": [
+    "Many believe that citizens today enjoy [[higher living standards]] than their predecessors. While this may be true [[in material terms]], I partly disagree, as mental health problems are increasingly undermining people's quality of life. In the past, while only the wealthy had access to good food and secure housing, the majority of the population lived [[below the poverty line]] and were vulnerable to famine and [[lawlessness]]. Industrial and agricultural revolutions, however, have drastically transformed human societies, and the average person can now afford nutritious food and hygienic accommodation. Each of these goods brings small bursts of happiness and, [[in the aggregate]], raises overall satisfaction.",
+    "However, a plethora of mental health problems are affecting the population. As work becomes more sophisticated, most people must overcome fierce competition to secure [[a decent job with prospects]]. Those who fail may develop inferiority complexes, which engender anxiety and [[stunt]] their [[growth]]. Electronic devices further promote [[insular lifestyles]] in which entertainment comes from a screen, leaving many people [[feeling disconnected and isolated from]] their own community. Modern life, therefore, is only superficially better."
+   ],
+   "questions": [
+    {
+     "item": "in material terms",
+     "q": "Vì sao bài sửa dùng *material* thay vì *materialistic*?",
+     "options": [
+      "material = relating to possessions; materialistic = caring too much about them",
+      "they mean the same",
+      "materialistic is more formal"
+     ],
+     "answer": 0,
+     "explain_vi": "*materialistic* là một tính cách (chạy theo vật chất)."
+    },
+    {
+     "item": "insular lifestyles",
+     "q": "Vì sao *endorses* được sửa thành *promotes*?",
+     "options": [
+      "devices cannot publicly support something",
+      "endorse is too informal",
+      "promote is a noun"
+     ],
+     "answer": 0,
+     "explain_vi": "*endorse* là công khai ủng hộ, chỉ dùng cho người hoặc tổ chức."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "q": "Giới từ đúng sau *disconnected / isolated*:",
+     "options": [
+      "from",
+      "by",
+      "with",
+      "of"
+     ],
+     "answer": 0,
+     "explain_vi": "**from**."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "profiles",
+   "minutes": 8,
+   "title_vi": "Thẻ từ: đoán trước, lật sau",
+   "title_en": "Word cards: guess, then reveal",
+   "purpose_vi": "Biết một mục ở mức band 8 nghĩa là biết collocation, khung ngữ pháp, register và bẫy cho người Việt.",
+   "instructions_vi": "Đọc câu ví dụ, đoán nghĩa rồi mới lật thẻ.",
+   "instructions_en": "Read, guess, reveal.",
+   "cards": [
+    {
+     "item": "higher living standards",
+     "pos": "n phrase",
+     "example": "Citizens today enjoy far [[higher living standards]] than their predecessors.",
+     "en_def": "a higher level of comfort and wealth in everyday life",
+     "vi": "mức sống cao hơn",
+     "collocations": [
+      "enjoy / raise living standards",
+      "a decline in living standards",
+      "the standard of living"
+     ],
+     "pattern": "enjoy + higher living standards (+ than …)",
+     "register": "Trung tính đến trang trọng",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "Sửa từ bài mẫu: *modern citizens* → *citizens today*. *modern citizens* nghe như 'công dân hiện đại' (một kiểu người), còn ý của câu là 'người dân ngày nay'.",
+     "wrong": "Modern citizens can enjoy higher living standard.",
+     "right": "Citizens today enjoy higher living standards.",
+     "contrast_vi": "*standard of living* (số ít) và *living standards* (số nhiều) đều đúng. *quality of life* rộng hơn, bao gồm cả tinh thần.",
+     "family": ""
+    },
+    {
+     "item": "in material terms",
+     "pos": "adv phrase",
+     "example": "Modern life is undoubtedly better [[in material terms]], but not necessarily in emotional ones.",
+     "en_def": "when considering money and possessions",
+     "vi": "xét về mặt vật chất",
+     "collocations": [
+      "in material terms",
+      "in economic / financial terms",
+      "material needs / wealth"
+     ],
+     "pattern": "be better / worse off + in material terms",
+     "register": "Học thuật",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "Sửa từ bài mẫu: *in **materialistic** terms* → *in **material** terms*, và *materialistic needs* → *material needs*. *materialistic* là **coi trọng vật chất** (một tính cách), còn *material* là **thuộc về vật chất**.",
+     "wrong": "Life is better in materialistic terms.",
+     "right": "Life is better in material terms.",
+     "contrast_vi": "*material* = vật chất (trung tính). *materialistic* = chạy theo vật chất (phê phán).",
+     "family": "materialism (n)"
+    },
+    {
+     "item": "below the poverty line",
+     "pos": "prep phrase",
+     "example": "In the past, the majority of the population lived [[below the poverty line]].",
+     "en_def": "having an income too low to meet basic needs",
+     "vi": "dưới chuẩn nghèo",
+     "collocations": [
+      "live below the poverty line",
+      "lift people above the poverty line",
+      "fall below the poverty line"
+     ],
+     "pattern": "live / fall + below the poverty line",
+     "register": "Trung tính, học thuật",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *live **under** the poverty line* → *live **below** the poverty line*. *below* là collocation chuẩn với *line / average / zero*.",
+     "wrong": "Most people lived under the poverty line.",
+     "right": "Most people lived below the poverty line.",
+     "contrast_vi": "*in poverty* chung chung. *below the poverty line* chính xác, dựa trên thống kê.",
+     "family": ""
+    },
+    {
+     "item": "lawlessness",
+     "pos": "n",
+     "example": "Before modern policing, many cities suffered from famine and widespread [[lawlessness]].",
+     "en_def": "a situation in which laws are not obeyed",
+     "vi": "tình trạng vô pháp luật, không có trật tự",
+     "collocations": [
+      "widespread lawlessness",
+      "a state of lawlessness",
+      "lawless (adj): a lawless region"
+     ],
+     "pattern": "suffer from / descend into + lawlessness",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực, mô tả cả một xã hội.",
+     "pitfall_vi": "Sửa từ bài mẫu: *prone to famine and **crimes*** → *prone to famine and **lawlessness***. *crime* (không đếm được) hoặc *lawlessness* mô tả một tình trạng chung tốt hơn *crimes*.",
+     "wrong": "People were prone to famine and crimes.",
+     "right": "People were vulnerable to famine and lawlessness.",
+     "contrast_vi": "*crime* là tội phạm nói chung. *lawlessness* là tình trạng xã hội không có luật pháp.",
+     "family": "lawless (adj)"
+    },
+    {
+     "item": "in the aggregate",
+     "pos": "adv phrase",
+     "example": "Each item contributes small bursts of happiness and, [[in the aggregate]], raises overall satisfaction.",
+     "en_def": "when considered together as a whole",
+     "vi": "xét tổng thể, khi cộng dồn lại",
+     "collocations": [
+      "in the aggregate",
+      "aggregate demand / data",
+      "taken together"
+     ],
+     "pattern": "…, and in the aggregate, + clause",
+     "register": "Học thuật (hơi trang trọng)",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "Luôn có *the*. Không dùng với số liệu cụ thể (*In the aggregate, 5 people*). Dùng để nối từ ví dụ nhỏ lên kết luận lớn.",
+     "wrong": "In aggregate of all, people are happier.",
+     "right": "In the aggregate, these small improvements make people happier.",
+     "contrast_vi": "*overall* phổ biến hơn. *taken together* trung tính. *in the aggregate* trang trọng, hợp với giọng học thuật.",
+     "family": "aggregate (adj, n)"
+    },
+    {
+     "item": "a decent job with prospects",
+     "pos": "n phrase",
+     "example": "Most graduates must overcome fierce competition to secure [[a decent job with prospects]].",
+     "en_def": "a reasonably paid job with chances of promotion",
+     "vi": "công việc tử tế, có cơ hội thăng tiến",
+     "collocations": [
+      "secure a decent job",
+      "job prospects / career prospects",
+      "fierce competition for jobs"
+     ],
+     "pattern": "secure / find + a decent job (with prospects)",
+     "register": "Trung tính",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *to secure **a job*** → *a **decent job with prospects***, vì ai cũng có thể tìm được 'một công việc'. Tương tự: *get promotion opportunities* → ***be awarded** promotion* hoặc *be promoted*.",
+     "wrong": "Most people must compete to secure a job and get promotion opportunities.",
+     "right": "Most people must compete fiercely to secure a decent job with prospects and to be promoted.",
+     "contrast_vi": "*prospects* (số nhiều) là triển vọng nghề nghiệp. *a prospect* là một khả năng có thể xảy ra.",
+     "family": ""
+    },
+    {
+     "item": "stunt growth",
+     "pos": "v phrase",
+     "example": "Constant comparison with others can engender anxiety and [[stunt]] personal [[growth]].",
+     "en_def": "to stop something from growing or developing properly",
+     "vi": "kìm hãm, làm còi cọc sự phát triển",
+     "collocations": [
+      "stunt growth / development",
+      "stunt economic growth",
+      "stunted growth (adj)"
+     ],
+     "pattern": "stunt + (personal / economic) growth · stunt + sb's development",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *limit their growth* → ***stunt** their growth*. *stunt* chính xác hơn vì mang hình ảnh 'phát triển còi cọc'.",
+     "wrong": "Inferiority complexes limit their growth.",
+     "right": "Inferiority complexes can stunt their personal growth.",
+     "contrast_vi": "*limit* là giới hạn chung. *hinder* là cản trở. *stunt* là làm không phát triển đầy đủ.",
+     "family": "stunted (adj)"
+    },
+    {
+     "item": "insular lifestyles",
+     "pos": "adj + n",
+     "example": "Electronic devices further promote [[insular lifestyles]] in which entertainment comes from a screen.",
+     "en_def": "a way of living that is closed off from other people",
+     "vi": "lối sống khép kín, thu mình",
+     "collocations": [
+      "promote / encourage insular lifestyles",
+      "an insular community",
+      "become increasingly insular"
+     ],
+     "pattern": "promote + insular lifestyles",
+     "register": "Trang trọng",
+     "connotation": "Phê phán.",
+     "pitfall_vi": "Sửa từ bài mẫu: *electronic devices **endorse** insular lifestyles* → ***promote*** *insular lifestyles*. *endorse* là công khai ủng hộ (dùng cho người, tổ chức), thiết bị không thể *endorse*.",
+     "wrong": "Electronic devices endorse insular lifestyles.",
+     "right": "Electronic devices promote insular lifestyles.",
+     "contrast_vi": "*isolated* là bị cô lập (hoàn cảnh). *insular* là tự khép kín, ít quan tâm thế giới bên ngoài (thái độ).",
+     "family": "insularity (n)"
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "pos": "v phrase",
+     "example": "Heavy social media use can leave people [[feeling disconnected and isolated from]] their own community.",
+     "en_def": "to feel no real connection with people around you",
+     "vi": "cảm thấy lạc lõng, bị cô lập khỏi…",
+     "collocations": [
+      "feel disconnected / isolated from",
+      "social isolation",
+      "weaken social bonds"
+     ],
+     "pattern": "feel disconnected (and isolated) **from** + N · leave sb feeling …",
+     "register": "Trung tính đến trang trọng",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *feel **alienated by** their own **culture*** → *feel **disconnected and isolated from** their own **community***. Giới từ là **from**. *culture* sai đối tượng, vì người ta xa cách cộng đồng chứ không xa cách văn hóa.",
+     "wrong": "Individuals feel alienated by their own culture.",
+     "right": "Individuals feel disconnected and isolated from their own community.",
+     "contrast_vi": "*lonely* là cảm xúc. *isolated* là hoàn cảnh bị tách biệt. *alienated from* là cảm thấy xa lạ (dùng *from*, không dùng *by*).",
+     "family": "isolation (n)"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Nối từ với định nghĩa",
+   "title_en": "Match items and definitions",
+   "purpose_vi": "Lần truy xuất đầu tiên: gắn hình thức với nghĩa bằng định nghĩa tiếng Anh.",
+   "instructions_vi": "Chọn định nghĩa phù hợp, rồi bấm Kiểm tra.",
+   "instructions_en": "Match and check.",
+   "left_label": "Item",
+   "right_label": "Definition",
+   "pairs": [
+    {
+     "item": "higher living standards",
+     "left": "higher living standards",
+     "right": "a higher level of material comfort"
+    },
+    {
+     "item": "in material terms",
+     "left": "in material terms",
+     "right": "considering only money and possessions"
+    },
+    {
+     "item": "below the poverty line",
+     "left": "below the poverty line",
+     "right": "having too little income to meet basic needs"
+    },
+    {
+     "item": "lawlessness",
+     "left": "lawlessness",
+     "right": "a situation where laws are not obeyed"
+    },
+    {
+     "item": "in the aggregate",
+     "left": "in the aggregate",
+     "right": "when considered together as a whole"
+    },
+    {
+     "item": "a decent job with prospects",
+     "left": "a decent job with prospects",
+     "right": "a reasonably paid job with chances of promotion"
+    },
+    {
+     "item": "stunt growth",
+     "left": "stunt growth",
+     "right": "to stop something from developing properly"
+    },
+    {
+     "item": "insular lifestyles",
+     "left": "insular lifestyles",
+     "right": "ways of living closed off from other people"
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "left": "feel disconnected and isolated from",
+     "right": "to feel no real connection with people around you"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chọn collocation đúng",
+   "title_en": "Choose the natural collocation",
+   "purpose_vi": "Lỗi ở band 8 thường nằm ở từ đi kèm, giới từ và dạng từ.",
+   "instructions_vi": "Chọn phương án tự nhiên nhất.",
+   "instructions_en": "Choose the most natural option.",
+   "questions": [
+    {
+     "item": "higher living standards",
+     "q": "Economic growth has helped to ___ living standards across Asia.",
+     "options": [
+      "raise",
+      "rise",
+      "grow up",
+      "lift up of"
+     ],
+     "answer": 0,
+     "explain_vi": "**raise living standards** (ngoại động từ). *rise* là nội động từ."
+    },
+    {
+     "item": "in material terms",
+     "q": "While life today is better in ___ terms, many people feel lonelier.",
+     "options": [
+      "material",
+      "materialistic",
+      "materials",
+      "materialism"
+     ],
+     "answer": 0,
+     "explain_vi": "**in material terms**."
+    },
+    {
+     "item": "below the poverty line",
+     "q": "Millions of families still live ___ the poverty line.",
+     "options": [
+      "below",
+      "under of",
+      "beneath of",
+      "down"
+     ],
+     "answer": 0,
+     "explain_vi": "**below the poverty line**."
+    },
+    {
+     "item": "lawlessness",
+     "q": "After the government collapsed, the region descended into ___.",
+     "options": [
+      "lawlessness",
+      "lawless",
+      "unlawful",
+      "lawfulness"
+     ],
+     "answer": 0,
+     "explain_vi": "**descend into lawlessness**."
+    },
+    {
+     "item": "in the aggregate",
+     "q": "Each change seems minor, but in the ___, they transform daily life.",
+     "options": [
+      "aggregate",
+      "aggregation",
+      "aggregated",
+      "aggregating"
+     ],
+     "answer": 0,
+     "explain_vi": "**in the aggregate**."
+    },
+    {
+     "item": "a decent job with prospects",
+     "q": "Graduates face fierce competition to ___ a decent job.",
+     "options": [
+      "secure",
+      "make",
+      "do",
+      "take up of"
+     ],
+     "answer": 0,
+     "explain_vi": "**secure a decent job**."
+    },
+    {
+     "item": "stunt growth",
+     "q": "Poor nutrition in early childhood can ___ physical growth.",
+     "options": [
+      "stunt",
+      "stun",
+      "stint",
+      "shunt"
+     ],
+     "answer": 0,
+     "explain_vi": "**stunt**. *stun* là làm choáng, một bẫy chính tả."
+    },
+    {
+     "item": "insular lifestyles",
+     "q": "Video streaming services may ___ insular lifestyles.",
+     "options": [
+      "promote",
+      "endorse",
+      "advertise",
+      "sign"
+     ],
+     "answer": 0,
+     "explain_vi": "**promote**. *endorse* chỉ dùng cho người hoặc tổ chức công khai ủng hộ."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "q": "Many migrants feel isolated ___ the local community.",
+     "options": [
+      "from",
+      "by",
+      "of",
+      "with"
+     ],
+     "answer": 0,
+     "explain_vi": "**isolated from**."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Điền từ (có gợi ý chữ cái đầu)",
+   "title_en": "Gap-fill with first-letter hints",
+   "purpose_vi": "Tự gõ ra từ giúp nhớ đúng hình thức, nhất là chính tả và giới từ.",
+   "instructions_vi": "Gõ đúng dạng rồi nhấn Enter.",
+   "instructions_en": "Type and press Enter.",
+   "questions": [
+    {
+     "item": "higher living standards",
+     "text": "Most people today enjoy higher living ___ than their grandparents did.",
+     "answers": [
+      "standards"
+     ],
+     "hint": "s________ (số nhiều)",
+     "explain_vi": "**living standards**."
+    },
+    {
+     "item": "in material terms",
+     "text": "In ___ terms, most families are far better off than a century ago.",
+     "answers": [
+      "material"
+     ],
+     "hint": "m_______",
+     "explain_vi": "**in material terms**."
+    },
+    {
+     "item": "below the poverty line",
+     "text": "Economic reform has lifted millions of people above the ___ line.",
+     "answers": [
+      "poverty"
+     ],
+     "hint": "p______",
+     "explain_vi": "**the poverty line**."
+    },
+    {
+     "item": "lawlessness",
+     "text": "Weak policing led to widespread ___ in the border towns.",
+     "answers": [
+      "lawlessness"
+     ],
+     "hint": "l__________",
+     "explain_vi": "**widespread lawlessness**."
+    },
+    {
+     "item": "in the aggregate",
+     "text": "Small savings, in the ___, can make a large difference to a household.",
+     "answers": [
+      "aggregate"
+     ],
+     "hint": "a________",
+     "explain_vi": "**in the aggregate**."
+    },
+    {
+     "item": "a decent job with prospects",
+     "text": "Many young people struggle to find a decent job with ___.",
+     "answers": [
+      "prospects"
+     ],
+     "hint": "p________ (số nhiều)",
+     "explain_vi": "**with prospects**."
+    },
+    {
+     "item": "stunt growth",
+     "text": "Excessive screen time may ___ children's social development.",
+     "answers": [
+      "stunt"
+     ],
+     "hint": "s____",
+     "explain_vi": "**stunt development**."
+    },
+    {
+     "item": "insular lifestyles",
+     "text": "Working from home can lead to more ___ lifestyles.",
+     "answers": [
+      "insular"
+     ],
+     "hint": "i______",
+     "explain_vi": "**insular lifestyles**."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "text": "Older people living alone often feel ___ from society.",
+     "answers": [
+      "disconnected",
+      "isolated"
+     ],
+     "hint": "d___________",
+     "explain_vi": "**feel disconnected from**."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "meta": {
+  "topic_en": "Books versus digital media set H",
+  "topic_vi": "Sách & phương tiện số trong giáo dục",
+  "cycle": "H",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 4,
+  "day": 1,
+  "title_vi": "Nạp có chủ đích",
+  "title_en": "Noticing & first retrieval",
+  "theme": "indigo",
+  "intro_vi": "Bộ H: 9 mục trích từ bài mẫu *Schools should stop teaching with books*. Lưu ý 3 chỗ trong bài gốc cần sửa: *grasp of knowledge*, *concentration spans* và *attention to details*.",
+  "intro_en": "Set H: 9 items from the books-versus-media sample essay.",
+  "items": [
+   {
+    "item": "technology-based alternatives",
+    "pattern": "(technology-based|digital|technological) alternatives",
+    "vi": "các phương án thay thế dựa trên công nghệ"
+   },
+   {
+    "item": "a grasp of",
+    "pattern": "grasp of",
+    "vi": "sự nắm vững, hiểu rõ"
+   },
+   {
+    "item": "prove difficult to",
+    "pattern": "prov\\w*\\s+(\\w+\\s+)?(difficult|hard|challenging)(\\s+(for\\s+\\w+\\s+)?to)?",
+    "vi": "hóa ra khó (làm gì)"
+   },
+   {
+    "item": "the acquisition of",
+    "pattern": "acquisition of|acquir\\w*",
+    "vi": "sự tiếp thu (kỹ năng, kiến thức)"
+   },
+   {
+    "item": "attention span",
+    "pattern": "attention spans?",
+    "vi": "khả năng duy trì sự tập trung"
+   },
+   {
+    "item": "attention to detail",
+    "pattern": "attention to detail\\b",
+    "vi": "sự tỉ mỉ, chú ý tiểu tiết"
+   },
+   {
+    "item": "be sidetracked by",
+    "pattern": "sidetrack\\w*",
+    "vi": "bị xao nhãng bởi"
+   },
+   {
+    "item": "prolonged exposure to",
+    "pattern": "prolonged exposure to",
+    "vi": "tiếp xúc kéo dài với"
+   },
+   {
+    "item": "not without flaws",
+    "pattern": "not without (its |their )?(flaws|drawbacks|problems)",
+    "vi": "không phải không có khuyết điểm"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "pretest",
+   "minutes": 3,
+   "title_vi": "Bạn sẽ viết thế nào?",
+   "title_en": "Try it first",
+   "purpose_vi": "Tự viết trước rồi so với câu band 8 giúp bạn thấy rõ mình đang thiếu từ nào.",
+   "instructions_vi": "Viết nhanh mỗi ý bằng tiếng Anh, không tra từ, rồi bấm xem câu band 8.",
+   "instructions_en": "Write first, then reveal.",
+   "prompts": [
+    {
+     "item": "prolonged exposure to",
+     "vi": "Việc nhìn màn hình quá lâu có liên quan đến suy giảm thị lực.",
+     "model": "[[Prolonged exposure to]] screens has been linked to eyesight deterioration.",
+     "note_vi": "Giọng học thuật: *prolonged exposure to … has been linked to*."
+    },
+    {
+     "item": "attention span",
+     "vi": "Đọc sách giúp học sinh duy trì sự tập trung lâu hơn.",
+     "model": "Reading helps students lengthen their [[attention spans]].",
+     "note_vi": "Cụm cố định là *attention span*, không có *concentration span*."
+    },
+    {
+     "item": "not without flaws",
+     "vi": "Công cụ số hấp dẫn hơn, nhưng cũng có những hạn chế.",
+     "model": "Digital tools are more engaging, but they are [[not without flaws]].",
+     "note_vi": "Phủ định kép, cách nói lịch sự."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "model_text",
+   "minutes": 5,
+   "title_vi": "Đọc lại bài mẫu (đã nâng cấp)",
+   "title_en": "Notice the items in context",
+   "purpose_vi": "Đoạn văn dựa trên bài mẫu thầy gửi, đã sửa những chỗ chưa tự nhiên. Các mục được tô màu.",
+   "instructions_vi": "Đọc kỹ, chú ý phần tô màu và từ đi kèm, rồi trả lời câu hỏi.",
+   "instructions_en": "Read and notice.",
+   "question_en": "Some people think that schools should stop teaching students by using books, because students find them boring and children can learn from films, TV, video games and computers instead. To what extent do you agree or disagree?",
+   "paragraphs": [
+    "Supporters of the view argue that [[technology-based alternatives]] are more engaging and effective. Science videos, for instance, can provide vivid graphics of experiments, deepening students' [[grasp of]] key concepts, while the descriptions and images in textbooks may [[prove difficult to]] understand.",
+    "Nonetheless, books play an essential role in developing a variety of skills. School materials are carefully written to achieve specific objectives, such as [[the acquisition of]] computational skills. Reading also improves students' [[attention spans]] and [[attention to detail]], whereas learners using digital media are easily [[sidetracked by]] competing visual and audio stimuli. Furthermore, [[prolonged exposure to]] screens has been linked to eyesight deterioration. In short, although digital tools offer more stimulating learning experiences, they are [[not without flaws]]."
+   ],
+   "questions": [
+    {
+     "item": "attention span",
+     "q": "Bài gốc viết *concentration spans*. Cụm đúng là…",
+     "options": [
+      "attention spans",
+      "concentration span",
+      "focus spans",
+      "attention lengths"
+     ],
+     "answer": 0,
+     "explain_vi": "Cụm cố định là **attention span**."
+    },
+    {
+     "item": "attention to detail",
+     "q": "Vì sao *attention to detail* không có -s?",
+     "options": [
+      "it is a fixed phrase with uncountable 'detail'",
+      "detail is a verb",
+      "to remove repetition"
+     ],
+     "answer": 0,
+     "explain_vi": "Cụm cố định."
+    },
+    {
+     "item": "a grasp of",
+     "q": "*grasp of knowledge* trong bài gốc được sửa thành…",
+     "options": [
+      "grasp of key concepts",
+      "grasp on knowledge",
+      "knowledge of grasp",
+      "grasping knowledge"
+     ],
+     "answer": 0,
+     "explain_vi": "*knowledge* đã mang nghĩa hiểu biết, nên *grasp of knowledge* thừa nghĩa."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "profiles",
+   "minutes": 8,
+   "title_vi": "Thẻ từ: đoán trước, lật sau",
+   "title_en": "Word cards: guess, then reveal",
+   "purpose_vi": "Biết một mục ở mức band 8 nghĩa là biết collocation, khung ngữ pháp, register và bẫy cho người Việt.",
+   "instructions_vi": "Đọc câu ví dụ, đoán nghĩa rồi mới lật thẻ.",
+   "instructions_en": "Read, guess, reveal.",
+   "cards": [
+    {
+     "item": "technology-based alternatives",
+     "pos": "n phrase",
+     "example": "Some argue that books should be replaced by [[technology-based alternatives]] such as films and video games.",
+     "en_def": "options that use technology instead of traditional methods",
+     "vi": "phương án thay thế dựa trên công nghệ",
+     "collocations": [
+      "technology-based / digital alternatives",
+      "an alternative to sth",
+      "serve as an alternative"
+     ],
+     "pattern": "technology-based alternatives (to + N) · an alternative **to** + N",
+     "register": "Học thuật",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "Giới từ là *an alternative **to***, không phải *for* hay *of*. Có gạch nối khi đứng trước danh từ (*technology-based*).",
+     "wrong": "Games are a good alternative for textbooks.",
+     "right": "Games can be a useful alternative to textbooks.",
+     "contrast_vi": "*substitute* là thay thế hoàn toàn. *alternative* là một lựa chọn khác. *supplement* là bổ sung.",
+     "family": ""
+    },
+    {
+     "item": "a grasp of",
+     "pos": "n phrase",
+     "example": "Science videos can deepen students' [[grasp of]] key concepts.",
+     "en_def": "an understanding of a subject",
+     "vi": "sự nắm vững, hiểu rõ (một chủ đề)",
+     "collocations": [
+      "a firm / solid / good grasp of",
+      "deepen sb's grasp of concepts",
+      "grasp (v): grasp an idea"
+     ],
+     "pattern": "a + (firm / solid) + grasp **of** + N",
+     "register": "Trung tính đến trang trọng",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *the students' **grasp of knowledge*** nghe vụng, vì *knowledge* đã là sự hiểu biết. Nên viết *a grasp of **concepts / scientific principles / grammar***.",
+     "wrong": "Videos facilitate the students' grasp of knowledge.",
+     "right": "Videos can deepen students' grasp of scientific concepts.",
+     "contrast_vi": "*understanding of* trung tính. *grasp of* nhấn vào việc 'nắm chắc'. *command of* hay dùng cho ngôn ngữ (*a good command of English*).",
+     "family": ""
+    },
+    {
+     "item": "prove difficult to",
+     "pos": "v frame",
+     "example": "The descriptions and images in textbooks may [[prove difficult to]] understand.",
+     "en_def": "to turn out to be difficult",
+     "vi": "hóa ra khó (hiểu, làm…)",
+     "collocations": [
+      "prove difficult / costly / effective",
+      "prove difficult for sb to V",
+      "prove to be + adj"
+     ],
+     "pattern": "S + prove + adj (+ to V) · prove (to be) + adj",
+     "register": "Trang trọng",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "*prove* ở đây là nội động từ, nghĩa là 'hóa ra là'. Không viết *prove difficult for understanding*. Chủ ngữ là thứ khó, không phải người.",
+     "wrong": "Students prove difficult to understand textbooks.",
+     "right": "Textbooks may prove difficult for students to understand.",
+     "contrast_vi": "*be difficult* là khẳng định. *prove difficult* nhấn vào kết quả thực tế sau khi thử.",
+     "family": ""
+    },
+    {
+     "item": "the acquisition of",
+     "pos": "n frame",
+     "example": "School materials are designed to achieve specific objectives, such as [[the acquisition of]] basic computational skills.",
+     "en_def": "the process of learning or gaining a skill or knowledge",
+     "vi": "sự tiếp thu, lĩnh hội (kỹ năng, kiến thức)",
+     "collocations": [
+      "the acquisition of skills / knowledge / language",
+      "language acquisition",
+      "acquire skills (v)"
+     ],
+     "pattern": "the acquisition **of** + N · acquire + N",
+     "register": "Học thuật",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "*acquisition* hợp với **kỹ năng, kiến thức, ngôn ngữ**, nhấn vào quá trình học. Trong kinh doanh, nó có nghĩa khác: việc mua lại công ty.",
+     "wrong": "Books help the acquisition for skills.",
+     "right": "Books support the acquisition of essential skills.",
+     "contrast_vi": "*learning* trung tính. *acquisition* trang trọng, hay dùng trong ngôn ngữ học và giáo dục.",
+     "family": "acquire (v)"
+    },
+    {
+     "item": "attention span",
+     "pos": "n",
+     "example": "Reading books improves students' [[attention spans]], which can be eroded by constant screen stimuli.",
+     "en_def": "the length of time someone can concentrate",
+     "vi": "khoảng thời gian duy trì được sự tập trung",
+     "collocations": [
+      "a short / shrinking attention span",
+      "improve / lengthen attention spans",
+      "hold sb's attention"
+     ],
+     "pattern": "sb's attention span · attention spans (số nhiều cho nhiều người)",
+     "register": "Trung tính",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "Sửa từ bài mẫu: *concentration spans* → ***attention spans***. Cụm cố định là *attention span*, không có *concentration span*.",
+     "wrong": "Books improve students' concentration spans.",
+     "right": "Books improve students' attention spans.",
+     "contrast_vi": "*concentration* (sự tập trung) là danh từ chung. *attention span* là khoảng thời gian tập trung được.",
+     "family": ""
+    },
+    {
+     "item": "attention to detail",
+     "pos": "n phrase",
+     "example": "Reading also sharpens students' [[attention to detail]].",
+     "en_def": "care in noticing small things",
+     "vi": "sự tỉ mỉ, để ý từng chi tiết",
+     "collocations": [
+      "attention to detail",
+      "pay attention to detail",
+      "meticulous attention to detail"
+     ],
+     "pattern": "(sb's) attention to detail (không đếm được)",
+     "register": "Trung tính",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *attention to **details*** → *attention to **detail***. Cụm cố định dùng *detail* không đếm được.",
+     "wrong": "Books improve students' attention to details.",
+     "right": "Books improve students' attention to detail.",
+     "contrast_vi": "*pay attention to the details* (cụ thể) thì được, nhưng phẩm chất 'tỉ mỉ' là *attention to detail*.",
+     "family": ""
+    },
+    {
+     "item": "be sidetracked by",
+     "pos": "v (passive)",
+     "example": "Students may be [[sidetracked]] by the visual and audio stimuli of digital media.",
+     "en_def": "to be distracted from the main task",
+     "vi": "bị xao nhãng, lạc hướng khỏi việc chính",
+     "collocations": [
+      "be / get sidetracked by",
+      "easily sidetracked",
+      "distract sb from"
+     ],
+     "pattern": "sb + be / get + sidetracked (by + N)",
+     "register": "Trung tính",
+     "connotation": "Tiêu cực nhẹ.",
+     "pitfall_vi": "Bài mẫu viết *attention … which may be sidetracked*. Chủ ngữ tự nhiên của *sidetracked* là **người** (*students get sidetracked*). Với sự chú ý, dùng *attention may be diverted*.",
+     "wrong": "Students' attention may be sidetracked.",
+     "right": "Students may be sidetracked by notifications.",
+     "contrast_vi": "*distracted* phổ biến hơn. *sidetracked* nhấn vào việc đi chệch khỏi mục tiêu chính.",
+     "family": ""
+    },
+    {
+     "item": "prolonged exposure to",
+     "pos": "n frame",
+     "example": "[[Prolonged exposure to]] electronic screens has been linked to eyesight deterioration.",
+     "en_def": "being in contact with something for a long time",
+     "vi": "việc tiếp xúc kéo dài với…",
+     "collocations": [
+      "prolonged exposure to screens / sunlight / noise",
+      "be exposed to",
+      "limit exposure to"
+     ],
+     "pattern": "prolonged exposure **to** + N (+ has been linked to + N)",
+     "register": "Học thuật, y khoa",
+     "connotation": "Thường tiêu cực.",
+     "pitfall_vi": "Giới từ là **to**. Rất hợp với giọng học thuật: *has been linked to / associated with*.",
+     "wrong": "Prolonged exposure of screens harms eyes.",
+     "right": "Prolonged exposure to screens can damage eyesight.",
+     "contrast_vi": "*long use* là cách nói thông thường. *prolonged exposure to* là cách nói học thuật và y khoa.",
+     "family": "expose (v)"
+    },
+    {
+     "item": "not without flaws",
+     "pos": "adj phrase",
+     "example": "Although digital tools offer more stimulating learning experiences, they are [[not without flaws]].",
+     "en_def": "having some weaknesses",
+     "vi": "không phải không có khuyết điểm (vẫn có hạn chế)",
+     "collocations": [
+      "not without (its) flaws / drawbacks / problems",
+      "far from perfect",
+      "have its flaws"
+     ],
+     "pattern": "S + be + not without + (its / their) + flaws",
+     "register": "Học thuật, nhấn nhẹ",
+     "connotation": "Đánh giá cân bằng.",
+     "pitfall_vi": "Phủ định kép mang nghĩa khẳng định nhẹ: 'có khuyết điểm'. Đây là cách nói lịch sự, rất hợp với đoạn nhượng bộ hoặc kết bài.",
+     "wrong": "Digital tools are without flaws.",
+     "right": "Digital tools are not without flaws.",
+     "contrast_vi": "*flawed* nặng hơn. *not without flaws* nhẹ nhàng, cân bằng.",
+     "family": "flaw (n), flawed (adj)"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Nối từ với định nghĩa",
+   "title_en": "Match items and definitions",
+   "purpose_vi": "Lần truy xuất đầu tiên: gắn hình thức với nghĩa bằng định nghĩa tiếng Anh.",
+   "instructions_vi": "Chọn định nghĩa phù hợp, rồi bấm Kiểm tra.",
+   "instructions_en": "Match and check.",
+   "left_label": "Item",
+   "right_label": "Definition",
+   "pairs": [
+    {
+     "item": "technology-based alternatives",
+     "left": "technology-based alternatives",
+     "right": "options that use technology instead of traditional methods"
+    },
+    {
+     "item": "a grasp of",
+     "left": "a grasp of",
+     "right": "an understanding of a subject"
+    },
+    {
+     "item": "prove difficult to",
+     "left": "prove difficult to",
+     "right": "to turn out to be hard to do"
+    },
+    {
+     "item": "the acquisition of",
+     "left": "the acquisition of",
+     "right": "the process of gaining a skill or knowledge"
+    },
+    {
+     "item": "attention span",
+     "left": "attention span",
+     "right": "the length of time someone can concentrate"
+    },
+    {
+     "item": "attention to detail",
+     "left": "attention to detail",
+     "right": "care in noticing small things"
+    },
+    {
+     "item": "be sidetracked by",
+     "left": "be sidetracked by",
+     "right": "to be distracted from the main task"
+    },
+    {
+     "item": "prolonged exposure to",
+     "left": "prolonged exposure to",
+     "right": "contact with something over a long period"
+    },
+    {
+     "item": "not without flaws",
+     "left": "not without flaws",
+     "right": "having some weaknesses"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chọn collocation đúng",
+   "title_en": "Choose the natural collocation",
+   "purpose_vi": "Lỗi ở band 8 thường nằm ở từ đi kèm, giới từ và dạng từ.",
+   "instructions_vi": "Chọn phương án tự nhiên nhất.",
+   "instructions_en": "Choose the most natural option.",
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "q": "Videos are often presented as an engaging alternative ___ textbooks.",
+     "options": [
+      "to",
+      "for",
+      "of",
+      "with"
+     ],
+     "answer": 0,
+     "explain_vi": "**an alternative to**."
+    },
+    {
+     "item": "a grasp of",
+     "q": "Interactive simulations can strengthen pupils' grasp ___ physics.",
+     "options": [
+      "of",
+      "on",
+      "in",
+      "about"
+     ],
+     "answer": 0,
+     "explain_vi": "**grasp of**."
+    },
+    {
+     "item": "prove difficult to",
+     "q": "Diagrams in old textbooks may prove difficult ___ interpret.",
+     "options": [
+      "to",
+      "for",
+      "in",
+      "of"
+     ],
+     "answer": 0,
+     "explain_vi": "**prove difficult to V**."
+    },
+    {
+     "item": "the acquisition of",
+     "q": "Reading aloud supports the acquisition ___ vocabulary.",
+     "options": [
+      "of",
+      "for",
+      "to",
+      "in"
+     ],
+     "answer": 0,
+     "explain_vi": "**acquisition of**."
+    },
+    {
+     "item": "attention span",
+     "q": "Short videos may be shortening children's attention ___.",
+     "options": [
+      "spans",
+      "span of",
+      "time",
+      "lengths"
+     ],
+     "answer": 0,
+     "explain_vi": "**attention spans**."
+    },
+    {
+     "item": "attention to detail",
+     "q": "Proofreading requires great attention to ___.",
+     "options": [
+      "detail",
+      "details",
+      "detailing",
+      "detailed"
+     ],
+     "answer": 0,
+     "explain_vi": "**attention to detail**."
+    },
+    {
+     "item": "be sidetracked by",
+     "q": "Teenagers are easily sidetracked ___ social media notifications.",
+     "options": [
+      "by",
+      "from",
+      "of",
+      "with of"
+     ],
+     "answer": 0,
+     "explain_vi": "**sidetracked by**."
+    },
+    {
+     "item": "prolonged exposure to",
+     "q": "Prolonged exposure ___ loud music can damage hearing.",
+     "options": [
+      "to",
+      "of",
+      "with",
+      "at"
+     ],
+     "answer": 0,
+     "explain_vi": "**exposure to**."
+    },
+    {
+     "item": "not without flaws",
+     "q": "Online learning is convenient, but it is not ___ its flaws.",
+     "options": [
+      "without",
+      "with",
+      "within",
+      "out"
+     ],
+     "answer": 0,
+     "explain_vi": "**not without its flaws**."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Điền từ (có gợi ý chữ cái đầu)",
+   "title_en": "Gap-fill with first-letter hints",
+   "purpose_vi": "Tự gõ ra từ giúp nhớ đúng hình thức, nhất là chính tả và giới từ.",
+   "instructions_vi": "Gõ đúng dạng rồi nhấn Enter.",
+   "instructions_en": "Type and press Enter.",
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "text": "Supporters argue that ___ alternatives are more engaging than books.",
+     "answers": [
+      "technology-based",
+      "digital"
+     ],
+     "hint": "t___-_____ (có gạch nối)",
+     "explain_vi": "**technology-based alternatives**."
+    },
+    {
+     "item": "a grasp of",
+     "text": "A solid ___ of grammar is essential for accurate writing.",
+     "answers": [
+      "grasp"
+     ],
+     "hint": "g____",
+     "explain_vi": "**a solid grasp of**."
+    },
+    {
+     "item": "prove difficult to",
+     "text": "The new policy may ___ difficult to enforce.",
+     "answers": [
+      "prove"
+     ],
+     "hint": "p____",
+     "explain_vi": "**prove difficult to**."
+    },
+    {
+     "item": "the acquisition of",
+     "text": "Early exposure to music aids the ___ of language.",
+     "answers": [
+      "acquisition"
+     ],
+     "hint": "a__________",
+     "explain_vi": "**the acquisition of**."
+    },
+    {
+     "item": "attention span",
+     "text": "Long novels require a long ___ span.",
+     "answers": [
+      "attention"
+     ],
+     "hint": "a________",
+     "explain_vi": "**attention span**."
+    },
+    {
+     "item": "attention to detail",
+     "text": "Surgeons need meticulous ___ to detail.",
+     "answers": [
+      "attention"
+     ],
+     "hint": "a________",
+     "explain_vi": "**attention to detail**."
+    },
+    {
+     "item": "be sidetracked by",
+     "text": "Children doing homework online often get ___ by games.",
+     "answers": [
+      "sidetracked"
+     ],
+     "hint": "s__________",
+     "explain_vi": "**get sidetracked by**."
+    },
+    {
+     "item": "prolonged exposure to",
+     "text": "___ exposure to screens has been linked to poor sleep.",
+     "answers": [
+      "Prolonged"
+     ],
+     "hint": "P________",
+     "explain_vi": "**Prolonged exposure to**."
+    },
+    {
+     "item": "not without flaws",
+     "text": "The new system, while efficient, is not ___ flaws.",
+     "answers": [
+      "without"
+     ],
+     "hint": "w______",
+     "explain_vi": "**not without flaws**."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

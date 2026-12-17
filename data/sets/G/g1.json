@@ -1,0 +1,573 @@
+{
+ "meta": {
+  "topic_en": "Technology and free time set G",
+  "topic_vi": "Công nghệ & thời gian rảnh",
+  "cycle": "G",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 4,
+  "day": 1,
+  "title_vi": "Nạp có chủ đích",
+  "title_en": "Noticing & first retrieval",
+  "theme": "ocean",
+  "intro_vi": "Bộ G: 8 mục trích từ bài mẫu *Technology frees up time*. Lưu ý cụm *swells to fit the frame* trong bài gốc không phải cách nói chuẩn; cách nói đúng được dạy ở đây.",
+  "intro_en": "Set G: 8 items from the technology-and-free-time sample.",
+  "items": [
+   {
+    "item": "free up time",
+    "pattern": "free\\w*\\s+up\\b|free\\w*\\s+(\\w+\\s+){0,3}up\\b",
+    "vi": "giải phóng thời gian"
+   },
+   {
+    "item": "liberate … from",
+    "pattern": "liberat\\w*[^.]{0,40}?\\bfrom\\b",
+    "vi": "giải phóng ai khỏi"
+   },
+   {
+    "item": "augmented by",
+    "pattern": "augment\\w*",
+    "vi": "được tăng cường (bởi)"
+   },
+   {
+    "item": "the integration of … into",
+    "pattern": "integrat\\w*",
+    "vi": "sự tích hợp … vào"
+   },
+   {
+    "item": "supposedly",
+    "pattern": "supposedly",
+    "vi": "được cho là (nhưng chưa chắc)"
+   },
+   {
+    "item": "dedicate … to",
+    "pattern": "dedicat\\w*[^.]{0,40}?\\bto\\b",
+    "vi": "dành (thời gian, nguồn lực) cho"
+   },
+   {
+    "item": "work expands to fill the time available",
+    "pattern": "expand\\w*\\s+to fill",
+    "vi": "việc cứ phình ra lấp đầy thời gian (định luật Parkinson)"
+   },
+   {
+    "item": "with regard to",
+    "pattern": "with regard to|in regard to|regarding",
+    "vi": "xét về, đối với"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "pretest",
+   "minutes": 3,
+   "title_vi": "Bạn sẽ viết thế nào?",
+   "title_en": "Try it first",
+   "purpose_vi": "Tự viết trước rồi so với câu band 8 giúp bạn thấy rõ mình đang thiếu từ nào.",
+   "instructions_vi": "Viết nhanh mỗi ý bằng tiếng Anh, không tra từ, rồi bấm xem câu band 8.",
+   "instructions_en": "Write first, then reveal.",
+   "prompts": [
+    {
+     "item": "liberate … from",
+     "vi": "Công nghệ đã giải phóng con người khỏi rất nhiều việc nhà.",
+     "model": "Technology has [[liberated]] people [[from]] a wide range of household chores.",
+     "note_vi": "*liberate sb from* mạnh hơn *help people not do*."
+    },
+    {
+     "item": "supposedly",
+     "vi": "Thời gian được cho là đã 'giải phóng' thường lại bị dùng cho việc khác.",
+     "model": "The [[supposedly]] liberated time is often dedicated to other responsibilities.",
+     "note_vi": "*supposedly* hàm ý người viết nghi ngờ."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "vi": "Công việc cứ phình ra lấp kín số thời gian tiết kiệm được.",
+     "model": "Their workload simply [[expands to fill]] the time saved.",
+     "note_vi": "Cách nói chuẩn của định luật Parkinson, thay cho *swells to fit the frame*."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "model_text",
+   "minutes": 5,
+   "title_vi": "Đọc lại bài mẫu (đã nâng cấp)",
+   "title_en": "Notice the items in context",
+   "purpose_vi": "Đoạn văn dựa trên bài mẫu thầy gửi, đã sửa những chỗ chưa tự nhiên. Các mục được tô màu.",
+   "instructions_vi": "Đọc kỹ, chú ý phần tô màu và từ đi kèm, rồi trả lời câu hỏi.",
+   "instructions_en": "Read and notice.",
+   "question_en": "It is predicted that the development of technology will give people more free time in the 21st century. To what extent do you agree or disagree?",
+   "paragraphs": [
+    "Technology is widely expected to [[free up]] people's time in the 21st century. In my view, this is only true [[with regard to]] household chores. Technological advances have indeed [[liberated]] people [[from]] a wide range of domestic tasks: robot vacuum cleaners now clean floors unaided, while washing machines [[augmented by]] AI can adjust the water and heat needed for each load. As a result, owners of these machines can save considerable amounts of time.",
+    "Some would extend this prediction to work and education, but I would disagree. Even though the recent [[integration]] of AI [[into]] research and writing tools has sped up certain tasks, the [[supposedly]] liberated time is often [[dedicated to]] other responsibilities instead. Employees simply have more products to develop, and students more projects to complete. In these areas, technology has not necessarily given people more free time, because [[work expands to fill the time available]]."
+   ],
+   "questions": [
+    {
+     "item": "work expands to fill the time available",
+     "q": "Bài gốc viết *their workload simply swells to fit the frame*. Cách nói chuẩn là…",
+     "options": [
+      "work expands to fill the time available",
+      "work swells to fit time",
+      "time fills the frame",
+      "work grows into frames"
+     ],
+     "answer": 0,
+     "explain_vi": "Đây là định luật Parkinson, một cách nói cố định."
+    },
+    {
+     "item": "supposedly",
+     "q": "*the supposedly liberated time* cho thấy thái độ gì của người viết?",
+     "options": [
+      "scepticism",
+      "strong agreement",
+      "neutral description",
+      "excitement"
+     ],
+     "answer": 0,
+     "explain_vi": "*supposedly* hàm ý hoài nghi."
+    },
+    {
+     "item": "the integration of … into",
+     "q": "Giới từ đúng: *the integration of AI ___ research tools*",
+     "options": [
+      "into",
+      "in",
+      "to",
+      "with of"
+     ],
+     "answer": 0,
+     "explain_vi": "**integration of A into B**."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "profiles",
+   "minutes": 7,
+   "title_vi": "Thẻ từ: đoán trước, lật sau",
+   "title_en": "Word cards: guess, then reveal",
+   "purpose_vi": "Biết một mục ở mức band 8 nghĩa là biết collocation, khung ngữ pháp, register và bẫy cho người Việt.",
+   "instructions_vi": "Đọc câu ví dụ, đoán nghĩa rồi mới lật thẻ.",
+   "instructions_en": "Read, guess, reveal.",
+   "cards": [
+    {
+     "item": "free up time",
+     "pos": "phrasal v",
+     "example": "Technology is predicted to [[free up]] people's time in the 21st century.",
+     "en_def": "to make time available for other things",
+     "vi": "giải phóng, dành ra thời gian",
+     "collocations": [
+      "free up time / space / resources",
+      "free up time for sth",
+      "free sb up to do sth"
+     ],
+     "pattern": "free up + time (for N / to V) · free sb up",
+     "register": "Trung tính, dùng tốt trong học thuật",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Có *up*. Không viết *free time for people* khi muốn nói 'giải phóng thời gian'. Lưu ý *free time* (danh từ) là thời gian rảnh.",
+     "wrong": "Robots free people time for hobbies.",
+     "right": "Robots free up people's time for hobbies.",
+     "contrast_vi": "*save time* là tiết kiệm thời gian. *free up time* là giải phóng thời gian để làm việc khác.",
+     "family": ""
+    },
+    {
+     "item": "liberate … from",
+     "pos": "v frame",
+     "example": "Technological advances have [[liberated]] people [[from]] a wide range of household chores.",
+     "en_def": "to free someone from something unpleasant or restricting",
+     "vi": "giải phóng ai khỏi (gánh nặng, việc nặng nhọc)",
+     "collocations": [
+      "liberate sb from chores / drudgery / poverty",
+      "liberating (adj)",
+      "household chores"
+     ],
+     "pattern": "liberate + sb + **from** + N",
+     "register": "Trang trọng",
+     "connotation": "Tích cực, hơi mạnh.",
+     "pitfall_vi": "Giới từ là **from**. Từ này mạnh hơn *free*, nên chỉ dùng cho gánh nặng thật sự (*drudgery, chores, poverty*), không dùng cho việc nhỏ.",
+     "wrong": "Phones liberate us of small tasks.",
+     "right": "Washing machines have liberated women from hours of drudgery.",
+     "contrast_vi": "*free sb from* trung tính. *liberate sb from* trang trọng và mạnh hơn. *relieve sb of* là giảm gánh nặng (dùng *of*).",
+     "family": "liberation (n)"
+    },
+    {
+     "item": "augmented by",
+     "pos": "v (passive)",
+     "example": "Washing machines [[augmented by]] AI can now adjust water and heat automatically.",
+     "en_def": "improved or increased by adding something",
+     "vi": "được tăng cường, nâng cấp (nhờ thêm cái gì)",
+     "collocations": [
+      "augmented by AI / technology",
+      "augmented reality",
+      "augment one's income"
+     ],
+     "pattern": "N + augmented by + N · augment + N",
+     "register": "Trang trọng, học thuật",
+     "connotation": "Tích cực, trung tính.",
+     "pitfall_vi": "*augment* là làm tăng thêm hoặc nâng cấp một thứ đã có. Không dùng cho việc tạo mới từ đầu. *augmented reality (AR)* là thuật ngữ cố định.",
+     "wrong": "AI augments a new washing machine from nothing.",
+     "right": "Traditional appliances are now augmented by AI.",
+     "contrast_vi": "*enhance* là nâng chất lượng. *augment* là thêm vào để tăng cường. *replace* là thay thế hẳn.",
+     "family": "augmentation (n)"
+    },
+    {
+     "item": "the integration of … into",
+     "pos": "n frame",
+     "example": "The recent [[integration]] of AI [[into]] office software has sped up many tasks.",
+     "en_def": "the act of combining something into a larger system",
+     "vi": "sự tích hợp (cái gì vào hệ thống)",
+     "collocations": [
+      "the integration of AI into sth",
+      "integrate sth into / with sth",
+      "seamless integration"
+     ],
+     "pattern": "the integration of + A + **into** + B · integrate A into B",
+     "register": "Học thuật",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "Giới từ: *integration **of** A **into** B*. Bài mẫu viết *integration of AI in compiling information*, nghe hơi lạ; chuẩn hơn là *the integration of AI into research tools*.",
+     "wrong": "The integration of AI in compiling information.",
+     "right": "The integration of AI into research and writing tools.",
+     "contrast_vi": "*introduction* là đưa vào lần đầu. *integration* là gắn kết vào hệ thống có sẵn.",
+     "family": "integrated (adj)"
+    },
+    {
+     "item": "supposedly",
+     "pos": "adv",
+     "example": "The [[supposedly]] liberated time is often dedicated to other responsibilities instead.",
+     "en_def": "according to what is generally believed, though possibly not true",
+     "vi": "được cho là (hàm ý nghi ngờ)",
+     "collocations": [
+      "the supposedly liberated time",
+      "supposedly free / safe / efficient",
+      "be supposed to (khác nghĩa)"
+     ],
+     "pattern": "the + supposedly + adj + N",
+     "register": "Trung tính đến học thuật",
+     "connotation": "Hoài nghi, phê phán nhẹ.",
+     "pitfall_vi": "*supposedly* hàm ý người viết **nghi ngờ** điều được cho là đúng. Đừng nhầm với *supposed to* (đáng lẽ phải).",
+     "wrong": "The supposed liberated time is used for work.",
+     "right": "The supposedly liberated time is often used for more work.",
+     "contrast_vi": "*allegedly* hay dùng trong ngữ cảnh pháp lý (bị cáo buộc). *supposedly* chung hơn. *apparently* là có vẻ như.",
+     "family": "suppose (v)"
+    },
+    {
+     "item": "dedicate … to",
+     "pos": "v frame",
+     "example": "The time saved is often [[dedicated to]] other responsibilities instead.",
+     "en_def": "to give time or effort to a particular purpose",
+     "vi": "dành (thời gian, công sức) cho",
+     "collocations": [
+      "dedicate time / resources to",
+      "be dedicated to doing sth",
+      "time dedicated to study"
+     ],
+     "pattern": "dedicate + N + **to** + N / **V-ing** · be dedicated to",
+     "register": "Trang trọng",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "Sau *to* là **N hoặc V-ing** (giống *devote … to* của bộ A). Không viết *dedicate time to study* khi *study* là động từ; viết *to studying*.",
+     "wrong": "Students dedicate more time to complete projects.",
+     "right": "Students dedicate more time to completing projects.",
+     "contrast_vi": "*devote … to* (bộ A) gần như đồng nghĩa. *spend time on* thì đi với *on*.",
+     "family": "dedication (n)"
+    },
+    {
+     "item": "work expands to fill the time available",
+     "pos": "idiom",
+     "example": "Technology has not given people more free time, because [[work expands to fill the time available]].",
+     "en_def": "the more time you have, the more work you find to fill it (Parkinson's law)",
+     "vi": "việc cứ phình ra cho đầy thời gian có sẵn",
+     "collocations": [
+      "Parkinson's law",
+      "work expands to fill the time available",
+      "the workload swells"
+     ],
+     "pattern": "work / the workload + expands to fill + the time available",
+     "register": "Học thuật (trích định luật Parkinson)",
+     "connotation": "Hoài nghi.",
+     "pitfall_vi": "Sửa từ bài mẫu: *their workload simply **swells to fit the frame*** **không phải cách nói chuẩn**. Cách diễn đạt quen thuộc là *work expands to fill the time available* (Parkinson's law). Có thể viết *the workload simply expands to fill the time saved*.",
+     "wrong": "Their workload simply swells to fit the frame.",
+     "right": "Their workload simply expands to fill the time saved.",
+     "contrast_vi": "Đây là cách nói cố định, nên đừng thay động từ tùy ý (*swells / grows to fit*).",
+     "family": ""
+    },
+    {
+     "item": "with regard to",
+     "pos": "prep phrase",
+     "example": "This prediction is only true [[with regard to]] household chores.",
+     "en_def": "concerning; in relation to",
+     "vi": "xét về, đối với (một khía cạnh)",
+     "collocations": [
+      "with regard to",
+      "regarding",
+      "in terms of",
+      "as regards"
+     ],
+     "pattern": "with regard **to** + N / V-ing",
+     "register": "Trang trọng",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "*with regard to* (không có -s). *with regards* chỉ dùng trong lời chào cuối thư (*Kind regards*). Không lạm dụng ở đầu mọi câu.",
+     "wrong": "With regards to education, technology helps.",
+     "right": "With regard to education, technology has had mixed effects.",
+     "contrast_vi": "*in terms of* là xét theo tiêu chí. *regarding* gọn hơn. *as for* là còn về (chuyển chủ đề).",
+     "family": ""
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Nối từ với định nghĩa",
+   "title_en": "Match items and definitions",
+   "purpose_vi": "Lần truy xuất đầu tiên: gắn hình thức với nghĩa bằng định nghĩa tiếng Anh.",
+   "instructions_vi": "Chọn định nghĩa phù hợp, rồi bấm Kiểm tra.",
+   "instructions_en": "Match and check.",
+   "left_label": "Item",
+   "right_label": "Definition",
+   "pairs": [
+    {
+     "item": "free up time",
+     "left": "free up time",
+     "right": "to make time available for other activities"
+    },
+    {
+     "item": "liberate … from",
+     "left": "liberate … from",
+     "right": "to free someone from a burden"
+    },
+    {
+     "item": "augmented by",
+     "left": "augmented by",
+     "right": "improved by adding something extra"
+    },
+    {
+     "item": "the integration of … into",
+     "left": "the integration of … into",
+     "right": "combining something into a larger system"
+    },
+    {
+     "item": "supposedly",
+     "left": "supposedly",
+     "right": "according to common belief, though perhaps not true"
+    },
+    {
+     "item": "dedicate … to",
+     "left": "dedicate … to",
+     "right": "to give time or effort to a purpose"
+    },
+    {
+     "item": "work expands to fill the time available",
+     "left": "work expands to fill the time available",
+     "right": "the more time there is, the more work fills it"
+    },
+    {
+     "item": "with regard to",
+     "left": "with regard to",
+     "right": "concerning; in relation to"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chọn collocation đúng",
+   "title_en": "Choose the natural collocation",
+   "purpose_vi": "Lỗi ở band 8 thường nằm ở từ đi kèm, giới từ và dạng từ.",
+   "instructions_vi": "Chọn phương án tự nhiên nhất.",
+   "instructions_en": "Choose the most natural option.",
+   "questions": [
+    {
+     "item": "free up time",
+     "q": "Dishwashers have helped to free ___ time for family activities.",
+     "options": [
+      "up",
+      "out",
+      "off",
+      "away"
+     ],
+     "answer": 0,
+     "explain_vi": "**free up time**."
+    },
+    {
+     "item": "liberate … from",
+     "q": "Domestic appliances have liberated millions ___ hours of housework.",
+     "options": [
+      "from",
+      "of",
+      "out",
+      "off"
+     ],
+     "answer": 0,
+     "explain_vi": "**liberate sb from**."
+    },
+    {
+     "item": "augmented by",
+     "q": "Many cameras are now augmented ___ artificial intelligence.",
+     "options": [
+      "by",
+      "with of",
+      "from",
+      "to"
+     ],
+     "answer": 0,
+     "explain_vi": "**augmented by**."
+    },
+    {
+     "item": "the integration of … into",
+     "q": "The integration of AI ___ classrooms raises new ethical questions.",
+     "options": [
+      "into",
+      "onto",
+      "to",
+      "for"
+     ],
+     "answer": 0,
+     "explain_vi": "**integration of A into B**."
+    },
+    {
+     "item": "supposedly",
+     "q": "The ___ time-saving app actually made the process longer.",
+     "options": [
+      "supposedly",
+      "supposed",
+      "supposing",
+      "suppose"
+     ],
+     "answer": 0,
+     "explain_vi": "Trạng từ **supposedly** bổ nghĩa cho tính từ *time-saving*."
+    },
+    {
+     "item": "dedicate … to",
+     "q": "Many employees dedicate their evenings ___ answering emails.",
+     "options": [
+      "to",
+      "for",
+      "on",
+      "in"
+     ],
+     "answer": 0,
+     "explain_vi": "**dedicate … to + V-ing**."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "q": "Parkinson's law states that work expands to ___ the time available.",
+     "options": [
+      "fill",
+      "fit",
+      "full",
+      "fulfil"
+     ],
+     "answer": 0,
+     "explain_vi": "**expands to fill**."
+    },
+    {
+     "item": "with regard to",
+     "q": "With regard ___ work, technology has not reduced hours.",
+     "options": [
+      "to",
+      "of",
+      "for",
+      "with"
+     ],
+     "answer": 0,
+     "explain_vi": "**with regard to**."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Điền từ (có gợi ý chữ cái đầu)",
+   "title_en": "Gap-fill with first-letter hints",
+   "purpose_vi": "Tự gõ ra từ giúp nhớ đúng hình thức, nhất là chính tả và giới từ.",
+   "instructions_vi": "Gõ đúng dạng rồi nhấn Enter.",
+   "instructions_en": "Type and press Enter.",
+   "questions": [
+    {
+     "item": "free up time",
+     "text": "Online banking ___ up time that people once spent queuing.",
+     "answers": [
+      "frees"
+     ],
+     "hint": "f____ (hiện tại, số ít)",
+     "explain_vi": "**free up time**."
+    },
+    {
+     "item": "liberate … from",
+     "text": "The washing machine ___ women from hours of manual labour.",
+     "answers": [
+      "liberated"
+     ],
+     "hint": "l________ (quá khứ)",
+     "explain_vi": "**liberate from**."
+    },
+    {
+     "item": "augmented by",
+     "text": "Traditional teaching can be ___ by digital tools rather than replaced.",
+     "answers": [
+      "augmented"
+     ],
+     "hint": "a________",
+     "explain_vi": "**augmented by**."
+    },
+    {
+     "item": "the integration of … into",
+     "text": "Schools are debating the ___ of smartphones into lessons.",
+     "answers": [
+      "integration"
+     ],
+     "hint": "i__________",
+     "explain_vi": "**the integration of … into**."
+    },
+    {
+     "item": "supposedly",
+     "text": "The ___ free time created by technology is often filled with more work.",
+     "answers": [
+      "supposedly"
+     ],
+     "hint": "s_________",
+     "explain_vi": "**supposedly**."
+    },
+    {
+     "item": "dedicate … to",
+     "text": "Less time is now ___ to housework than in the 1950s.",
+     "answers": [
+      "dedicated"
+     ],
+     "hint": "d________",
+     "explain_vi": "**be dedicated to**."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "text": "Efficient tools rarely shorten our day, because work ___ to fill the time available.",
+     "answers": [
+      "expands"
+     ],
+     "hint": "e______",
+     "explain_vi": "**work expands to fill**."
+    },
+    {
+     "item": "with regard to",
+     "text": "___ regard to household chores, technology has been liberating.",
+     "answers": [
+      "With"
+     ],
+     "hint": "W___",
+     "explain_vi": "**With regard to**."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

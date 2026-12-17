@@ -1,0 +1,529 @@
+{
+ "meta": {
+  "topic_en": "Quality of life then and now set F",
+  "topic_vi": "Chất lượng sống xưa và nay",
+  "cycle": "F",
+  "total_cycles": 2,
+  "session": 3,
+  "total_sessions": 4,
+  "day": 4,
+  "title_vi": "Sản xuất có kiểm soát + cấu trúc",
+  "title_en": "Controlled production with structures",
+  "theme": "terracotta",
+  "intro_vi": "Ghép các mục vào cấu trúc band 8, soát lỗi lần hai và viết đoạn ngắn.",
+  "intro_en": "Combine, check, write.",
+  "items": [
+   {
+    "item": "higher living standards",
+    "pattern": "(higher|rising|better|improved)\\s+(living standards|standards of living)",
+    "vi": "mức sống cao hơn"
+   },
+   {
+    "item": "in material terms",
+    "pattern": "in material terms",
+    "vi": "xét về mặt vật chất"
+   },
+   {
+    "item": "below the poverty line",
+    "pattern": "below the poverty line",
+    "vi": "dưới mức nghèo"
+   },
+   {
+    "item": "lawlessness",
+    "pattern": "lawlessness",
+    "vi": "tình trạng vô pháp luật"
+   },
+   {
+    "item": "in the aggregate",
+    "pattern": "in the aggregate",
+    "vi": "xét tổng thể, cộng dồn lại"
+   },
+   {
+    "item": "a decent job with prospects",
+    "pattern": "decent jobs?( with (good )?prospects)?",
+    "vi": "công việc tử tế, có triển vọng"
+   },
+   {
+    "item": "stunt growth",
+    "pattern": "stunt\\w*[^.]{0,25}?(growth|development)",
+    "vi": "kìm hãm sự phát triển"
+   },
+   {
+    "item": "insular lifestyles",
+    "pattern": "insular (lifestyles?|communities|lives|life)",
+    "vi": "lối sống khép kín"
+   },
+   {
+    "item": "feel disconnected and isolated from",
+    "pattern": "feel\\w*\\s+(\\w+\\s+){0,2}(disconnected|isolated)",
+    "vi": "cảm thấy lạc lõng, cô lập"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "earning power",
+    "pattern": "earning power",
+    "vi": "năng lực kiếm tiền"
+   },
+   {
+    "item": "erode social trust",
+    "pattern": "erod\\w*[^.]{0,30}?trust",
+    "vi": "làm xói mòn niềm tin xã hội"
+   },
+   {
+    "item": "let alone",
+    "pattern": "let alone",
+    "vi": "huống chi là…"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 6,
+   "title_vi": "Gọi lại không gợi ý + ôn xen kẽ",
+   "title_en": "No-hint retrieval + review",
+   "purpose_vi": "Trộn từ mới với từ cũ giúp bạn chọn đúng giữa nhiều lựa chọn.",
+   "instructions_vi": "Điền một mục của bộ này hoặc của các bộ trước. Không có gợi ý.",
+   "instructions_en": "Fill in; no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "higher living standards",
+     "text": "Although living ___ have risen, many people report feeling less happy.",
+     "answers": [
+      "standards"
+     ],
+     "hint": "",
+     "explain_vi": "**living standards have risen**."
+    },
+    {
+     "item": "in material terms",
+     "text": "Modern life is only superficially better, mainly in ___ terms.",
+     "answers": [
+      "material"
+     ],
+     "hint": "",
+     "explain_vi": "Lưu ý *superficially better* (comment sửa bài)."
+    },
+    {
+     "item": "below the poverty line",
+     "text": "Despite economic growth, a fifth of children still live ___ the poverty line.",
+     "answers": [
+      "below"
+     ],
+     "hint": "",
+     "explain_vi": "**below the poverty line**."
+    },
+    {
+     "item": "lawlessness",
+     "text": "Corruption can quickly lead to a state of ___.",
+     "answers": [
+      "lawlessness"
+     ],
+     "hint": "",
+     "explain_vi": "**a state of lawlessness**."
+    },
+    {
+     "item": "in the aggregate",
+     "text": "Individually, recycling seems trivial; in the ___, it reduces landfill dramatically.",
+     "answers": [
+      "aggregate"
+     ],
+     "hint": "",
+     "explain_vi": "**in the aggregate**."
+    },
+    {
+     "item": "a decent job with prospects",
+     "text": "Vocational skills can improve young people's job ___.",
+     "answers": [
+      "prospects"
+     ],
+     "hint": "",
+     "explain_vi": "**job prospects**."
+    },
+    {
+     "item": "stunt growth",
+     "text": "Overprotective parenting can ___ a child's independence.",
+     "answers": [
+      "stunt"
+     ],
+     "hint": "",
+     "explain_vi": "**stunt** + N."
+    },
+    {
+     "item": "insular lifestyles",
+     "text": "Online gaming can foster ___ lifestyles among teenagers.",
+     "answers": [
+      "insular"
+     ],
+     "hint": "",
+     "explain_vi": "**insular lifestyles**."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "text": "Long working hours can leave parents feeling ___ from their children.",
+     "answers": [
+      "disconnected"
+     ],
+     "hint": "",
+     "explain_vi": "**feel disconnected from**."
+    },
+    {
+     "item": "earning power",
+     "text": "A university degree increases a graduate's ___ power.",
+     "answers": [
+      "earning"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "erode social trust",
+     "text": "Insular lifestyles may gradually ___ social trust.",
+     "answers": [
+      "erode"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "let alone",
+     "text": "Many families cannot afford rent, ___ alone a holiday.",
+     "answers": [
+      "let"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "structures",
+   "minutes": 3,
+   "title_vi": "Cấu trúc cho bộ này",
+   "title_en": "Structures",
+   "purpose_vi": "Cấu trúc phục vụ lập luận, không phải để làm câu trông phức tạp.",
+   "instructions_vi": "Đọc công thức, ví dụ và lỗi hay gặp.",
+   "instructions_en": "Study.",
+   "cards": [
+    {
+     "name_en": "While-concession",
+     "name_vi": "Nhượng bộ với While",
+     "form": "While this may be true + phrase, S + V …",
+     "function_vi": "Mẫu mở bài *partly agree* của bài mẫu.",
+     "example": "While this may be true [[in material terms]], I partly disagree with the statement.",
+     "pitfall_vi": "Comment sửa bài: *this **is** true* → *this **may be** true*. Hedging nhẹ đúng giọng band 8."
+    },
+    {
+     "name_en": "Which-clause of consequence",
+     "name_vi": "Mệnh đề which nêu hệ quả",
+     "form": "S + V + N, which + V …",
+     "function_vi": "Nối một vấn đề với hệ quả của nó.",
+     "example": "Some develop inferiority complexes, which engender anxiety and [[stunt]] their [[growth]].",
+     "pitfall_vi": "Comment sửa bài: *… is declining **and it** lowers …* → *… is declining**, which** lowers …*."
+    },
+    {
+     "name_en": "Leaving + O + V-ing/adj",
+     "name_vi": "Phân từ leaving chỉ kết quả",
+     "form": "S + V …, leaving + O + V-ing / adj",
+     "function_vi": "Nêu kết quả tác động lên con người.",
+     "example": "Social bonds weaken, leaving many people [[feeling disconnected and isolated from]] their community.",
+     "pitfall_vi": "Tân ngữ của *leaving* là người chịu hệ quả."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Ghép câu: từ + cấu trúc",
+   "title_en": "Combine: item + structure",
+   "purpose_vi": "Xử lý cùng lúc từ vựng và ngữ pháp.",
+   "instructions_vi": "Ghép theo đúng cấu trúc và từ được yêu cầu.",
+   "instructions_en": "Combine.",
+   "questions": [
+    {
+     "item": "in material terms",
+     "source": "(1) Modern life is better when we look at money and goods. (2) I partly disagree with the statement.",
+     "task_vi": "Ghép bằng *While this may be true …,* và dùng *in material terms*.",
+     "must_use": [
+      {
+       "label": "While …",
+       "pattern": "^\\s*while\\b"
+      },
+      {
+       "label": "in material terms",
+       "pattern": "in material terms"
+      }
+     ],
+     "models": [
+      "While this may be true in material terms, I partly disagree with the statement."
+     ],
+     "explain_vi": "Hedging *may be*."
+    },
+    {
+     "item": "stunt growth",
+     "source": "(1) Many young people develop inferiority complexes. (2) These complexes slow down their personal development.",
+     "task_vi": "Ghép bằng *, which …* và dùng *stunt*.",
+     "must_use": [
+      {
+       "label": ", which",
+       "pattern": ",\\s*which\\b"
+      },
+      {
+       "label": "stunt",
+       "pattern": "stunt\\w*"
+      }
+     ],
+     "models": [
+      "Many young people develop inferiority complexes, which stunt their personal growth.",
+      "Many young people develop inferiority complexes, which can stunt their personal development."
+     ],
+     "explain_vi": "*which* thay cho *These complexes*."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "source": "(1) Social media weakens social bonds. (2) As a result, people feel cut off from their community.",
+     "task_vi": "Ghép bằng *, leaving …*.",
+     "must_use": [
+      {
+       "label": ", leaving",
+       "pattern": ",\\s*leaving\\b"
+      },
+      {
+       "label": "disconnected/isolated",
+       "pattern": "(disconnected|isolated)"
+      }
+     ],
+     "models": [
+      "Social media weakens social bonds, leaving people feeling disconnected from their community.",
+      "Social media weakens social bonds, leaving many people isolated from their own community."
+     ],
+     "explain_vi": "*leaving + O + V-ing / adj*."
+    },
+    {
+     "item": "a decent job with prospects",
+     "source": "(1) Work is becoming more sophisticated. (2) Most people must compete hard for a good job with promotion chances.",
+     "task_vi": "Ghép bằng *As …,* và dùng *a decent job with prospects*.",
+     "must_use": [
+      {
+       "label": "As …,",
+       "pattern": "^\\s*as\\b[^,]+,"
+      },
+      {
+       "label": "decent job",
+       "pattern": "decent jobs?"
+      }
+     ],
+     "models": [
+      "As work becomes more sophisticated, most people must compete fiercely for a decent job with prospects."
+     ],
+     "explain_vi": "*As* + mệnh đề chỉ xu hướng song song."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Câu nào tự nhiên hơn?",
+   "title_en": "Which version sounds more natural?",
+   "purpose_vi": "Chính xác quan trọng hơn hoa mỹ.",
+   "instructions_vi": "Chọn câu tốt hơn.",
+   "instructions_en": "Choose the better version.",
+   "questions": [
+    {
+     "item": "higher living standards",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Living standards have risen sharply.",
+      "Living standards have raised sharply."
+     ],
+     "answer": 0,
+     "explain_vi": "*rise* (nội động từ): *have risen*."
+    },
+    {
+     "item": "in material terms",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Basic material needs are now met for most people.",
+      "Basic materialistic needs are now met for most people."
+     ],
+     "answer": 0,
+     "explain_vi": "*material needs*."
+    },
+    {
+     "item": "below the poverty line",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Many pensioners live below the poverty line.",
+      "Many pensioners live below the line of poverty level."
+     ],
+     "answer": 0,
+     "explain_vi": "Cụm cố định là *the poverty line*."
+    },
+    {
+     "item": "lawlessness",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The war left the country in a state of lawlessness.",
+      "The war left the country in a state of lawless."
+     ],
+     "answer": 0,
+     "explain_vi": "Cần danh từ."
+    },
+    {
+     "item": "in the aggregate",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "In the aggregate, small habits shape our health.",
+      "In aggregate of total, small habits shape our health."
+     ],
+     "answer": 0,
+     "explain_vi": "Cụm cố định *in the aggregate*."
+    },
+    {
+     "item": "a decent job with prospects",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "She finally secured a decent job with prospects.",
+      "She finally secured a decent job with prospect."
+     ],
+     "answer": 0,
+     "explain_vi": "*prospects* số nhiều."
+    },
+    {
+     "item": "stunt growth",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Corruption has stunted the country's growth.",
+      "Corruption has stunned the country's growth."
+     ],
+     "answer": 0,
+     "explain_vi": "*stun* ≠ *stunt*."
+    },
+    {
+     "item": "insular lifestyles",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Social media may promote insular lifestyles.",
+      "Social media may endorse insular lifestyle habits living."
+     ],
+     "answer": 0,
+     "explain_vi": "Sai động từ và lặp nghĩa."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Many teenagers feel disconnected from their families.",
+      "Many teenagers feel disconnected by their families."
+     ],
+     "answer": 0,
+     "explain_vi": "Giới từ *from*."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "judge",
+   "minutes": 4,
+   "title_vi": "Soát lỗi lần hai",
+   "title_en": "Natural or not? (round 2)",
+   "purpose_vi": "Ngữ cảnh mới, lỗi tinh vi hơn.",
+   "instructions_vi": "Quyết định câu có tự nhiên không.",
+   "instructions_en": "Natural or not?",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "higher living standards",
+     "sentence": "Rising living standards have not always brought greater happiness.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "in material terms",
+     "sentence": "Young people today are often described as more materialistic than previous generations.",
+     "natural": true,
+     "explain_vi": "Ở đây *materialistic* (chạy theo vật chất) đúng nghĩa."
+    },
+    {
+     "item": "below the poverty line",
+     "sentence": "Rising rents have pushed many workers below the poverty line.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "lawlessness",
+     "sentence": "Some online spaces have become lawless.",
+     "natural": true,
+     "explain_vi": "Tính từ *lawless* dùng đúng."
+    },
+    {
+     "item": "in the aggregate",
+     "sentence": "In the aggregate, millions of small donations can fund major research.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "a decent job with prospects",
+     "sentence": "Fierce competition for decent jobs is pushing graduates abroad.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "stunt growth",
+     "sentence": "Children in poverty often suffer stunted growth.",
+     "natural": true,
+     "explain_vi": "Tính từ *stunted* dùng đúng."
+    },
+    {
+     "item": "insular lifestyles",
+     "sentence": "Rural villages are not necessarily more insular than cities.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "sentence": "Moving abroad can leave young people feeling isolated from their peers.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "write",
+   "minutes": 5,
+   "title_vi": "Viết câu chủ đề + triển khai",
+   "title_en": "Topic sentence + development",
+   "purpose_vi": "Bạn tự chọn từ và cấu trúc cho ý của chính mình.",
+   "instructions_vi": "Viết 1 câu chủ đề và 2–3 câu triển khai. Thầy sẽ chấm phần này.",
+   "instructions_en": "Write; your teacher will mark this.",
+   "task_en": "Has technology made people's lives happier? Write a topic sentence and 2–3 supporting sentences (70–100 words) giving YOUR view. Use at least 3 items from set F and 1 structure from Section 2.",
+   "task_vi": "",
+   "word_min": 70,
+   "word_max": 100,
+   "timer_minutes": 6,
+   "target_min": 3,
+   "checklist": [
+    "Dùng ≥ 3 mục của bộ, đúng collocation",
+    "Có ≥ 1 cấu trúc của Phần 2",
+    "Không câu nào chứa quá 2 mục"
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

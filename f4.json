@@ -1,0 +1,480 @@
+{
+ "meta": {
+  "topic_en": "Quality of life then and now set F",
+  "topic_vi": "Chất lượng sống xưa và nay",
+  "cycle": "F",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "terracotta",
+  "intro_vi": "Buổi cuối bộ: gọi lại nhanh, dùng ở chủ đề mới, và viết đoạn thân bài có bấm giờ.",
+  "intro_en": "Final session.",
+  "items": [
+   {
+    "item": "higher living standards",
+    "pattern": "(higher|rising|better|improved)\\s+(living standards|standards of living)",
+    "vi": "mức sống cao hơn"
+   },
+   {
+    "item": "in material terms",
+    "pattern": "in material terms",
+    "vi": "xét về mặt vật chất"
+   },
+   {
+    "item": "below the poverty line",
+    "pattern": "below the poverty line",
+    "vi": "dưới mức nghèo"
+   },
+   {
+    "item": "lawlessness",
+    "pattern": "lawlessness",
+    "vi": "tình trạng vô pháp luật"
+   },
+   {
+    "item": "in the aggregate",
+    "pattern": "in the aggregate",
+    "vi": "xét tổng thể, cộng dồn lại"
+   },
+   {
+    "item": "a decent job with prospects",
+    "pattern": "decent jobs?( with (good )?prospects)?",
+    "vi": "công việc tử tế, có triển vọng"
+   },
+   {
+    "item": "stunt growth",
+    "pattern": "stunt\\w*[^.]{0,25}?(growth|development)",
+    "vi": "kìm hãm sự phát triển"
+   },
+   {
+    "item": "insular lifestyles",
+    "pattern": "insular (lifestyles?|communities|lives|life)",
+    "vi": "lối sống khép kín"
+   },
+   {
+    "item": "feel disconnected and isolated from",
+    "pattern": "feel\\w*\\s+(\\w+\\s+){0,2}(disconnected|isolated)",
+    "vi": "cảm thấy lạc lõng, cô lập"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "earning power",
+    "pattern": "earning power",
+    "vi": "năng lực kiếm tiền"
+   },
+   {
+    "item": "let alone",
+    "pattern": "let alone",
+    "vi": "huống chi là…"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại tốc độ",
+   "title_en": "Speed retrieval",
+   "purpose_vi": "Gọi lại nhanh là dấu hiệu từ đã đi vào trí nhớ dài hạn.",
+   "instructions_vi": "Điền một mục, không gợi ý, làm thật nhanh.",
+   "instructions_en": "Fast, no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "higher living standards",
+     "text": "Cheap energy has played a key role in raising living ___.",
+     "answers": [
+      "standards"
+     ],
+     "hint": "",
+     "explain_vi": "**raise living standards**."
+    },
+    {
+     "item": "in material terms",
+     "text": "In ___ terms, globalisation has benefited most developing countries.",
+     "answers": [
+      "material",
+      "economic"
+     ],
+     "hint": "",
+     "explain_vi": "**in material / economic terms**."
+    },
+    {
+     "item": "below the poverty line",
+     "text": "Cash transfers can lift families above the poverty ___.",
+     "answers": [
+      "line"
+     ],
+     "hint": "",
+     "explain_vi": "**the poverty line**."
+    },
+    {
+     "item": "lawlessness",
+     "text": "Strong institutions protect citizens from ___ and corruption.",
+     "answers": [
+      "lawlessness"
+     ],
+     "hint": "",
+     "explain_vi": "**lawlessness**."
+    },
+    {
+     "item": "in the aggregate",
+     "text": "Each delay is short, but in the ___ they cost the economy billions.",
+     "answers": [
+      "aggregate"
+     ],
+     "hint": "",
+     "explain_vi": "**in the aggregate**."
+    },
+    {
+     "item": "a decent job with prospects",
+     "text": "Learning English can improve rural students' career ___.",
+     "answers": [
+      "prospects"
+     ],
+     "hint": "",
+     "explain_vi": "**career prospects**."
+    },
+    {
+     "item": "stunt growth",
+     "text": "A lack of investment in research may ___ innovation.",
+     "answers": [
+      "stunt"
+     ],
+     "hint": "",
+     "explain_vi": "**stunt innovation**."
+    },
+    {
+     "item": "insular lifestyles",
+     "text": "Without public spaces, city life can become increasingly ___.",
+     "answers": [
+      "insular"
+     ],
+     "hint": "",
+     "explain_vi": "**become insular**."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "text": "Without community centres, newcomers may feel ___ from local life.",
+     "answers": [
+      "isolated",
+      "disconnected"
+     ],
+     "hint": "",
+     "explain_vi": "**isolated from**."
+    },
+    {
+     "item": "earning power",
+     "text": "Automation may reduce the ___ power of low-skilled workers.",
+     "answers": [
+      "earning"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "let alone",
+     "text": "Many graduates cannot find stable work, ___ alone a career with prospects.",
+     "answers": [
+      "let"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn từ cho ý lập luận",
+   "title_en": "Match ideas to items",
+   "purpose_vi": "Đi từ **ý** đến **từ**, đúng chiều bạn làm khi viết bài.",
+   "instructions_vi": "Chọn mục phù hợp nhất cho mỗi ý.",
+   "instructions_en": "Match each idea to an item.",
+   "left_label": "Idea",
+   "right_label": "Best item",
+   "pairs": [
+    {
+     "item": "higher living standards",
+     "left": "People today are richer and more comfortable.",
+     "right": "higher living standards"
+    },
+    {
+     "item": "in material terms",
+     "left": "Looking only at money and possessions, life is better.",
+     "right": "in material terms"
+    },
+    {
+     "item": "below the poverty line",
+     "left": "They don't earn enough to cover basic needs.",
+     "right": "below the poverty line"
+    },
+    {
+     "item": "lawlessness",
+     "left": "Nobody follows the law and there is no order.",
+     "right": "lawlessness"
+    },
+    {
+     "item": "in the aggregate",
+     "left": "Adding all the small effects together, the impact is big.",
+     "right": "in the aggregate"
+    },
+    {
+     "item": "a decent job with prospects",
+     "left": "A well-paid job where you can get promoted.",
+     "right": "a decent job with prospects"
+    },
+    {
+     "item": "stunt growth",
+     "left": "It stops young people from developing fully.",
+     "right": "stunt growth"
+    },
+    {
+     "item": "insular lifestyles",
+     "left": "People stay at home and rarely mix with others.",
+     "right": "insular lifestyles"
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "left": "They have no real connection with people around them.",
+     "right": "feel disconnected and isolated from"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer check",
+   "purpose_vi": "Dùng từ ở chủ đề mới để từ trở nên linh hoạt.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "higher living standards",
+     "q": "[Technology] The internet has helped to raise living ___ in rural areas.",
+     "options": [
+      "standards",
+      "lines",
+      "aggregates",
+      "prospects of"
+     ],
+     "answer": 0,
+     "explain_vi": "**living standards**."
+    },
+    {
+     "item": "in material terms",
+     "q": "[Globalisation] In ___ terms, many villages have gained from tourism.",
+     "options": [
+      "material",
+      "materialistic",
+      "insular",
+      "aggregate"
+     ],
+     "answer": 0,
+     "explain_vi": "**in material terms**."
+    },
+    {
+     "item": "below the poverty line",
+     "q": "[Ageing] Without pensions, many elderly people would fall ___ the poverty line.",
+     "options": [
+      "below",
+      "under of",
+      "beneath of",
+      "in"
+     ],
+     "answer": 0,
+     "explain_vi": "**below**."
+    },
+    {
+     "item": "lawlessness",
+     "q": "[Technology] Critics describe parts of the internet as a zone of ___.",
+     "options": [
+      "lawlessness",
+      "living standards",
+      "prospects",
+      "aggregate"
+     ],
+     "answer": 0,
+     "explain_vi": "**lawlessness**."
+    },
+    {
+     "item": "in the aggregate",
+     "q": "[Transport] Each car adds little pollution, but in the ___ the impact is enormous.",
+     "options": [
+      "aggregate",
+      "material terms",
+      "lawlessness",
+      "prospects"
+     ],
+     "answer": 0,
+     "explain_vi": "**in the aggregate**."
+    },
+    {
+     "item": "a decent job with prospects",
+     "q": "[Education] A degree no longer guarantees ___.",
+     "options": [
+      "a decent job with prospects",
+      "a decent job with prospect",
+      "a decent work with prospects",
+      "decent prospects job"
+     ],
+     "answer": 0,
+     "explain_vi": "*job* đếm được; *prospects* số nhiều."
+    },
+    {
+     "item": "stunt growth",
+     "q": "[Environment] Air pollution can ___ the lung development of children.",
+     "options": [
+      "stunt",
+      "stun",
+      "lift",
+      "aggregate"
+     ],
+     "answer": 0,
+     "explain_vi": "**stunt development**."
+    },
+    {
+     "item": "insular lifestyles",
+     "q": "[Cities] High-rise living may encourage ___ lifestyles.",
+     "options": [
+      "insular",
+      "decent",
+      "aggregate",
+      "stunted"
+     ],
+     "answer": 0,
+     "explain_vi": "**insular lifestyles**."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "q": "[Ageing] Many pensioners feel ___ from society after retirement.",
+     "options": [
+      "disconnected",
+      "endorsed",
+      "aggregated",
+      "stunted"
+     ],
+     "answer": 0,
+     "explain_vi": "**feel disconnected from**."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 5,
+   "title_vi": "Viết lại ở chủ đề mới",
+   "title_en": "Transfer rewrite",
+   "purpose_vi": "Tự sản xuất ở ngữ cảnh mới.",
+   "instructions_vi": "Viết lại bằng mục được yêu cầu.",
+   "instructions_en": "Rewrite with the required item.",
+   "questions": [
+    {
+     "item": "stunt growth",
+     "source": "[Economy] Heavy regulations can stop small businesses from growing.",
+     "task_vi": "Chủ đề Kinh tế: dùng *stunt growth*.",
+     "must_use": [
+      {
+       "label": "stunt …",
+       "pattern": "stunt\\w*[^.]{0,25}?(growth|development)"
+      }
+     ],
+     "models": [
+      "Excessive regulation can stunt the growth of small businesses.",
+      "Heavy red tape may stunt small business growth."
+     ],
+     "explain_vi": "*red tape* là thủ tục hành chính rườm rà."
+    },
+    {
+     "item": "below the poverty line",
+     "source": "[Ageing] Many old people do not have enough money for basic needs.",
+     "task_vi": "Chủ đề Người cao tuổi: dùng *below the poverty line*.",
+     "must_use": [
+      {
+       "label": "below the poverty line",
+       "pattern": "below the poverty line"
+      }
+     ],
+     "models": [
+      "Many elderly people live below the poverty line.",
+      "A large number of pensioners live below the poverty line."
+     ],
+     "explain_vi": "*pensioners* là người hưởng lương hưu."
+    },
+    {
+     "item": "in the aggregate",
+     "source": "[Environment] One person's plastic is small, but all of it together is a huge problem.",
+     "task_vi": "Chủ đề Môi trường: dùng *in the aggregate*.",
+     "must_use": [
+      {
+       "label": "in the aggregate",
+       "pattern": "in the aggregate"
+      }
+     ],
+     "models": [
+      "One person's plastic waste may be small, but in the aggregate it is a huge problem.",
+      "Individually, plastic use seems trivial; in the aggregate, it is a major environmental threat."
+     ],
+     "explain_vi": "Đối lập *individually* với *in the aggregate*."
+    },
+    {
+     "item": "lawlessness",
+     "source": "[Technology] There are no rules on some parts of the internet.",
+     "task_vi": "Chủ đề Công nghệ: dùng *lawlessness / lawless*.",
+     "must_use": [
+      {
+       "label": "lawless…",
+       "pattern": "lawless\\w*"
+      }
+     ],
+     "models": [
+      "Some parts of the internet are characterised by lawlessness.",
+      "Some corners of the internet remain largely lawless."
+     ],
+     "explain_vi": "*lawless* (adj) cũng được."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối bộ: dùng từ đúng, nhanh và tự nhiên. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer and write.",
+   "task_en": "Some people believe that people today are happier than people in the past. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words) developing ONE clear argument.",
+   "task_vi": "Dùng ít nhất 5 mục của bộ **một cách tự nhiên** và ít nhất 2 cấu trúc đã học.",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục, đúng collocation",
+    "Không câu nào chứa quá 2 mục",
+    "Có ≥ 2 cấu trúc đã học",
+    "Có 1 ý chính, giải thích và ví dụ"
+   ],
+   "model": "Admittedly, most people today enjoy far [[higher living standards]] than their ancestors. A century ago, a large proportion of the population lived [[below the poverty line]], and many communities were plagued by disease and [[lawlessness]]. In material terms, therefore, the improvement is undeniable. Yet greater comfort has not necessarily produced greater happiness. As economies become more competitive, young adults face intense pressure to secure [[a decent job with prospects]], and those who struggle often experience anxiety that can [[stunt]] their personal [[growth]]. At the same time, smartphones and streaming services tend to promote [[insular lifestyles]], leaving many people [[feeling disconnected and isolated from]] the neighbours and relatives who once formed the backbone of their social lives. Each of these pressures may seem minor on its own, but [[in the aggregate]] they help to explain why rates of depression have risen in many wealthy countries despite unprecedented prosperity. Happiness, it seems, depends less on what people own than on the security and relationships that modern life too often erodes.",
+   "model_note_vi": "Bài mẫu dùng 8 mục. Có 2 cấu trúc chính: *As economies become…* (xu hướng song song) và *, leaving many people…* (phân từ chỉ kết quả). Ý *in material terms* được dùng lại ở dạng câu ngắn để chuyển ý."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

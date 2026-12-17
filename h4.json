@@ -1,0 +1,478 @@
+{
+ "meta": {
+  "topic_en": "Books versus digital media set H",
+  "topic_vi": "Sách & phương tiện số trong giáo dục",
+  "cycle": "H",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "indigo",
+  "intro_vi": "Buổi cuối bộ: gọi lại nhanh, dùng ở chủ đề mới, và viết đoạn thân bài có bấm giờ.",
+  "intro_en": "Final session.",
+  "items": [
+   {
+    "item": "technology-based alternatives",
+    "pattern": "(technology-based|digital|technological) alternatives",
+    "vi": "các phương án thay thế dựa trên công nghệ"
+   },
+   {
+    "item": "a grasp of",
+    "pattern": "grasp of",
+    "vi": "sự nắm vững, hiểu rõ"
+   },
+   {
+    "item": "prove difficult to",
+    "pattern": "prov\\w*\\s+(\\w+\\s+)?(difficult|hard|challenging)(\\s+(for\\s+\\w+\\s+)?to)?",
+    "vi": "hóa ra khó (làm gì)"
+   },
+   {
+    "item": "the acquisition of",
+    "pattern": "acquisition of|acquir\\w*",
+    "vi": "sự tiếp thu (kỹ năng, kiến thức)"
+   },
+   {
+    "item": "attention span",
+    "pattern": "attention spans?",
+    "vi": "khả năng duy trì sự tập trung"
+   },
+   {
+    "item": "attention to detail",
+    "pattern": "attention to detail\\b",
+    "vi": "sự tỉ mỉ, chú ý tiểu tiết"
+   },
+   {
+    "item": "be sidetracked by",
+    "pattern": "sidetrack\\w*",
+    "vi": "bị xao nhãng bởi"
+   },
+   {
+    "item": "prolonged exposure to",
+    "pattern": "prolonged exposure to",
+    "vi": "tiếp xúc kéo dài với"
+   },
+   {
+    "item": "not without flaws",
+    "pattern": "not without (its |their )?(flaws|drawbacks|problems)",
+    "vi": "không phải không có khuyết điểm"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   },
+   {
+    "item": "structured access to",
+    "pattern": "structured access to",
+    "vi": "quyền tiếp cận có hệ thống"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại tốc độ",
+   "title_en": "Speed retrieval",
+   "purpose_vi": "Gọi lại nhanh là dấu hiệu từ đã đi vào trí nhớ dài hạn.",
+   "instructions_vi": "Điền một mục, không gợi ý, làm thật nhanh.",
+   "instructions_en": "Fast, no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "text": "Virtual museum tours are a popular ___ alternative to school trips.",
+     "answers": [
+      "technology-based",
+      "digital"
+     ],
+     "hint": "",
+     "explain_vi": "**technology-based alternative**."
+    },
+    {
+     "item": "a grasp of",
+     "text": "Games can help children develop a ___ of basic maths.",
+     "answers": [
+      "grasp"
+     ],
+     "hint": "",
+     "explain_vi": "**a grasp of**."
+    },
+    {
+     "item": "prove difficult to",
+     "text": "Funding free university education could ___ extremely costly.",
+     "answers": [
+      "prove"
+     ],
+     "hint": "",
+     "explain_vi": "**prove costly**."
+    },
+    {
+     "item": "the acquisition of",
+     "text": "Immersion is widely seen as the fastest route to the ___ of a language.",
+     "answers": [
+      "acquisition"
+     ],
+     "hint": "",
+     "explain_vi": "**the acquisition of**."
+    },
+    {
+     "item": "attention span",
+     "text": "Fast-paced editing in films may reduce viewers' attention ___.",
+     "answers": [
+      "spans"
+     ],
+     "hint": "",
+     "explain_vi": "**attention spans**."
+    },
+    {
+     "item": "attention to detail",
+     "text": "Model-building teaches children patience and ___ to detail.",
+     "answers": [
+      "attention"
+     ],
+     "hint": "",
+     "explain_vi": "**attention to detail**."
+    },
+    {
+     "item": "be sidetracked by",
+     "text": "Online learners can easily be ___ by social media.",
+     "answers": [
+      "sidetracked"
+     ],
+     "hint": "",
+     "explain_vi": "**sidetracked by**."
+    },
+    {
+     "item": "prolonged exposure to",
+     "text": "Prolonged exposure ___ violent media may desensitise children.",
+     "answers": [
+      "to"
+     ],
+     "hint": "",
+     "explain_vi": "**exposure to**."
+    },
+    {
+     "item": "not without flaws",
+     "text": "Remote learning, though flexible, is not ___ drawbacks.",
+     "answers": [
+      "without"
+     ],
+     "hint": "",
+     "explain_vi": "**not without drawbacks**."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "text": "Screens in class should strengthen rather than ___ literacy.",
+     "answers": [
+      "undermine"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    },
+    {
+     "item": "structured access to",
+     "text": "Schools give children ___ access to reading.",
+     "answers": [
+      "structured"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn từ cho ý lập luận",
+   "title_en": "Match ideas to items",
+   "purpose_vi": "Đi từ **ý** đến **từ**, đúng chiều bạn làm khi viết bài.",
+   "instructions_vi": "Chọn mục phù hợp nhất cho mỗi ý.",
+   "instructions_en": "Match each idea to an item.",
+   "left_label": "Idea",
+   "right_label": "Best item",
+   "pairs": [
+    {
+     "item": "technology-based alternatives",
+     "left": "Using films and games instead of books.",
+     "right": "technology-based alternatives"
+    },
+    {
+     "item": "a grasp of",
+     "left": "Understanding the main ideas of a subject well.",
+     "right": "a grasp of"
+    },
+    {
+     "item": "prove difficult to",
+     "left": "It turns out to be hard to understand.",
+     "right": "prove difficult to"
+    },
+    {
+     "item": "the acquisition of",
+     "left": "The process of learning and gaining a new skill.",
+     "right": "the acquisition of"
+    },
+    {
+     "item": "attention span",
+     "left": "How long someone can focus before losing interest.",
+     "right": "attention span"
+    },
+    {
+     "item": "attention to detail",
+     "left": "Being very careful about small things.",
+     "right": "attention to detail"
+    },
+    {
+     "item": "be sidetracked by",
+     "left": "Students stop focusing because something else catches their eye.",
+     "right": "be sidetracked by"
+    },
+    {
+     "item": "prolonged exposure to",
+     "left": "Being in contact with something for many hours.",
+     "right": "prolonged exposure to"
+    },
+    {
+     "item": "not without flaws",
+     "left": "It's good overall, but it does have some weaknesses.",
+     "right": "not without flaws"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer check",
+   "purpose_vi": "Dùng từ ở chủ đề mới để từ trở nên linh hoạt.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "q": "[Transport] Video calls are a greener ___ to business travel.",
+     "options": [
+      "alternative",
+      "attention span",
+      "grasp",
+      "acquisition"
+     ],
+     "answer": 0,
+     "explain_vi": "**an alternative to**."
+    },
+    {
+     "item": "a grasp of",
+     "q": "[Economy] Few citizens have a firm ___ of inflation.",
+     "options": [
+      "grasp",
+      "span",
+      "flaw",
+      "exposure"
+     ],
+     "answer": 0,
+     "explain_vi": "**grasp of**."
+    },
+    {
+     "item": "prove difficult to",
+     "q": "[Environment] Banning cars from city centres may ___ to enforce.",
+     "options": [
+      "prove difficult",
+      "prove difficulty",
+      "prove difficult for",
+      "difficult prove"
+     ],
+     "answer": 0,
+     "explain_vi": "**prove difficult to**."
+    },
+    {
+     "item": "the acquisition of",
+     "q": "[Work] On-the-job training speeds up the ___ of practical skills.",
+     "options": [
+      "acquisition",
+      "exposure",
+      "alternative",
+      "flaw"
+     ],
+     "answer": 0,
+     "explain_vi": "**acquisition of**."
+    },
+    {
+     "item": "attention span",
+     "q": "[Media] Short-form video is blamed for shrinking ___.",
+     "options": [
+      "attention spans",
+      "concentration spans",
+      "grasps",
+      "acquisitions"
+     ],
+     "answer": 0,
+     "explain_vi": "**attention spans**."
+    },
+    {
+     "item": "attention to detail",
+     "q": "[Work] Engineering jobs demand great ___.",
+     "options": [
+      "attention to detail",
+      "attention to details",
+      "detail attention",
+      "attentions to detail"
+     ],
+     "answer": 0,
+     "explain_vi": "**attention to detail**."
+    },
+    {
+     "item": "be sidetracked by",
+     "q": "[Work] Remote workers are often ___ by household tasks.",
+     "options": [
+      "sidetracked",
+      "sidelined",
+      "proved",
+      "acquired"
+     ],
+     "answer": 0,
+     "explain_vi": "**sidetracked by**."
+    },
+    {
+     "item": "prolonged exposure to",
+     "q": "[Environment] Prolonged ___ to traffic noise affects mental health.",
+     "options": [
+      "exposure",
+      "acquisition",
+      "alternative",
+      "grasp"
+     ],
+     "answer": 0,
+     "explain_vi": "**prolonged exposure to**."
+    },
+    {
+     "item": "not without flaws",
+     "q": "[Technology] Self-driving cars are not ___ their flaws.",
+     "options": [
+      "without",
+      "within",
+      "with",
+      "out of"
+     ],
+     "answer": 0,
+     "explain_vi": "**not without**."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 5,
+   "title_vi": "Viết lại ở chủ đề mới",
+   "title_en": "Transfer rewrite",
+   "purpose_vi": "Tự sản xuất ở ngữ cảnh mới.",
+   "instructions_vi": "Viết lại bằng mục được yêu cầu.",
+   "instructions_en": "Rewrite with the required item.",
+   "questions": [
+    {
+     "item": "attention span",
+     "source": "[Media] Short videos are making it hard for people to focus for long.",
+     "task_vi": "Chủ đề Truyền thông: dùng *attention span*.",
+     "must_use": [
+      {
+       "label": "attention span",
+       "pattern": "attention spans?"
+      }
+     ],
+     "models": [
+      "Short-form videos are shortening people's attention spans.",
+      "Short videos may be eroding viewers' attention spans."
+     ],
+     "explain_vi": "*shorten / erode attention spans*."
+    },
+    {
+     "item": "attention to detail",
+     "source": "[Work] Nurses must notice every small thing when giving medicine.",
+     "task_vi": "Chủ đề Công việc: dùng *attention to detail*.",
+     "must_use": [
+      {
+       "label": "attention to detail",
+       "pattern": "attention to detail\\b"
+      }
+     ],
+     "models": [
+      "Nurses need meticulous attention to detail when administering medicine."
+     ],
+     "explain_vi": "*administer medicine* là cho dùng thuốc."
+    },
+    {
+     "item": "a grasp of",
+     "source": "[Economy] Many young adults do not understand how loans work.",
+     "task_vi": "Chủ đề Kinh tế: dùng *a grasp of*.",
+     "must_use": [
+      {
+       "label": "grasp of",
+       "pattern": "grasp of"
+      }
+     ],
+     "models": [
+      "Many young adults lack a basic grasp of how loans work.",
+      "Many young people have only a weak grasp of borrowing and interest."
+     ],
+     "explain_vi": "*lack a grasp of*."
+    },
+    {
+     "item": "technology-based alternatives",
+     "source": "[Health] Apps are being used instead of some visits to the doctor.",
+     "task_vi": "Chủ đề Y tế: dùng *technology-based alternatives*.",
+     "must_use": [
+      {
+       "label": "alternatives",
+       "pattern": "(technology-based|digital|technological) alternatives"
+      }
+     ],
+     "models": [
+      "Health apps are becoming technology-based alternatives to some GP visits.",
+      "Digital alternatives to routine doctor visits are spreading rapidly."
+     ],
+     "explain_vi": "*GP* là bác sĩ đa khoa."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối bộ: dùng từ đúng, nhanh và tự nhiên. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer and write.",
+   "task_en": "Some people believe that children learn more effectively from digital media than from books. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words) developing ONE clear argument.",
+   "task_vi": "Dùng ít nhất 5 mục của bộ **một cách tự nhiên** và ít nhất 2 cấu trúc đã học.",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục, đúng collocation",
+    "Không câu nào chứa quá 2 mục",
+    "Có ≥ 2 cấu trúc đã học",
+    "Có 1 ý chính, giải thích và ví dụ"
+   ],
+   "model": "Admittedly, [[technology-based alternatives]] such as educational videos can make abstract ideas vivid, and an animated simulation may deepen a child's [[grasp of]] a scientific process that a printed diagram renders static. Nevertheless, books remain uniquely effective in developing the habits on which learning depends. Reading a sustained text gradually lengthens children's [[attention spans]] and sharpens their [[attention to detail]], whereas learners working on screens are easily [[sidetracked by]] notifications, adverts and autoplay features. Moreover, carefully designed textbooks support the step-by-step [[acquisition of]] skills, such as grammar or arithmetic, in a way that fragmented online content may [[prove difficult to]] replicate. There are also health considerations: [[prolonged exposure to]] screens has been linked to poor sleep and eyesight problems in young children. Digital media, then, are valuable but [[not without flaws]], and they are best used to supplement rather than replace printed materials.",
+   "model_note_vi": "Bài mẫu dùng đủ 9 mục, không câu nào có quá 2 mục. Có 2 cấu trúc: *, whereas …* (đối lập) và *supplement rather than replace* (khung đối lập kiểu bộ D). Lập luận: nhượng bộ → luận điểm chính → cơ chế → bằng chứng sức khỏe → kết luận cân bằng."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

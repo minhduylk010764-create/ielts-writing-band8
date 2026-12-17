@@ -1,0 +1,528 @@
+{
+ "meta": {
+  "topic_en": "Books versus digital media set H",
+  "topic_vi": "Sách & phương tiện số trong giáo dục",
+  "cycle": "H",
+  "total_cycles": 2,
+  "session": 3,
+  "total_sessions": 4,
+  "day": 4,
+  "title_vi": "Sản xuất có kiểm soát + cấu trúc",
+  "title_en": "Controlled production with structures",
+  "theme": "indigo",
+  "intro_vi": "Ghép các mục vào cấu trúc band 8, soát lỗi lần hai và viết đoạn ngắn.",
+  "intro_en": "Combine, check, write.",
+  "items": [
+   {
+    "item": "technology-based alternatives",
+    "pattern": "(technology-based|digital|technological) alternatives",
+    "vi": "các phương án thay thế dựa trên công nghệ"
+   },
+   {
+    "item": "a grasp of",
+    "pattern": "grasp of",
+    "vi": "sự nắm vững, hiểu rõ"
+   },
+   {
+    "item": "prove difficult to",
+    "pattern": "prov\\w*\\s+(\\w+\\s+)?(difficult|hard|challenging)(\\s+(for\\s+\\w+\\s+)?to)?",
+    "vi": "hóa ra khó (làm gì)"
+   },
+   {
+    "item": "the acquisition of",
+    "pattern": "acquisition of|acquir\\w*",
+    "vi": "sự tiếp thu (kỹ năng, kiến thức)"
+   },
+   {
+    "item": "attention span",
+    "pattern": "attention spans?",
+    "vi": "khả năng duy trì sự tập trung"
+   },
+   {
+    "item": "attention to detail",
+    "pattern": "attention to detail\\b",
+    "vi": "sự tỉ mỉ, chú ý tiểu tiết"
+   },
+   {
+    "item": "be sidetracked by",
+    "pattern": "sidetrack\\w*",
+    "vi": "bị xao nhãng bởi"
+   },
+   {
+    "item": "prolonged exposure to",
+    "pattern": "prolonged exposure to",
+    "vi": "tiếp xúc kéo dài với"
+   },
+   {
+    "item": "not without flaws",
+    "pattern": "not without (its |their )?(flaws|drawbacks|problems)",
+    "vi": "không phải không có khuyết điểm"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   },
+   {
+    "item": "structured access to",
+    "pattern": "structured access to",
+    "vi": "quyền tiếp cận có hệ thống"
+   },
+   {
+    "item": "cultivate technical competence",
+    "pattern": "cultivat\\w*\\s+(\\w+\\s+){0,2}competence",
+    "vi": "trau dồi năng lực chuyên môn"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 6,
+   "title_vi": "Gọi lại không gợi ý + ôn xen kẽ",
+   "title_en": "No-hint retrieval + review",
+   "purpose_vi": "Trộn từ mới với từ cũ giúp bạn chọn đúng giữa nhiều lựa chọn.",
+   "instructions_vi": "Điền một mục của bộ này hoặc của các bộ trước. Không có gợi ý.",
+   "instructions_en": "Fill in; no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "text": "E-books are a cheaper alternative ___ printed books.",
+     "answers": [
+      "to"
+     ],
+     "hint": "",
+     "explain_vi": "**alternative to**."
+    },
+    {
+     "item": "a grasp of",
+     "text": "Without a firm ___ of statistics, students misread research.",
+     "answers": [
+      "grasp"
+     ],
+     "hint": "",
+     "explain_vi": "**a firm grasp of**."
+    },
+    {
+     "item": "prove difficult to",
+     "text": "Banning phones in schools may ___ difficult in practice.",
+     "answers": [
+      "prove"
+     ],
+     "hint": "",
+     "explain_vi": "**prove difficult**."
+    },
+    {
+     "item": "the acquisition of",
+     "text": "Second-language ___ is faster in early childhood.",
+     "answers": [
+      "acquisition"
+     ],
+     "hint": "",
+     "explain_vi": "**language acquisition**."
+    },
+    {
+     "item": "attention span",
+     "text": "Teachers complain that pupils now have shorter attention ___.",
+     "answers": [
+      "spans"
+     ],
+     "hint": "",
+     "explain_vi": "**attention spans**."
+    },
+    {
+     "item": "attention to detail",
+     "text": "Employers value graduates who show strong attention to ___.",
+     "answers": [
+      "detail"
+     ],
+     "hint": "",
+     "explain_vi": "**attention to detail**."
+    },
+    {
+     "item": "be sidetracked by",
+     "text": "Pupils working on tablets are frequently ___ by pop-up adverts.",
+     "answers": [
+      "sidetracked"
+     ],
+     "hint": "",
+     "explain_vi": "**sidetracked by**."
+    },
+    {
+     "item": "prolonged exposure to",
+     "text": "Prolonged ___ to air pollution increases the risk of asthma.",
+     "answers": [
+      "exposure"
+     ],
+     "hint": "",
+     "explain_vi": "**prolonged exposure to**."
+    },
+    {
+     "item": "not without flaws",
+     "text": "Standardised testing is efficient but not ___ its drawbacks.",
+     "answers": [
+      "without"
+     ],
+     "hint": "",
+     "explain_vi": "**not without**."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "text": "Technology should strengthen rather than ___ reading habits.",
+     "answers": [
+      "undermine"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    },
+    {
+     "item": "structured access to",
+     "text": "Libraries provide ___ access to knowledge.",
+     "answers": [
+      "structured"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    },
+    {
+     "item": "cultivate technical competence",
+     "text": "Coding classes ___ technical competence early.",
+     "answers": [
+      "cultivate"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "structures",
+   "minutes": 3,
+   "title_vi": "Cấu trúc cho bộ này",
+   "title_en": "Structures",
+   "purpose_vi": "Cấu trúc phục vụ lập luận, không phải để làm câu trông phức tạp.",
+   "instructions_vi": "Đọc công thức, ví dụ và lỗi hay gặp.",
+   "instructions_en": "Study.",
+   "cards": [
+    {
+     "name_en": "…, while + clause (contrast)",
+     "name_vi": "Đối lập với while",
+     "form": "S + V …, while + S + V …",
+     "function_vi": "Đặt hai mặt cạnh nhau trong một câu (có trong bài mẫu).",
+     "example": "Videos make experiments vivid, while textbook diagrams may [[prove difficult to]] understand.",
+     "pitfall_vi": "*while* ở giữa câu mang nghĩa 'trong khi đó' (đối lập), cần dấu phẩy."
+    },
+    {
+     "name_en": "Rather than relying on …, the optimal approach would be …",
+     "name_vi": "Đề xuất giải pháp cân bằng",
+     "form": "Rather than + V-ing …, the optimal approach would be to V …",
+     "function_vi": "Câu chốt kiểu 'kết hợp cả hai' (có trong bài mẫu).",
+     "example": "Rather than relying entirely on [[technology-based alternatives]], the optimal approach would be to combine them with books.",
+     "pitfall_vi": "Sau *Rather than* ở đầu câu dùng V-ing."
+    },
+    {
+     "name_en": "With + N + V-ing (accompanying)",
+     "name_vi": "Cấu trúc with + N + V-ing",
+     "form": "S + V …, with + N + V-ing / adj …",
+     "function_vi": "Thêm chi tiết hoặc hệ quả mà không cần mệnh đề mới (có trong bài mẫu).",
+     "example": "Screens are everywhere, with [[prolonged exposure to]] them affecting children's eyesight.",
+     "pitfall_vi": "Sau N là V-ing, không phải động từ chia thì."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Ghép câu: từ + cấu trúc",
+   "title_en": "Combine: item + structure",
+   "purpose_vi": "Xử lý cùng lúc từ vựng và ngữ pháp.",
+   "instructions_vi": "Ghép theo đúng cấu trúc và từ được yêu cầu.",
+   "instructions_en": "Combine.",
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "source": "(1) Schools should not rely only on digital tools. (2) The best approach is to use them together with books.",
+     "task_vi": "Ghép bằng *Rather than relying …, the optimal approach would be …*.",
+     "must_use": [
+      {
+       "label": "Rather than relying",
+       "pattern": "^\\s*rather than relying\\b"
+      },
+      {
+       "label": "alternatives",
+       "pattern": "(technology-based|digital|technological) alternatives|digital tools"
+      }
+     ],
+     "models": [
+      "Rather than relying entirely on technology-based alternatives, the optimal approach would be to combine them with books."
+     ],
+     "explain_vi": "Câu chốt kiểu kết hợp cả hai."
+    },
+    {
+     "item": "prove difficult to",
+     "source": "(1) Videos show experiments clearly. (2) Textbook descriptions may be hard to understand.",
+     "task_vi": "Ghép bằng *, while …* và dùng *prove difficult to*.",
+     "must_use": [
+      {
+       "label": ", while",
+       "pattern": ",\\s*while\\b"
+      },
+      {
+       "label": "prove difficult",
+       "pattern": "prov\\w*\\s+(\\w+\\s+)?(difficult|hard|challenging)"
+      }
+     ],
+     "models": [
+      "Videos show experiments clearly, while textbook descriptions may prove difficult to understand."
+     ],
+     "explain_vi": "Hai mặt đối lập trong một câu."
+    },
+    {
+     "item": "prolonged exposure to",
+     "source": "(1) Many children use screens for hours. (2) This damages their eyesight.",
+     "task_vi": "Ghép bằng *, with …* và dùng *prolonged exposure to*.",
+     "must_use": [
+      {
+       "label": ", with",
+       "pattern": ",\\s*with\\b"
+      },
+      {
+       "label": "prolonged exposure to",
+       "pattern": "prolonged exposure to"
+      }
+     ],
+     "models": [
+      "Many children use screens for hours, with prolonged exposure to them damaging their eyesight."
+     ],
+     "explain_vi": "*with + N + V-ing*."
+    },
+    {
+     "item": "not without flaws",
+     "source": "(1) Digital tools make lessons more stimulating. (2) They have weaknesses.",
+     "task_vi": "Ghép bằng *Although …,* và dùng *not without flaws*.",
+     "must_use": [
+      {
+       "label": "Although",
+       "pattern": "^\\s*although\\b"
+      },
+      {
+       "label": "not without",
+       "pattern": "not without (its |their )?(flaws|drawbacks|problems)"
+      }
+     ],
+     "models": [
+      "Although digital tools make lessons more stimulating, they are not without flaws."
+     ],
+     "explain_vi": "Câu kết bài chuẩn."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Câu nào tự nhiên hơn?",
+   "title_en": "Which version sounds more natural?",
+   "purpose_vi": "Chính xác quan trọng hơn hoa mỹ.",
+   "instructions_vi": "Chọn câu tốt hơn.",
+   "instructions_en": "Choose the better version.",
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Online courses are a flexible alternative to campus study.",
+      "Online courses are a flexible alternative for campus study."
+     ],
+     "answer": 0,
+     "explain_vi": "*alternative to*."
+    },
+    {
+     "item": "a grasp of",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "She has a firm grasp of economics.",
+      "She has a firm grasp on of economics."
+     ],
+     "answer": 0,
+     "explain_vi": "*grasp of*."
+    },
+    {
+     "item": "prove difficult to",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The task proved harder than expected.",
+      "The task proved harder than expected to be done of."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 lủng củng."
+    },
+    {
+     "item": "the acquisition of",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Books support the acquisition of reading skills.",
+      "Books support the acquisition for reading skills."
+     ],
+     "answer": 0,
+     "explain_vi": "*acquisition of*."
+    },
+    {
+     "item": "attention span",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Social media may shorten attention spans.",
+      "Social media may shorten concentration spans."
+     ],
+     "answer": 0,
+     "explain_vi": "*attention spans*."
+    },
+    {
+     "item": "attention to detail",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Her attention to detail impressed the examiners.",
+      "Her attention to details impressed the examiners."
+     ],
+     "answer": 0,
+     "explain_vi": "*detail* không đếm được."
+    },
+    {
+     "item": "be sidetracked by",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Students are easily sidetracked by phones.",
+      "Students are easily sidetracked from by phones."
+     ],
+     "answer": 0,
+     "explain_vi": "*sidetracked by*."
+    },
+    {
+     "item": "prolonged exposure to",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Prolonged exposure to sunlight can damage skin.",
+      "Prolonged exposure of sunlight can damage skin."
+     ],
+     "answer": 0,
+     "explain_vi": "*exposure to*."
+    },
+    {
+     "item": "not without flaws",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The plan is promising, though not without flaws.",
+      "The plan is promising, though not without of flaws."
+     ],
+     "answer": 0,
+     "explain_vi": "Không có *of*."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "judge",
+   "minutes": 4,
+   "title_vi": "Soát lỗi lần hai",
+   "title_en": "Natural or not? (round 2)",
+   "purpose_vi": "Ngữ cảnh mới, lỗi tinh vi hơn.",
+   "instructions_vi": "Quyết định câu có tự nhiên không.",
+   "instructions_en": "Natural or not?",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "sentence": "Video games can serve as an occasional alternative to worksheets.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn (từ bài mẫu)."
+    },
+    {
+     "item": "a grasp of",
+     "sentence": "Many voters have only a weak grasp of how taxes are spent.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "prove difficult to",
+     "sentence": "Students prove difficult to concentrate during long lectures.",
+     "natural": false,
+     "explain_vi": "Chủ ngữ phải là thứ khó, không phải người.",
+     "fix": "Long lectures can make it difficult for students to concentrate."
+    },
+    {
+     "item": "the acquisition of",
+     "sentence": "Apprenticeships allow young people to acquire practical skills on the job.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "attention span",
+     "sentence": "Short lessons suit young children with limited attention spans.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "attention to detail",
+     "sentence": "Accountants need strong attention to detail.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "be sidetracked by",
+     "sentence": "Politicians often get sidetracked by minor scandals.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "prolonged exposure to",
+     "sentence": "Children are increasingly exposed to online advertising.",
+     "natural": true,
+     "explain_vi": "*be exposed to*: câu chuẩn."
+    },
+    {
+     "item": "not without flaws",
+     "sentence": "Democracy is not without its problems.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "write",
+   "minutes": 5,
+   "title_vi": "Viết câu chủ đề + triển khai",
+   "title_en": "Topic sentence + development",
+   "purpose_vi": "Bạn tự chọn từ và cấu trúc cho ý của chính mình.",
+   "instructions_vi": "Viết 1 câu chủ đề và 2–3 câu triển khai. Thầy sẽ chấm phần này.",
+   "instructions_en": "Write; your teacher will mark this.",
+   "task_en": "Should children be allowed to use tablets in primary school classrooms? Write a topic sentence and 2–3 supporting sentences (70–100 words). Use at least 3 items from set H and 1 structure from Section 2.",
+   "task_vi": "",
+   "word_min": 70,
+   "word_max": 100,
+   "timer_minutes": 6,
+   "target_min": 3,
+   "checklist": [
+    "Dùng ≥ 3 mục của bộ, đúng collocation",
+    "Có ≥ 1 cấu trúc của Phần 2",
+    "Không câu nào chứa quá 2 mục"
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

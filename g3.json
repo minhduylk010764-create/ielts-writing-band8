@@ -1,0 +1,494 @@
+{
+ "meta": {
+  "topic_en": "Technology and free time set G",
+  "topic_vi": "Công nghệ & thời gian rảnh",
+  "cycle": "G",
+  "total_cycles": 2,
+  "session": 3,
+  "total_sessions": 4,
+  "day": 4,
+  "title_vi": "Sản xuất có kiểm soát + cấu trúc",
+  "title_en": "Controlled production with structures",
+  "theme": "ocean",
+  "intro_vi": "Ghép các mục vào cấu trúc band 8, soát lỗi lần hai và viết đoạn ngắn.",
+  "intro_en": "Combine, check, write.",
+  "items": [
+   {
+    "item": "free up time",
+    "pattern": "free\\w*\\s+up\\b|free\\w*\\s+(\\w+\\s+){0,3}up\\b",
+    "vi": "giải phóng thời gian"
+   },
+   {
+    "item": "liberate … from",
+    "pattern": "liberat\\w*[^.]{0,40}?\\bfrom\\b",
+    "vi": "giải phóng ai khỏi"
+   },
+   {
+    "item": "augmented by",
+    "pattern": "augment\\w*",
+    "vi": "được tăng cường (bởi)"
+   },
+   {
+    "item": "the integration of … into",
+    "pattern": "integrat\\w*",
+    "vi": "sự tích hợp … vào"
+   },
+   {
+    "item": "supposedly",
+    "pattern": "supposedly",
+    "vi": "được cho là (nhưng chưa chắc)"
+   },
+   {
+    "item": "dedicate … to",
+    "pattern": "dedicat\\w*[^.]{0,40}?\\bto\\b",
+    "vi": "dành (thời gian, nguồn lực) cho"
+   },
+   {
+    "item": "work expands to fill the time available",
+    "pattern": "expand\\w*\\s+to fill",
+    "vi": "việc cứ phình ra lấp đầy thời gian (định luật Parkinson)"
+   },
+   {
+    "item": "with regard to",
+    "pattern": "with regard to|in regard to|regarding",
+    "vi": "xét về, đối với"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "come at the expense of",
+    "pattern": "c(ome|omes|ame|oming)\\s+at the expense of",
+    "vi": "đánh đổi bằng việc làm tổn hại X"
+   },
+   {
+    "item": "earning power",
+    "pattern": "earning power",
+    "vi": "năng lực kiếm tiền"
+   },
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 6,
+   "title_vi": "Gọi lại không gợi ý + ôn xen kẽ",
+   "title_en": "No-hint retrieval + review",
+   "purpose_vi": "Trộn từ mới với từ cũ giúp bạn chọn đúng giữa nhiều lựa chọn.",
+   "instructions_vi": "Điền một mục của bộ này hoặc của các bộ trước. Không có gợi ý.",
+   "instructions_en": "Fill in; no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "free up time",
+     "text": "Ready meals may ___ up time, but often at the expense of nutrition.",
+     "answers": [
+      "free"
+     ],
+     "hint": "",
+     "explain_vi": "**free up time**."
+    },
+    {
+     "item": "liberate … from",
+     "text": "Automation promises to ___ workers from repetitive tasks.",
+     "answers": [
+      "liberate"
+     ],
+     "hint": "",
+     "explain_vi": "**liberate from**."
+    },
+    {
+     "item": "augmented by",
+     "text": "Many freelancers ___ their income with online tutoring.",
+     "answers": [
+      "augment"
+     ],
+     "hint": "",
+     "explain_vi": "**augment one's income**."
+    },
+    {
+     "item": "the integration of … into",
+     "text": "Immigrants' ___ into local communities depends on language support.",
+     "answers": [
+      "integration"
+     ],
+     "hint": "",
+     "explain_vi": "**integration into**."
+    },
+    {
+     "item": "supposedly",
+     "text": "Smart devices were ___ designed to make life simpler.",
+     "answers": [
+      "supposedly"
+     ],
+     "hint": "",
+     "explain_vi": "**supposedly**."
+    },
+    {
+     "item": "dedicate … to",
+     "text": "The liberated hours are often ___ to extra work rather than leisure.",
+     "answers": [
+      "dedicated"
+     ],
+     "hint": "",
+     "explain_vi": "**dedicated to**."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "text": "As Parkinson's law suggests, work ___ to fill the time available.",
+     "answers": [
+      "expands"
+     ],
+     "hint": "",
+     "explain_vi": "**expands**."
+    },
+    {
+     "item": "with regard to",
+     "text": "This is only true ___ regard to domestic tasks.",
+     "answers": [
+      "with"
+     ],
+     "hint": "",
+     "explain_vi": "**with regard to**."
+    },
+    {
+     "item": "come at the expense of",
+     "text": "Convenience often comes at the ___ of privacy.",
+     "answers": [
+      "expense"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "text": "Technology should strengthen rather than ___ family time.",
+     "answers": [
+      "undermine"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    },
+    {
+     "item": "earning power",
+     "text": "Digital skills raise workers' ___ power.",
+     "answers": [
+      "earning"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "structures",
+   "minutes": 3,
+   "title_vi": "Cấu trúc cho bộ này",
+   "title_en": "Structures",
+   "purpose_vi": "Cấu trúc phục vụ lập luận, không phải để làm câu trông phức tạp.",
+   "instructions_vi": "Đọc công thức, ví dụ và lỗi hay gặp.",
+   "instructions_en": "Study.",
+   "cards": [
+    {
+     "name_en": "Ranging from … to …",
+     "name_vi": "Liệt kê với ranging from … to",
+     "form": "N, ranging from + A + to + B, …",
+     "function_vi": "Đưa ví dụ đa dạng gọn trong một câu (có trong bài mẫu).",
+     "example": "Devices ranging from robot vacuums to washing machines [[augmented by]] AI have transformed housework.",
+     "pitfall_vi": "A và B phải cùng loại và cùng dạng ngữ pháp."
+    },
+    {
+     "name_en": "Even though …, …",
+     "name_vi": "Nhượng bộ Even though",
+     "form": "Even though + S + V …, S + V …",
+     "function_vi": "Thừa nhận lợi ích rồi phản bác.",
+     "example": "Even though AI has sped up some tasks, the [[supposedly]] liberated time is rarely used for leisure.",
+     "pitfall_vi": "Không dùng *but* ở mệnh đề sau."
+    },
+    {
+     "name_en": "Not necessarily",
+     "name_vi": "Hedging với not necessarily",
+     "form": "S + have/has + not necessarily + V3 …",
+     "function_vi": "Phản bác nhẹ nhàng, tránh khẳng định tuyệt đối.",
+     "example": "Technology has not necessarily given people more free time, as [[work expands to fill the time available]].",
+     "pitfall_vi": "*not necessarily* đứng sau trợ động từ."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Ghép câu: từ + cấu trúc",
+   "title_en": "Combine: item + structure",
+   "purpose_vi": "Xử lý cùng lúc từ vựng và ngữ pháp.",
+   "instructions_vi": "Ghép theo đúng cấu trúc và từ được yêu cầu.",
+   "instructions_en": "Combine.",
+   "questions": [
+    {
+     "item": "augmented by",
+     "source": "(1) Many household devices have changed housework. (2) Examples are robot vacuums and AI washing machines.",
+     "task_vi": "Ghép bằng *ranging from … to …* và dùng *augmented by*.",
+     "must_use": [
+      {
+       "label": "ranging from … to",
+       "pattern": "ranging from[^.]*\\bto\\b"
+      },
+      {
+       "label": "augmented",
+       "pattern": "augment\\w*"
+      }
+     ],
+     "models": [
+      "Household devices ranging from robot vacuums to washing machines augmented by AI have changed housework."
+     ],
+     "explain_vi": "Hai ví dụ cùng loại (thiết bị)."
+    },
+    {
+     "item": "supposedly",
+     "source": "(1) AI has made some office tasks faster. (2) The time people supposedly gain is rarely used for rest.",
+     "task_vi": "Ghép bằng *Even though …,* và dùng *supposedly*.",
+     "must_use": [
+      {
+       "label": "Even though",
+       "pattern": "^\\s*even though\\b"
+      },
+      {
+       "label": "supposedly",
+       "pattern": "supposedly"
+      }
+     ],
+     "models": [
+      "Even though AI has made some office tasks faster, the supposedly liberated time is rarely used for rest."
+     ],
+     "explain_vi": "Không thêm *but*."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "source": "(1) Technology has not given workers more free time. (2) Their workload grows to fill any time saved.",
+     "task_vi": "Ghép bằng *not necessarily … as …*.",
+     "must_use": [
+      {
+       "label": "not necessarily",
+       "pattern": "not necessarily"
+      },
+      {
+       "label": "expands to fill",
+       "pattern": "expand\\w*\\s+to fill"
+      }
+     ],
+     "models": [
+      "Technology has not necessarily given workers more free time, as their workload expands to fill any time saved."
+     ],
+     "explain_vi": "Hedging cộng cách nói Parkinson."
+    },
+    {
+     "item": "dedicate … to",
+     "source": "(1) Online banking saves people time. (2) Most people use this time to do more work.",
+     "task_vi": "Gộp thành 1 câu bằng *dedicate … to*.",
+     "must_use": [
+      {
+       "label": "dedicate … to",
+       "pattern": "dedicat\\w*[^.]{0,40}?\\bto\\b"
+      }
+     ],
+     "models": [
+      "The time saved by online banking is mostly dedicated to more work.",
+      "Most people dedicate the time saved by online banking to further work."
+     ],
+     "explain_vi": "*dedicate … to* + N."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Câu nào tự nhiên hơn?",
+   "title_en": "Which version sounds more natural?",
+   "purpose_vi": "Chính xác quan trọng hơn hoa mỹ.",
+   "instructions_vi": "Chọn câu tốt hơn.",
+   "instructions_en": "Choose the better version.",
+   "questions": [
+    {
+     "item": "free up time",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "AI tools can free up teachers' time for marking.",
+      "AI tools can free teachers' time up out for marking."
+     ],
+     "answer": 0,
+     "explain_vi": "Thừa *out*."
+    },
+    {
+     "item": "liberate … from",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "AI may liberate lawyers from routine paperwork.",
+      "AI may liberate lawyers out of routine paperwork."
+     ],
+     "answer": 0,
+     "explain_vi": "Giới từ *from*."
+    },
+    {
+     "item": "augmented by",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "AI should augment, not replace, human judgment.",
+      "AI should augment up human judgment instead replacing."
+     ],
+     "answer": 0,
+     "explain_vi": "Sai cấu trúc."
+    },
+    {
+     "item": "the integration of … into",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The integration of robots into hospitals is accelerating.",
+      "The integration of robots in to hospitals is accelerating."
+     ],
+     "answer": 0,
+     "explain_vi": "*into* viết liền."
+    },
+    {
+     "item": "supposedly",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The supposedly healthy snack was full of sugar.",
+      "The supposed healthy snack was full of sugar."
+     ],
+     "answer": 0,
+     "explain_vi": "Cần trạng từ *supposedly*."
+    },
+    {
+     "item": "dedicate … to",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "She dedicates weekends to volunteering.",
+      "She dedicates weekends for volunteer."
+     ],
+     "answer": 0,
+     "explain_vi": "*to + V-ing*."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The workload expanded to fill the extra hours.",
+      "The workload swelled to fit the extra frame."
+     ],
+     "answer": 0,
+     "explain_vi": "Dùng cách nói quen thuộc."
+    },
+    {
+     "item": "with regard to",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "With regard to education, results are mixed.",
+      "With regards of education, results are mixed."
+     ],
+     "answer": 0,
+     "explain_vi": "*with regard to*."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "judge",
+   "minutes": 4,
+   "title_vi": "Soát lỗi lần hai",
+   "title_en": "Natural or not? (round 2)",
+   "purpose_vi": "Ngữ cảnh mới, lỗi tinh vi hơn.",
+   "instructions_vi": "Quyết định câu có tự nhiên không.",
+   "instructions_en": "Natural or not?",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "free up time",
+     "sentence": "Online shopping has freed up weekends for many families.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "liberate … from",
+     "sentence": "Smart home devices have liberated many elderly people from dependence on carers.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "augmented by",
+     "sentence": "Augmented reality is transforming how surgeons train.",
+     "natural": true,
+     "explain_vi": "Thuật ngữ cố định."
+    },
+    {
+     "item": "the integration of … into",
+     "sentence": "Seamless integration of payment apps has changed how people shop.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "supposedly",
+     "sentence": "Supposedly 'free' apps often collect users' data.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "dedicate … to",
+     "sentence": "Governments should dedicate more funding to mental health services.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "sentence": "Email has not reduced office hours; work has simply expanded to fill the time.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "with regard to",
+     "sentence": "Regarding work and study, technology has had little impact on free time.",
+     "natural": true,
+     "explain_vi": "*Regarding* dùng đúng."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "write",
+   "minutes": 5,
+   "title_vi": "Viết câu chủ đề + triển khai",
+   "title_en": "Topic sentence + development",
+   "purpose_vi": "Bạn tự chọn từ và cấu trúc cho ý của chính mình.",
+   "instructions_vi": "Viết 1 câu chủ đề và 2–3 câu triển khai. Thầy sẽ chấm phần này.",
+   "instructions_en": "Write; your teacher will mark this.",
+   "task_en": "Has the internet made people more productive at work? Write a topic sentence and 2–3 supporting sentences (70–100 words). Use at least 3 items from set G and 1 structure from Section 2.",
+   "task_vi": "",
+   "word_min": 70,
+   "word_max": 100,
+   "timer_minutes": 6,
+   "target_min": 3,
+   "checklist": [
+    "Dùng ≥ 3 mục của bộ, đúng collocation",
+    "Có ≥ 1 cấu trúc của Phần 2",
+    "Không câu nào chứa quá 2 mục"
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

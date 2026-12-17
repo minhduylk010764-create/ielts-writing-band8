@@ -1,0 +1,470 @@
+{
+ "meta": {
+  "topic_en": "Books versus digital media set H",
+  "topic_vi": "Sách & phương tiện số trong giáo dục",
+  "cycle": "H",
+  "total_cycles": 2,
+  "session": 2,
+  "total_sessions": 4,
+  "day": 2,
+  "title_vi": "Củng cố cách dùng",
+  "title_en": "Consolidating use",
+  "theme": "indigo",
+  "intro_vi": "Không có thẻ từ. Tự gọi lại các mục rồi luyện collocation, sắc thái và tự viết câu.",
+  "intro_en": "Retrieve, refine, write.",
+  "items": [
+   {
+    "item": "technology-based alternatives",
+    "pattern": "(technology-based|digital|technological) alternatives",
+    "vi": "các phương án thay thế dựa trên công nghệ"
+   },
+   {
+    "item": "a grasp of",
+    "pattern": "grasp of",
+    "vi": "sự nắm vững, hiểu rõ"
+   },
+   {
+    "item": "prove difficult to",
+    "pattern": "prov\\w*\\s+(\\w+\\s+)?(difficult|hard|challenging)(\\s+(for\\s+\\w+\\s+)?to)?",
+    "vi": "hóa ra khó (làm gì)"
+   },
+   {
+    "item": "the acquisition of",
+    "pattern": "acquisition of|acquir\\w*",
+    "vi": "sự tiếp thu (kỹ năng, kiến thức)"
+   },
+   {
+    "item": "attention span",
+    "pattern": "attention spans?",
+    "vi": "khả năng duy trì sự tập trung"
+   },
+   {
+    "item": "attention to detail",
+    "pattern": "attention to detail\\b",
+    "vi": "sự tỉ mỉ, chú ý tiểu tiết"
+   },
+   {
+    "item": "be sidetracked by",
+    "pattern": "sidetrack\\w*",
+    "vi": "bị xao nhãng bởi"
+   },
+   {
+    "item": "prolonged exposure to",
+    "pattern": "prolonged exposure to",
+    "vi": "tiếp xúc kéo dài với"
+   },
+   {
+    "item": "not without flaws",
+    "pattern": "not without (its |their )?(flaws|drawbacks|problems)",
+    "vi": "không phải không có khuyết điểm"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại từ trí nhớ",
+   "title_en": "Retrieval warm-up",
+   "purpose_vi": "Sau một ngày, nỗ lực nhớ lại chính là lúc trí nhớ được củng cố.",
+   "instructions_vi": "Điền một mục của bộ. Gợi ý là nghĩa tiếng Việt.",
+   "instructions_en": "Vietnamese hints only.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "text": "Many schools are adopting digital ___ to printed textbooks.",
+     "answers": [
+      "alternatives"
+     ],
+     "hint": "phương án thay thế (số nhiều)",
+     "explain_vi": "**digital alternatives to**."
+    },
+    {
+     "item": "a grasp of",
+     "text": "Hands-on experiments deepen students' ___ of chemistry.",
+     "answers": [
+      "grasp"
+     ],
+     "hint": "sự nắm vững",
+     "explain_vi": "**grasp of**."
+    },
+    {
+     "item": "prove difficult to",
+     "text": "Abstract concepts often ___ hard for young learners to grasp.",
+     "answers": [
+      "prove"
+     ],
+     "hint": "hóa ra (khó)",
+     "explain_vi": "**prove hard to**."
+    },
+    {
+     "item": "the acquisition of",
+     "text": "Children ___ new words faster through stories than through lists.",
+     "answers": [
+      "acquire"
+     ],
+     "hint": "tiếp thu (động từ)",
+     "explain_vi": "**acquire words**."
+    },
+    {
+     "item": "attention span",
+     "text": "Constant notifications can shorten our attention ___.",
+     "answers": [
+      "span",
+      "spans"
+     ],
+     "hint": "khả năng tập trung",
+     "explain_vi": "**attention span**."
+    },
+    {
+     "item": "attention to detail",
+     "text": "Learning calligraphy develops patience and attention ___ detail.",
+     "answers": [
+      "to"
+     ],
+     "hint": "giới từ",
+     "explain_vi": "**attention to detail**."
+    },
+    {
+     "item": "be sidetracked by",
+     "text": "Without clear goals, meetings easily get ___.",
+     "answers": [
+      "sidetracked"
+     ],
+     "hint": "bị lạc hướng",
+     "explain_vi": "**get sidetracked**."
+    },
+    {
+     "item": "prolonged exposure to",
+     "text": "Workers should limit their ___ to harmful chemicals.",
+     "answers": [
+      "exposure"
+     ],
+     "hint": "sự tiếp xúc",
+     "explain_vi": "**exposure to**."
+    },
+    {
+     "item": "not without flaws",
+     "text": "Every approach to teaching is not without its ___.",
+     "answers": [
+      "flaws",
+      "drawbacks"
+     ],
+     "hint": "khuyết điểm (số nhiều)",
+     "explain_vi": "**not without its flaws**."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "mcq",
+   "minutes": 5,
+   "title_vi": "Phân biệt chính xác",
+   "title_en": "Precision",
+   "purpose_vi": "Band 8 cần dùng từ chính xác: biết khi nào **không** dùng một từ cũng quan trọng.",
+   "instructions_vi": "Chọn phương án chính xác nhất. Đáp án đúng có khi không phải từ của bộ.",
+   "instructions_en": "Choose the most precise option.",
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "q": "Which word means something ADDED to support the main resource?",
+     "options": [
+      "supplement",
+      "alternative",
+      "substitute",
+      "replacement"
+     ],
+     "answer": 0,
+     "explain_vi": "*supplement* là bổ sung."
+    },
+    {
+     "item": "a grasp of",
+     "q": "Which noun collocates best with a language: 'a good ___ of English'?",
+     "options": [
+      "command",
+      "grasp of knowledge",
+      "knowledge of grasp",
+      "acquisition of"
+     ],
+     "answer": 0,
+     "explain_vi": "*a good command of English*."
+    },
+    {
+     "item": "prove difficult to",
+     "q": "Which sentence uses *prove* to mean 'turn out to be'?",
+     "options": [
+      "The plan proved costly.",
+      "She proved her theory.",
+      "He proved that he was right.",
+      "They proved the answer."
+     ],
+     "answer": 0,
+     "explain_vi": "Ba câu sau dùng *prove* nghĩa là 'chứng minh'."
+    },
+    {
+     "item": "the acquisition of",
+     "q": "In business, *acquisition* usually means…",
+     "options": [
+      "buying another company",
+      "learning a skill",
+      "losing money",
+      "hiring staff"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghĩa kinh doanh: mua lại công ty."
+    },
+    {
+     "item": "attention span",
+     "q": "Which is NOT a natural collocation?",
+     "options": [
+      "concentration span",
+      "attention span",
+      "short attention span",
+      "hold sb's attention"
+     ],
+     "answer": 0,
+     "explain_vi": "Không có cụm *concentration span*."
+    },
+    {
+     "item": "attention to detail",
+     "q": "Which is the fixed phrase for the quality of being careful?",
+     "options": [
+      "attention to detail",
+      "attention to details",
+      "attention of detail",
+      "attentive detail"
+     ],
+     "answer": 0,
+     "explain_vi": "Cụm cố định không có -s."
+    },
+    {
+     "item": "be sidetracked by",
+     "q": "With 'attention' as the subject, which verb is most natural?",
+     "options": [
+      "be diverted",
+      "be sidetracked",
+      "be sidelined",
+      "be stunted"
+     ],
+     "answer": 0,
+     "explain_vi": "*attention may be diverted*."
+    },
+    {
+     "item": "prolonged exposure to",
+     "q": "Which phrase sounds most academic?",
+     "options": [
+      "prolonged exposure to screens",
+      "using screens a lot",
+      "screen time too long",
+      "watching screens much"
+     ],
+     "answer": 0,
+     "explain_vi": "Giọng học thuật nhất."
+    },
+    {
+     "item": "not without flaws",
+     "q": "*Not without flaws* means…",
+     "options": [
+      "it has some weaknesses",
+      "it has no weaknesses",
+      "it is completely flawed",
+      "it is perfect"
+     ],
+     "answer": 0,
+     "explain_vi": "Phủ định kép mang nghĩa khẳng định nhẹ."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "judge",
+   "minutes": 6,
+   "title_vi": "Câu này có tự nhiên không?",
+   "title_en": "Natural or not?",
+   "purpose_vi": "Rất nhiều câu ở đây lấy từ chính những lỗi trong bài mẫu ban đầu.",
+   "instructions_vi": "Quyết định câu có tự nhiên không.",
+   "instructions_en": "Natural or not?",
+   "questions": [
+    {
+     "item": "technology-based alternatives",
+     "sentence": "Books should be replaced by technology-based alternatives, such as films and computers.",
+     "natural": true,
+     "explain_vi": "Câu đúng (từ bài mẫu)."
+    },
+    {
+     "item": "a grasp of",
+     "sentence": "Videos facilitate the students' grasp of knowledge.",
+     "natural": false,
+     "explain_vi": "Câu gốc của bài mẫu: *grasp of knowledge* thừa nghĩa.",
+     "fix": "Videos deepen students' grasp of key concepts."
+    },
+    {
+     "item": "prove difficult to",
+     "sentence": "The description and images found in textbooks may prove difficult to understand.",
+     "natural": true,
+     "explain_vi": "Câu đúng (từ bài mẫu)."
+    },
+    {
+     "item": "the acquisition of",
+     "sentence": "Materials are written to achieve specific objectives, such as the acquisition of computational skills.",
+     "natural": true,
+     "explain_vi": "Câu đúng (từ bài mẫu)."
+    },
+    {
+     "item": "attention span",
+     "sentence": "Reading books improves students' concentration spans.",
+     "natural": false,
+     "explain_vi": "Câu gốc của bài mẫu.",
+     "fix": "Reading books improves students' attention spans."
+    },
+    {
+     "item": "attention to detail",
+     "sentence": "Reading improves students' concentration spans and attention to details.",
+     "natural": false,
+     "explain_vi": "Câu gốc của bài mẫu: hai lỗi.",
+     "fix": "Reading improves students' attention spans and attention to detail."
+    },
+    {
+     "item": "be sidetracked by",
+     "sentence": "Students' attention to details may be sidetracked by visual stimuli.",
+     "natural": false,
+     "explain_vi": "Câu gốc của bài mẫu: sai chủ ngữ và sai *details*.",
+     "fix": "Students may be sidetracked by visual and audio stimuli."
+    },
+    {
+     "item": "prolonged exposure to",
+     "sentence": "Prolonged exposure to electronic screens has been found to cause eyesight deterioration.",
+     "natural": true,
+     "explain_vi": "Câu đúng (từ bài mẫu)."
+    },
+    {
+     "item": "not without flaws",
+     "sentence": "Although digital tools offer stimulating experiences, they are not without flaws.",
+     "natural": true,
+     "explain_vi": "Câu đúng (từ bài mẫu)."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 11,
+   "title_vi": "Nâng câu band 6.5 lên band 8",
+   "title_en": "Upgrade the sentence",
+   "purpose_vi": "Tự đặt từ vào câu của chính mình.",
+   "instructions_vi": "Viết lại câu, bấm Kiểm tra, so với mẫu và tự đánh giá. Phần này sẽ được gửi cho thầy.",
+   "instructions_en": "Rewrite, check, compare.",
+   "questions": [
+    {
+     "item": "a grasp of",
+     "source": "Experiments help students understand chemistry well.",
+     "task_vi": "Dùng *a grasp of*.",
+     "must_use": [
+      {
+       "label": "grasp of",
+       "pattern": "grasp of"
+      }
+     ],
+     "models": [
+      "Experiments deepen students' grasp of chemistry.",
+      "Hands-on experiments give students a firmer grasp of chemistry."
+     ],
+     "explain_vi": "*deepen / firmer grasp*."
+    },
+    {
+     "item": "prove difficult to",
+     "source": "In the end, it was hard to enforce the phone ban.",
+     "task_vi": "Dùng *prove difficult to*.",
+     "must_use": [
+      {
+       "label": "prove difficult/hard",
+       "pattern": "prov\\w*\\s+(\\w+\\s+)?(difficult|hard|challenging)"
+      }
+     ],
+     "models": [
+      "The phone ban proved difficult to enforce.",
+      "Enforcing the phone ban proved harder than expected."
+     ],
+     "explain_vi": "*prove* = hóa ra."
+    },
+    {
+     "item": "the acquisition of",
+     "source": "Reading helps children learn new words.",
+     "task_vi": "Dùng *the acquisition of* hoặc *acquire*.",
+     "must_use": [
+      {
+       "label": "acquisition / acquire",
+       "pattern": "acquisition of|acquir\\w*"
+      }
+     ],
+     "models": [
+      "Reading supports the acquisition of vocabulary.",
+      "Reading helps children acquire new vocabulary."
+     ],
+     "explain_vi": "*acquire vocabulary*."
+    },
+    {
+     "item": "be sidetracked by",
+     "source": "When students use tablets, games make them stop focusing on the lesson.",
+     "task_vi": "Dùng *be sidetracked by*.",
+     "must_use": [
+      {
+       "label": "sidetracked",
+       "pattern": "sidetrack\\w*"
+      }
+     ],
+     "models": [
+      "Students using tablets are easily sidetracked by games.",
+      "Pupils on tablets often get sidetracked by games."
+     ],
+     "explain_vi": "Chủ ngữ là người."
+    },
+    {
+     "item": "prolonged exposure to",
+     "source": "Looking at screens for a long time can hurt children's eyes.",
+     "task_vi": "Dùng *prolonged exposure to*.",
+     "must_use": [
+      {
+       "label": "prolonged exposure to",
+       "pattern": "prolonged exposure to"
+      }
+     ],
+     "models": [
+      "Prolonged exposure to screens can damage children's eyesight.",
+      "Prolonged exposure to screens has been linked to poor eyesight in children."
+     ],
+     "explain_vi": "*has been linked to* là giọng học thuật."
+    },
+    {
+     "item": "not without flaws",
+     "source": "Online learning is good, but it has some problems.",
+     "task_vi": "Dùng *not without (its) flaws*.",
+     "must_use": [
+      {
+       "label": "not without",
+       "pattern": "not without (its |their )?(flaws|drawbacks|problems)"
+      }
+     ],
+     "models": [
+      "Online learning is beneficial, but it is not without its flaws.",
+      "Though valuable, online learning is not without flaws."
+     ],
+     "explain_vi": "Cách nói cân bằng."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

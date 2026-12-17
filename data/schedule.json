@@ -238,6 +238,28 @@
   ]
  },
  {
+  "date": "2026-12-17",
+  "set": "E",
+  "topic": "Giới nghiêm & tội phạm (bài mẫu Curfews)",
+  "session": 1,
+  "total": 4,
+  "kind": "Nạp có chủ đích",
+  "minutes": 10,
+  "url": "lessons/2026-12-17-E-buoi1.html",
+  "key": "v8:Youth curfews & crime set E:E:1",
+  "items": [
+   "contemplate",
+   "impose a curfew",
+   "a spike in",
+   "spark public outcry",
+   "deter … from",
+   "questionable at best",
+   "engender a sense of",
+   "proactive measures",
+   "chaperone"
+  ]
+ },
+ {
   "date": "2026-12-18",
   "set": "D",
   "topic": "Giáo dục, kỹ năng & khung lập luận",
@@ -258,6 +280,93 @@
    "put … above",
    "strengthen rather than undermine",
    "let alone"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "set": "E",
+  "topic": "Giới nghiêm & tội phạm (bài mẫu Curfews)",
+  "session": 2,
+  "total": 4,
+  "kind": "Củng cố cách dùng",
+  "minutes": 10,
+  "url": "lessons/2026-12-18-E-buoi2.html",
+  "key": "v8:Youth curfews & crime set E:E:2",
+  "items": [
+   "contemplate",
+   "impose a curfew",
+   "a spike in",
+   "spark public outcry",
+   "deter … from",
+   "questionable at best",
+   "engender a sense of",
+   "proactive measures",
+   "chaperone"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "set": "F",
+  "topic": "Chất lượng sống xưa và nay (bài mẫu 21st century)",
+  "session": 1,
+  "total": 4,
+  "kind": "Nạp có chủ đích",
+  "minutes": 10,
+  "url": "lessons/2026-12-18-F-buoi1.html",
+  "key": "v8:Quality of life then and now set F:F:1",
+  "items": [
+   "higher living standards",
+   "in material terms",
+   "below the poverty line",
+   "lawlessness",
+   "in the aggregate",
+   "a decent job with prospects",
+   "stunt growth",
+   "insular lifestyles",
+   "feel disconnected and isolated from"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "set": "F",
+  "topic": "Chất lượng sống xưa và nay (bài mẫu 21st century)",
+  "session": 2,
+  "total": 4,
+  "kind": "Củng cố cách dùng",
+  "minutes": 10,
+  "url": "lessons/2026-12-19-F-buoi2.html",
+  "key": "v8:Quality of life then and now set F:F:2",
+  "items": [
+   "higher living standards",
+   "in material terms",
+   "below the poverty line",
+   "lawlessness",
+   "in the aggregate",
+   "a decent job with prospects",
+   "stunt growth",
+   "insular lifestyles",
+   "feel disconnected and isolated from"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "set": "G",
+  "topic": "Công nghệ & thời gian rảnh (bài mẫu Technology)",
+  "session": 1,
+  "total": 4,
+  "kind": "Nạp có chủ đích",
+  "minutes": 10,
+  "url": "lessons/2026-12-19-G-buoi1.html",
+  "key": "v8:Technology and free time set G:G:1",
+  "items": [
+   "free up time",
+   "liberate … from",
+   "augmented by",
+   "the integration of … into",
+   "supposedly",
+   "dedicate … to",
+   "work expands to fill the time available",
+   "with regard to"
   ]
  },
  {
@@ -302,6 +411,71 @@
   ]
  },
  {
+  "date": "2026-12-20",
+  "set": "E",
+  "topic": "Giới nghiêm & tội phạm (bài mẫu Curfews)",
+  "session": 3,
+  "total": 4,
+  "kind": "Sản xuất + cấu trúc",
+  "minutes": 12,
+  "url": "lessons/2026-12-20-E-buoi3.html",
+  "key": "v8:Youth curfews & crime set E:E:3",
+  "items": [
+   "contemplate",
+   "impose a curfew",
+   "a spike in",
+   "spark public outcry",
+   "deter … from",
+   "questionable at best",
+   "engender a sense of",
+   "proactive measures",
+   "chaperone"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "set": "G",
+  "topic": "Công nghệ & thời gian rảnh (bài mẫu Technology)",
+  "session": 2,
+  "total": 4,
+  "kind": "Củng cố cách dùng",
+  "minutes": 10,
+  "url": "lessons/2026-12-20-G-buoi2.html",
+  "key": "v8:Technology and free time set G:G:2",
+  "items": [
+   "free up time",
+   "liberate … from",
+   "augmented by",
+   "the integration of … into",
+   "supposedly",
+   "dedicate … to",
+   "work expands to fill the time available",
+   "with regard to"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "set": "H",
+  "topic": "Sách & phương tiện số (bài mẫu Books)",
+  "session": 1,
+  "total": 4,
+  "kind": "Nạp có chủ đích",
+  "minutes": 10,
+  "url": "lessons/2026-12-20-H-buoi1.html",
+  "key": "v8:Books versus digital media set H:H:1",
+  "items": [
+   "technology-based alternatives",
+   "a grasp of",
+   "prove difficult to",
+   "the acquisition of",
+   "attention span",
+   "attention to detail",
+   "be sidetracked by",
+   "prolonged exposure to",
+   "not without flaws"
+  ]
+ },
+ {
   "date": "2026-12-21",
   "set": "C",
   "topic": "Tiền bạc & đạo đức (Money & morality)",
@@ -325,6 +499,50 @@
   ]
  },
  {
+  "date": "2026-12-21",
+  "set": "F",
+  "topic": "Chất lượng sống xưa và nay (bài mẫu 21st century)",
+  "session": 3,
+  "total": 4,
+  "kind": "Sản xuất + cấu trúc",
+  "minutes": 12,
+  "url": "lessons/2026-12-21-F-buoi3.html",
+  "key": "v8:Quality of life then and now set F:F:3",
+  "items": [
+   "higher living standards",
+   "in material terms",
+   "below the poverty line",
+   "lawlessness",
+   "in the aggregate",
+   "a decent job with prospects",
+   "stunt growth",
+   "insular lifestyles",
+   "feel disconnected and isolated from"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "set": "H",
+  "topic": "Sách & phương tiện số (bài mẫu Books)",
+  "session": 2,
+  "total": 4,
+  "kind": "Củng cố cách dùng",
+  "minutes": 10,
+  "url": "lessons/2026-12-21-H-buoi2.html",
+  "key": "v8:Books versus digital media set H:H:2",
+  "items": [
+   "technology-based alternatives",
+   "a grasp of",
+   "prove difficult to",
+   "the acquisition of",
+   "attention span",
+   "attention to detail",
+   "be sidetracked by",
+   "prolonged exposure to",
+   "not without flaws"
+  ]
+ },
+ {
   "date": "2026-12-22",
   "set": "D",
   "topic": "Giáo dục, kỹ năng & khung lập luận",
@@ -345,6 +563,136 @@
    "put … above",
    "strengthen rather than undermine",
    "let alone"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "set": "G",
+  "topic": "Công nghệ & thời gian rảnh (bài mẫu Technology)",
+  "session": 3,
+  "total": 4,
+  "kind": "Sản xuất + cấu trúc",
+  "minutes": 12,
+  "url": "lessons/2026-12-22-G-buoi3.html",
+  "key": "v8:Technology and free time set G:G:3",
+  "items": [
+   "free up time",
+   "liberate … from",
+   "augmented by",
+   "the integration of … into",
+   "supposedly",
+   "dedicate … to",
+   "work expands to fill the time available",
+   "with regard to"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "set": "H",
+  "topic": "Sách & phương tiện số (bài mẫu Books)",
+  "session": 3,
+  "total": 4,
+  "kind": "Sản xuất + cấu trúc",
+  "minutes": 12,
+  "url": "lessons/2026-12-23-H-buoi3.html",
+  "key": "v8:Books versus digital media set H:H:3",
+  "items": [
+   "technology-based alternatives",
+   "a grasp of",
+   "prove difficult to",
+   "the acquisition of",
+   "attention span",
+   "attention to detail",
+   "be sidetracked by",
+   "prolonged exposure to",
+   "not without flaws"
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "set": "E",
+  "topic": "Giới nghiêm & tội phạm (bài mẫu Curfews)",
+  "session": 4,
+  "total": 4,
+  "kind": "Tự động hóa + viết bấm giờ",
+  "minutes": 18,
+  "url": "lessons/2026-12-24-E-buoi4.html",
+  "key": "v8:Youth curfews & crime set E:E:4",
+  "items": [
+   "contemplate",
+   "impose a curfew",
+   "a spike in",
+   "spark public outcry",
+   "deter … from",
+   "questionable at best",
+   "engender a sense of",
+   "proactive measures",
+   "chaperone"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "set": "F",
+  "topic": "Chất lượng sống xưa và nay (bài mẫu 21st century)",
+  "session": 4,
+  "total": 4,
+  "kind": "Tự động hóa + viết bấm giờ",
+  "minutes": 18,
+  "url": "lessons/2026-12-25-F-buoi4.html",
+  "key": "v8:Quality of life then and now set F:F:4",
+  "items": [
+   "higher living standards",
+   "in material terms",
+   "below the poverty line",
+   "lawlessness",
+   "in the aggregate",
+   "a decent job with prospects",
+   "stunt growth",
+   "insular lifestyles",
+   "feel disconnected and isolated from"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "set": "G",
+  "topic": "Công nghệ & thời gian rảnh (bài mẫu Technology)",
+  "session": 4,
+  "total": 4,
+  "kind": "Tự động hóa + viết bấm giờ",
+  "minutes": 18,
+  "url": "lessons/2026-12-26-G-buoi4.html",
+  "key": "v8:Technology and free time set G:G:4",
+  "items": [
+   "free up time",
+   "liberate … from",
+   "augmented by",
+   "the integration of … into",
+   "supposedly",
+   "dedicate … to",
+   "work expands to fill the time available",
+   "with regard to"
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "set": "H",
+  "topic": "Sách & phương tiện số (bài mẫu Books)",
+  "session": 4,
+  "total": 4,
+  "kind": "Tự động hóa + viết bấm giờ",
+  "minutes": 18,
+  "url": "lessons/2026-12-27-H-buoi4.html",
+  "key": "v8:Books versus digital media set H:H:4",
+  "items": [
+   "technology-based alternatives",
+   "a grasp of",
+   "prove difficult to",
+   "the acquisition of",
+   "attention span",
+   "attention to detail",
+   "be sidetracked by",
+   "prolonged exposure to",
+   "not without flaws"
   ]
  }
 ]

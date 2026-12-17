@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quality of life then and now set F · Buổi 2 · Consolidating use</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f5f0; --paper:#ffffff; --ink:#1f2328; --muted:#5f6670; --line:#e4e0d6;
+  --ok:#1f7a4d; --ok-soft:#e6f4ec; --bad:#b3362c; --bad-soft:#fbeae8; --warn:#a86a00;
+  --accent:#2f6b4f; --accent-ink:#1d4a35; --accent-soft:#e8f1ec; --mark:#d9ecdf;
+  --radius:14px;
+  --sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+body[data-theme=forest]{--accent:#2f6b4f;--accent-ink:#1d4a35;--accent-soft:#e8f1ec;--mark:#d4eadb}
+body[data-theme=ocean]{--accent:#1f5f8b;--accent-ink:#163f5c;--accent-soft:#e6f0f7;--mark:#d3e6f3}
+body[data-theme=indigo]{--accent:#3f4aa8;--accent-ink:#2a3275;--accent-soft:#ebedf8;--mark:#dcdff5}
+body[data-theme=teal]{--accent:#167a78;--accent-ink:#0f5250;--accent-soft:#e3f3f2;--mark:#cdeceb}
+body[data-theme=amber]{--accent:#a3620a;--accent-ink:#6e4206;--accent-soft:#fbf1e1;--mark:#f6e2bf}
+body[data-theme=terracotta]{--accent:#b0532f;--accent-ink:#7a361c;--accent-soft:#f8ebe5;--mark:#f2d8cc}
+body[data-theme=slate]{--accent:#44546a;--accent-ink:#2c3746;--accent-soft:#eceff3;--mark:#dde3ea}
+body[data-theme=plum]{--accent:#7a3b6e;--accent-ink:#53264b;--accent-soft:#f4e9f2;--mark:#ead5e6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:860px;margin:0 auto;padding:10px 20px;display:flex;gap:14px;align-items:center;font-size:14px}
+.bar .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.bar .stat{color:var(--muted);white-space:nowrap}
+.bar .stat b{color:var(--ink);font-variant-numeric:tabular-nums}
+.prog{height:3px;background:var(--line)}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+/* hero */
+.hero{padding:44px 0 18px}
+.eyebrow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:4px 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink)}
+.chip.ghost{background:transparent;border:1px solid var(--line);color:var(--muted)}
+h1{font-size:34px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.h1en{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:19px;margin:0 0 16px}
+.intro{color:#353b42;max-width:680px}
+.intro .en{color:var(--muted);font-size:14.5px;margin-top:4px}
+.namebox{margin-top:22px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.namebox label{font-size:14px;color:var(--muted)}
+.namebox input{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:10px;min-width:260px;background:#fff}
+.toc{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.toc a{font-size:13px;color:var(--ink);text-decoration:none;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.toc a:hover{border-color:var(--accent)}
+.toc a.done{background:var(--accent-soft);border-color:transparent;color:var(--accent-ink)}
+/* section */
+section.sec{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;margin-top:22px}
+.sec-h{display:flex;gap:14px;align-items:flex-start}
+.num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+.sec-h h2{font-size:20px;margin:2px 0 0;line-height:1.3}
+.sec-h .en{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:15.5px;font-weight:400}
+.sec-h .mins{margin-left:auto;flex:none;font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.purpose{margin:12px 0 0 48px;font-size:14px;color:var(--accent-ink);background:var(--accent-soft);border-radius:10px;padding:8px 12px}
+.instr{margin:12px 0 4px 48px}
+.instr .en{color:var(--muted);font-size:14px}
+.body{margin-left:48px}
+@media (max-width:640px){.purpose,.instr,.body{margin-left:0}section.sec{padding:20px 16px}h1{font-size:27px}}
+mark.t{background:var(--mark);color:var(--accent-ink);padding:0 3px;border-radius:4px;font-weight:600}
+.serif{font-family:var(--serif);font-size:17px}
+/* question blocks */
+.q{border-top:1px solid var(--line);padding:16px 0}
+.q:first-child{border-top:none}
+.qn{font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{font:inherit;text-align:left;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default}
+.opt.right{background:var(--ok-soft);border-color:var(--ok);color:#124d31}
+.opt.wrong{background:var(--bad-soft);border-color:var(--bad);color:#7d241d}
+.fb{margin-top:10px;font-size:14.5px;border-radius:10px;padding:10px 13px;background:#f6f6f3;border-left:3px solid var(--muted)}
+.fb.ok{background:var(--ok-soft);border-left-color:var(--ok)}
+.fb.no{background:var(--bad-soft);border-left-color:var(--bad)}
+.fb .lab{font-weight:600}
+.btn{font:inherit;font-size:14px;font-weight:600;padding:8px 14px;border-radius:9px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+.btn:hover{background:var(--accent-ink)}
+.btn.sec2{background:#fff;color:var(--accent-ink)}
+.btn.sec2:hover{background:var(--accent-soft)}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+input.gap{font:inherit;font-family:var(--serif);font-size:17px;border:none;border-bottom:2px solid var(--accent);background:var(--accent-soft);padding:1px 8px;min-width:150px;border-radius:6px 6px 0 0;color:var(--ink)}
+input.gap:focus{outline:2px solid var(--accent);outline-offset:1px}
+input.gap.right{border-color:var(--ok);background:var(--ok-soft)}
+input.gap.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.hint{font-size:13.5px;color:var(--warn);margin-top:6px}
+textarea{font:inherit;font-family:var(--serif);font-size:16.5px;width:100%;min-height:84px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;resize:vertical;background:#fffefb;line-height:1.55}
+textarea:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.src{background:#faf9f5;border:1px dashed var(--line);border-radius:10px;padding:10px 13px}
+.src .lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.checks{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.ck{font-size:13px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.ck.y{background:var(--ok-soft);border-color:var(--ok);color:#124d31}
+.ck.n{background:var(--bad-soft);border-color:var(--bad);color:#7d241d}
+.model{margin-top:10px;background:var(--accent-soft);border-radius:10px;padding:11px 14px}
+.model .lbl{font-size:12px;font-weight:600;color:var(--accent-ink);text-transform:uppercase;letter-spacing:.05em}
+.self{margin-top:10px;font-size:14px;color:var(--muted)}
+.self .btn{padding:5px 11px;font-size:13px}
+.self .btn.on{box-shadow:0 0 0 3px var(--accent-soft)}
+/* cards */
+.cards{display:grid;gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fffefb}
+.card .w{font-size:21px;font-weight:700;color:var(--accent-ink)}
+.card .pos{font-size:13px;color:var(--muted);margin-left:8px}
+.card .ex{margin:8px 0 10px}
+.card .det{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:12px}
+.card.open .det{display:block}
+.card.open .flip{display:none}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:14.5px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0}
+@media (max-width:640px){.kv{grid-template-columns:1fr}.kv dt{margin-top:6px}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.pair div{font-size:14px;padding:7px 10px;border-radius:8px}
+.pair .x{background:var(--bad-soft);color:#7d241d}
+.pair .v{background:var(--ok-soft);color:#124d31}
+@media (max-width:640px){.pair{grid-template-columns:1fr}}
+/* match */
+.mrow{display:grid;grid-template-columns:minmax(140px,1fr) 2fr;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.mrow:first-child{border-top:none}
+.mrow select{font:inherit;font-size:14.5px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;width:100%}
+.mrow select.right{border-color:var(--ok);background:var(--ok-soft)}
+.mrow select.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.mrow .fix{grid-column:2;font-size:13.5px;color:var(--ok)}
+@media (max-width:640px){.mrow{grid-template-columns:1fr}.mrow .fix{grid-column:1}}
+/* essay prompt */
+.prompt{border-left:3px solid var(--accent);padding:6px 14px;margin:4px 0 14px;font-family:var(--serif);font-style:italic;color:#353b42}
+.para{font-family:var(--serif);font-size:17.5px;line-height:1.75;margin:0 0 12px}
+/* write */
+.wmeta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted);margin:8px 0}
+.wmeta b{color:var(--ink);font-variant-numeric:tabular-nums}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent-ink)}
+.timer.over{color:var(--bad)}
+.ichips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.ichip{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:#fff}
+.ichip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.cl label{display:flex;gap:8px;align-items:flex-start;font-size:14.5px;padding:3px 0}
+/* reflect */
+.rf{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.rf:first-child{border-top:none}
+.rf .lv{display:flex;gap:6px;flex-wrap:wrap}
+.rf .lv button{font:inherit;font-size:13px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.rf .lv button.on[data-l="0"]{background:var(--bad-soft);border-color:var(--bad)}
+.rf .lv button.on[data-l="1"]{background:#fdf3df;border-color:var(--warn)}
+.rf .lv button.on[data-l="2"]{background:var(--ok-soft);border-color:var(--ok)}
+@media (max-width:640px){.rf{grid-template-columns:1fr}}
+.sscore{margin-top:12px;font-size:14px;color:var(--muted);text-align:right}
+.sscore b{color:var(--ink)}
+/* report */
+section.sec.report{background:var(--accent-ink);color:#fff;border:none}
+.report .num{background:#fff;color:var(--accent-ink)}
+.report .sec-h .en,.report .instr .en{color:#cfd8d3}
+.report textarea{background:#fff;color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;min-height:220px}
+.report .btn{background:#fff;color:var(--accent-ink);border-color:#fff}
+.report .msg{font-size:14px;margin-left:6px}
+.foot{text-align:center;color:var(--muted);font-size:13px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="bar"><div class="bar-in">
+  <span class="t" id="barTitle"></span>
+  <span class="stat">⏱ <b id="clock">0:00</b></span>
+  <span class="stat">Điểm <b id="score">0/0</b></span>
+</div><div class="prog"><i id="prog"></i></div></div>
+<div class="wrap" id="app"></div>
+<script>
+const DATA = {"meta": {"topic_en": "Quality of life then and now set F", "topic_vi": "Chất lượng sống xưa và nay", "cycle": "F", "total_cycles": 2, "session": 2, "total_sessions": 4, "day": 2, "title_vi": "Củng cố cách dùng", "title_en": "Consolidating use", "theme": "terracotta", "intro_vi": "Không có thẻ từ. Tự gọi lại các mục rồi luyện collocation, sắc thái và tự viết câu.", "intro_en": "Retrieve, refine, write.", "items": [{"item": "higher living standards", "pattern": "(higher|rising|better|improved)\\s+(living standards|standards of living)", "vi": "mức sống cao hơn"}, {"item": "in material terms", "pattern": "in material terms", "vi": "xét về mặt vật chất"}, {"item": "below the poverty line", "pattern": "below the poverty line", "vi": "dưới mức nghèo"}, {"item": "lawlessness", "pattern": "lawlessness", "vi": "tình trạng vô pháp luật"}, {"item": "in the aggregate", "pattern": "in the aggregate", "vi": "xét tổng thể, cộng dồn lại"}, {"item": "a decent job with prospects", "pattern": "decent jobs?( with (good )?prospects)?", "vi": "công việc tử tế, có triển vọng"}, {"item": "stunt growth", "pattern": "stunt\\w*[^.]{0,25}?(growth|development)", "vi": "kìm hãm sự phát triển"}, {"item": "insular lifestyles", "pattern": "insular (lifestyles?|communities|lives|life)", "vi": "lối sống khép kín"}, {"item": "feel disconnected and isolated from", "pattern": "feel\\w*\\s+(\\w+\\s+){0,2}(disconnected|isolated)", "vi": "cảm thấy lạc lõng, cô lập"}], "review_items": []}, "sections": [{"id": "s1", "type": "gap", "minutes": 5, "title_vi": "Gọi lại từ trí nhớ", "title_en": "Retrieval warm-up", "purpose_vi": "Sau một ngày, nỗ lực nhớ lại chính là lúc trí nhớ được củng cố.", "instructions_vi": "Điền một mục của bộ. Gợi ý là nghĩa tiếng Việt.", "instructions_en": "Vietnamese hints only.", "shuffle": true, "questions": [{"item": "higher living standards", "text": "Industrialisation brought far higher ___ standards to ordinary families.", "answers": ["living"], "hint": "mức sống", "explain_vi": "**living standards**."}, {"item": "in material terms", "text": "Developing countries have made huge progress in material ___.", "answers": ["terms"], "hint": "(cụm cố định)", "explain_vi": "**in material terms**."}, {"item": "below the poverty line", "text": "Without welfare, many single parents would fall ___ the poverty line.", "answers": ["below"], "hint": "dưới", "explain_vi": "**fall below the poverty line**."}, {"item": "lawlessness", "text": "Medieval towns often suffered from famine and ___.", "answers": ["lawlessness"], "hint": "tình trạng vô pháp luật", "explain_vi": "**lawlessness**."}, {"item": "in the aggregate", "text": "___ the aggregate, these minor gains add up to a better life.", "answers": ["In"], "hint": "giới từ", "explain_vi": "**In the aggregate**."}, {"item": "a decent job with prospects", "text": "In rural areas, a ___ job with prospects is hard to find.", "answers": ["decent"], "hint": "tử tế", "explain_vi": "**a decent job**."}, {"item": "stunt growth", "text": "High taxes on small firms could ___ economic growth.", "answers": ["stunt"], "hint": "kìm hãm", "explain_vi": "**stunt economic growth**."}, {"item": "insular lifestyles", "text": "Gated communities can become ___ and distrustful of outsiders.", "answers": ["insular"], "hint": "khép kín", "explain_vi": "**insular**."}, {"item": "feel disconnected and isolated from", "text": "Remote workers may feel ___ and isolated from their colleagues.", "answers": ["disconnected"], "hint": "lạc lõng", "explain_vi": "**disconnected and isolated from**."}]}, {"id": "s2", "type": "mcq", "minutes": 5, "title_vi": "Phân biệt chính xác", "title_en": "Precision", "purpose_vi": "Band 8 cần dùng từ chính xác: biết khi nào **không** dùng một từ cũng quan trọng.", "instructions_vi": "Chọn phương án chính xác nhất. Đáp án đúng có khi không phải từ của bộ.", "instructions_en": "Choose the most precise option.", "questions": [{"item": "higher living standards", "q": "Which phrase covers BOTH material and psychological wellbeing?", "options": ["quality of life", "living standards", "income level", "purchasing power"], "answer": 0, "explain_vi": "*living standards* chủ yếu nói về vật chất. *quality of life* rộng hơn."}, {"item": "in material terms", "q": "Which word criticises people who care too much about possessions?", "options": ["materialistic", "material", "materially", "materiality"], "answer": 0, "explain_vi": "*materialistic* mang nghĩa phê phán."}, {"item": "below the poverty line", "q": "Which verb collocates with *people* + *out of poverty*?", "options": ["lift", "raise up of", "push", "rise"], "answer": 0, "explain_vi": "**lift people out of poverty**."}, {"item": "lawlessness", "q": "Which word describes a single act that breaks the law?", "options": ["an offence", "lawlessness", "lawless", "justice"], "answer": 0, "explain_vi": "*lawlessness* là cả một tình trạng. *an offence* là một hành vi phạm tội."}, {"item": "in the aggregate", "q": "Which is the more common, neutral alternative to *in the aggregate*?", "options": ["overall", "in aggregate of", "at aggregate", "totally"], "answer": 0, "explain_vi": "**overall**."}, {"item": "a decent job with prospects", "q": "Which phrase means 'chances of future success in a career'?", "options": ["career prospects", "career prospect of", "career prospecting", "career aspect"], "answer": 0, "explain_vi": "**career prospects** (số nhiều)."}, {"item": "stunt growth", "q": "Which verb best means 'to make development incomplete or weak'?", "options": ["stunt", "limit", "slow down", "end"], "answer": 0, "explain_vi": "*stunt* có hình ảnh phát triển còi cọc."}, {"item": "insular lifestyles", "q": "Which verb fits a celebrity publicly supporting a product?", "options": ["endorse", "promote", "stunt", "aggregate"], "answer": 0, "explain_vi": "*endorse* hợp với người công khai ủng hộ."}, {"item": "feel disconnected and isolated from", "q": "Which preposition follows *alienated* (= feeling like an outsider)?", "options": ["from", "by", "of", "with"], "answer": 0, "explain_vi": "**alienated from**."}]}, {"id": "s3", "type": "judge", "minutes": 6, "title_vi": "Câu này có tự nhiên không?", "title_en": "Natural or not?", "purpose_vi": "Rất nhiều câu ở đây lấy từ chính những lỗi trong bài mẫu ban đầu.", "instructions_vi": "Quyết định câu có tự nhiên không.", "instructions_en": "Natural or not?", "questions": [{"item": "higher living standards", "sentence": "Modern citizens can enjoy higher living standards than their predecessors.", "natural": false, "explain_vi": "Câu gốc của bài mẫu: *modern citizens* chưa tự nhiên.", "fix": "Citizens today enjoy higher living standards than their predecessors."}, {"item": "in material terms", "sentence": "While this is true in materialistic terms, I partly disagree.", "natural": false, "explain_vi": "Câu gốc của bài mẫu: sai nghĩa *materialistic*.", "fix": "While this is true in material terms, I partly disagree."}, {"item": "below the poverty line", "sentence": "The majority of the population had to live under the poverty line.", "natural": false, "explain_vi": "Câu gốc của bài mẫu: sai giới từ.", "fix": "The majority of the population had to live below the poverty line."}, {"item": "lawlessness", "sentence": "People were prone to famine and crimes.", "natural": false, "explain_vi": "Câu gốc của bài mẫu.", "fix": "People were vulnerable to famine and lawlessness."}, {"item": "in the aggregate", "sentence": "Each item on its own can contribute small bursts of happiness and, in the aggregate, uplift one's levels of satisfaction.", "natural": true, "explain_vi": "Câu từ bài mẫu, đúng (dù *raise* tự nhiên hơn *uplift*)."}, {"item": "a decent job with prospects", "sentence": "Those succeeding continue to be under pressure to get promotion opportunities.", "natural": false, "explain_vi": "Câu gốc của bài mẫu.", "fix": "Those who succeed remain under pressure to maintain high performance and win promotion."}, {"item": "stunt growth", "sentence": "They may develop inferiority complexes, which engender anxiety and limit their growth.", "natural": false, "explain_vi": "Câu gốc của bài mẫu: *limit* yếu.", "fix": "They may develop inferiority complexes, which engender anxiety and stunt their personal growth."}, {"item": "insular lifestyles", "sentence": "The presence of electronic devices further endorses insular lifestyles.", "natural": false, "explain_vi": "Câu gốc của bài mẫu: sai collocation.", "fix": "The presence of electronic devices further promotes insular lifestyles."}, {"item": "feel disconnected and isolated from", "sentence": "Social bonds may be weakened, causing individuals to feel alienated by their own culture.", "natural": false, "explain_vi": "Câu gốc của bài mẫu.", "fix": "Social bonds may weaken, leaving individuals feeling disconnected and isolated from their own community."}]}, {"id": "s4", "type": "rewrite", "minutes": 11, "title_vi": "Nâng câu band 6.5 lên band 8", "title_en": "Upgrade the sentence", "purpose_vi": "Tự đặt từ vào câu của chính mình.", "instructions_vi": "Viết lại câu, bấm Kiểm tra, so với mẫu và tự đánh giá. Phần này sẽ được gửi cho thầy.", "instructions_en": "Rewrite, check, compare.", "questions": [{"item": "higher living standards", "source": "People today have more money and comfort than people in the past.", "task_vi": "Dùng *enjoy higher living standards*.", "must_use": [{"label": "living standards", "pattern": "(higher|rising|better|improved)\\s+(living standards|standards of living)"}], "models": ["Citizens today enjoy higher living standards than previous generations.", "People today enjoy far higher living standards than their predecessors."], "explain_vi": "*predecessors* tránh lặp *people in the past*."}, {"item": "in material terms", "source": "When we only look at money and things, life is better now.", "task_vi": "Dùng *in material terms*.", "must_use": [{"label": "in material terms", "pattern": "in material terms"}], "models": ["In material terms, life is better now.", "Life today is undoubtedly better in material terms."], "explain_vi": "Gói cả vế *When we only look at…*."}, {"item": "lawlessness", "source": "In the past, many towns had no law and order.", "task_vi": "Dùng *lawlessness*.", "must_use": [{"label": "lawlessness", "pattern": "lawlessness"}], "models": ["In the past, many towns suffered from widespread lawlessness.", "Many towns were once plagued by lawlessness."], "explain_vi": "*suffer from / be plagued by lawlessness*."}, {"item": "a decent job with prospects", "source": "It is hard for young people to find a good job where they can get promoted.", "task_vi": "Dùng *a decent job with prospects*.", "must_use": [{"label": "decent job", "pattern": "decent jobs?"}], "models": ["Young people struggle to secure a decent job with prospects.", "Securing a decent job with prospects is increasingly difficult for young people."], "explain_vi": "*secure* thay cho *find*."}, {"item": "insular lifestyles", "source": "Phones and laptops make people stay at home and not meet others.", "task_vi": "Dùng *promote insular lifestyles*.", "must_use": [{"label": "insular …", "pattern": "insular (lifestyles?|communities|lives|life)"}], "models": ["Electronic devices promote insular lifestyles.", "Smartphones and laptops tend to promote insular lifestyles."], "explain_vi": "*promote*, không dùng *endorse*."}, {"item": "feel disconnected and isolated from", "source": "Many elderly people feel that they are not part of their community anymore.", "task_vi": "Dùng *feel disconnected / isolated from*.", "must_use": [{"label": "feel … from", "pattern": "feel\\w*\\s+(\\w+\\s+){0,2}(disconnected|isolated)"}], "models": ["Many elderly people feel disconnected from their community.", "Many older people feel increasingly isolated from their local community."], "explain_vi": "Giới từ *from*."}]}, {"id": "s5", "type": "reflect", "minutes": 1, "title_vi": "Tự đánh giá", "title_en": "Self-rating", "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.", "instructions_vi": "Chọn mức độ trung thực cho từng khung.", "instructions_en": "Rate each frame honestly."}]};
+(function(){
+"use strict";
+const M = DATA.meta, $app = document.getElementById("app");
+const KEY = "v8:" + M.topic_en + ":" + (M.cycle||"A") + ":" + M.session;
+let S = {name:"", rec:{}, elapsed:0};
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e) {}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} }
+document.body.dataset.theme = M.theme || "forest";
+
+/* ---------- helpers ---------- */
+function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function fmt(s){
+  return esc(s)
+    .replace(/\[\[(.+?)\]\]/g, '<mark class="t">$1</mark>')
+    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+    .replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<i>$2</i>");
+}
+function el(tag, attrs, html){
+  const e = document.createElement(tag);
+  if (attrs) for (const k in attrs){ if (k === "class") e.className = attrs[k]; else e.setAttribute(k, attrs[k]); }
+  if (html != null) e.innerHTML = html;
+  return e;
+}
+function shuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function norm(s){ return String(s||"").toLowerCase().replace(/[’‘`]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g," ").replace(/^[\s"']+|[\s.,;:!?"']+$/g,"").trim(); }
+function words(s){ const m = String(s||"").trim().match(/[A-Za-zÀ-ỹ0-9'’-]+/g); return m ? m.length : 0; }
+function rx(p){ try { return new RegExp(p, "i"); } catch(e) { return null; } }
+function bi(vi, en){ return (vi ? "<div>" + fmt(vi) + "</div>" : "") + (en ? '<div class="en">' + fmt(en) + "</div>" : ""); }
+const ALL_ITEMS = (M.items||[]).concat(M.review_items||[]);
+
+/* ---------- scoring ---------- */
+const OBJ = new Set(["match","mcq","gap","judge","model_text"]);
+let totalObj = 0;
+function rec(id, data){ S.rec[id] = Object.assign(S.rec[id] || {}, data); save(); refresh(); }
+function refresh(){
+  let done = 0, ok = 0;
+  for (const id in S.rec){ const r = S.rec[id]; if (r.obj && r.done){ done++; if (r.ok) ok++; } }
+  document.getElementById("score").textContent = ok + "/" + totalObj;
+  document.getElementById("prog").style.width = (totalObj ? Math.round(done / totalObj * 100) : 0) + "%";
+  document.querySelectorAll("[data-sscore]").forEach(n => {
+    const sid = n.dataset.sscore; let d = 0, o = 0, t = +n.dataset.total;
+    for (const id in S.rec){ if (id.indexOf(sid + ":") === 0 && S.rec[id].obj && S.rec[id].done){ d++; if (S.rec[id].ok) o++; } }
+    n.innerHTML = "Phần này · This part: <b>" + o + "/" + t + "</b>";
+    const a = document.querySelector('.toc a[href="#' + sid + '"]'); if (a) a.classList.toggle("done", d === t && t > 0);
+  });
+}
+
+/* ---------- clock ---------- */
+const clock = document.getElementById("clock");
+setInterval(() => { S.elapsed = (S.elapsed||0) + 1; const m = Math.floor(S.elapsed / 60), s = S.elapsed % 60; clock.textContent = m + ":" + String(s).padStart(2,"0"); if (S.elapsed % 10 === 0) save(); }, 1000);
+
+/* ---------- hero ---------- */
+document.title = M.topic_en + " · Buổi " + M.session + " · " + M.title_en;
+document.getElementById("barTitle").textContent = M.topic_vi + " · Buổi " + M.session + "/" + M.total_sessions;
+const totalMin = DATA.sections.reduce((a, s) => a + (+s.minutes || 0), 0);
+const hero = el("header", {class:"hero"});
+hero.innerHTML =
+  '<div class="eyebrow"><span class="chip">IELTS Writing Task 2 · Band 8+</span>' +
+  '<span class="chip">' + esc(M.topic_vi) + " · " + esc(M.topic_en) + "</span>" +
+  '<span class="chip ghost">Buổi ' + M.session + "/" + M.total_sessions + " · Ngày " + M.day + "</span>" +
+  '<span class="chip ghost">≈ ' + totalMin + " phút</span></div>" +
+  "<h1>" + fmt(M.title_vi) + '</h1><p class="h1en">' + fmt(M.title_en) + "</p>" +
+  '<div class="intro">' + fmt(M.intro_vi) + '<div class="en">' + fmt(M.intro_en || "") + "</div></div>" +
+  '<div class="namebox"><label for="nm">Tên học viên · Your name</label><input id="nm" placeholder="Nhập tên để gửi bài cho thầy"></div>';
+$app.appendChild(hero);
+const nm = hero.querySelector("#nm"); nm.value = S.name || ""; nm.addEventListener("input", () => { S.name = nm.value; save(); });
+const toc = el("nav", {class:"toc"}); hero.appendChild(toc);
+
+/* ---------- section renderers ---------- */
+const R = {};
+
+R.pretest = function(sec, body){
+  sec.prompts.forEach((p, i) => {
+    const id = sec.id + ":" + i, r = S.rec[id] || {};
+    const q = el("div", {class:"q"});
+    q.innerHTML = '<div class="qn">Ý ' + (i+1) + '</div><div class="src"><div class="lbl">Ý tiếng Việt</div>' + fmt(p.vi) + "</div>";
+    const ta = el("textarea", {placeholder:"Viết câu tiếng Anh của bạn trước… · Write your own version first"}); ta.value = r.text || "";
+    ta.addEventListener("input", () => rec(id, {text: ta.value, item: p.item, kind: "pretest", src: p.vi}));
+    const row = el("div", {class:"row"}), b = el("button", {class:"btn sec2", type:"button"}, "Xem câu band 8 · Reveal");
+    const out = el("div");
+    function show(){ out.innerHTML = '<div class="model"><div class="lbl">Band 8</div><div class="serif">' + fmt(p.model) + "</div>" + (p.note_vi ? '<div style="margin-top:6px;font-size:14.5px">' + fmt(p.note_vi) + "</div>" : "") + "</div>"; b.disabled = true; }
+    b.onclick = () => { rec(id, {text: ta.value, item: p.item, kind: "pretest", src: p.vi, shown: true}); show(); };
+    if (r.shown) show();
+    row.appendChild(b); q.append(ta, row, out); body.appendChild(q);
+  });
+};
+
+function mcqBlock(sec, qq, i, body, label, n){
+  const id = sec.id + ":" + i, r = S.rec[id];
+  totalObj++;
+  const q = el("div", {class:"q"});
+  q.innerHTML = '<div class="qn">' + (label || "Câu") + " " + ((n != null ? n : i) + 1) + '</div><div class="serif">' + fmt(qq.q) + "</div>";
+  const opts = el("div", {class:"opts"}), fb = el("div");
+  const order = shuffle(qq.options.map((o, k) => k));
+  const btns = order.map(k => { const b = el("button", {class:"opt", type:"button"}, fmt(qq.options[k])); b.dataset.k = k; opts.appendChild(b); return b; });
+  function apply(k){
+    btns.forEach(b => { b.disabled = true; const kk = +b.dataset.k; if (kk === qq.answer) b.classList.add("right"); else if (kk === k) b.classList.add("wrong"); });
+    const ok = k === qq.answer;
+    fb.innerHTML = '<div class="fb ' + (ok ? "ok" : "no") + '"><span class="lab">' + (ok ? "Chính xác ✓ " : "Chưa đúng ✗ ") + "</span>" + fmt(qq.explain_vi || "") + "</div>";
+  }
+  btns.forEach(b => b.onclick = () => { const k = +b.dataset.k; rec(id, {obj:true, done:true, ok: k === qq.answer, item: qq.item, choice: k}); apply(k); });
+  if (r && r.done) apply(r.choice);
+  q.append(opts, fb); body.appendChild(q);
+}
+R.mcq = function(sec, body){ sec._qs.forEach(({q, i}, n) => mcqBlock(sec, q, i, body, null, n)); };
+
+R.model_text = function(sec, body){
+  if (sec.question_en) body.appendChild(el("div", {class:"prompt"}, fmt(sec.question_en)));
+  sec.paragraphs.forEach(p => body.appendChild(el("p", {class:"para"}, fmt(p))));
+  (sec.questions || []).forEach((qq, i) => mcqBlock(sec, qq, i, body, "Câu hỏi chú ý"));
+};
+
+R.profiles = function(sec, body){
+  const wrap = el("div", {class:"cards"});
+  sec.cards.forEach((c, i) => {
+    const id = sec.id + ":" + i, r = S.rec[id] || {};
+    const d = el("div", {class:"card" + (r.open ? " open" : "")});
+    const kv = [
+      ["Nghĩa · Meaning", "<b>" + fmt(c.vi) + "</b><br><span style='color:var(--muted)'>" + fmt(c.en_def) + "</span>"],
+      ["Collocations", (c.collocations||[]).map(fmt).join(" · ")],
+      ["Khung ngữ pháp", fmt(c.pattern)],
+      ["Register", fmt(c.register)],
+      ["Sắc thái", fmt(c.connotation)],
+      ["Phân biệt", fmt(c.contrast_vi)],
+      ["Họ từ", fmt(c.family)]
+    ].filter(x => x[1]).map(x => "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>").join("");
+    d.innerHTML = '<div><span class="w">' + esc(c.item) + '</span><span class="pos">' + esc(c.pos||"") + " " + esc(c.ipa||"") + "</span></div>" +
+      '<div class="ex serif">' + fmt(c.example) + "</div>" +
+      '<div class="flip row"><span style="font-size:14px;color:var(--muted)">Đoán nghĩa trong đầu trước khi lật · Guess first.</span></div>' +
+      '<div class="det"><dl class="kv">' + kv + "</dl>" +
+      (c.pitfall_vi ? '<div style="margin-top:12px;font-size:14.5px"><b>⚠ Bẫy cho người Việt:</b> ' + fmt(c.pitfall_vi) + "</div>" : "") +
+      (c.wrong ? '<div class="pair"><div class="x">✗ ' + fmt(c.wrong) + '</div><div class="v">✓ ' + fmt(c.right) + "</div></div>" : "") + "</div>";
+    const b = el("button", {class:"btn sec2", type:"button"}, "Lật thẻ · Reveal");
+    b.onclick = () => { d.classList.add("open"); rec(id, {open:true}); };
+    d.querySelector(".flip").prepend(b);
+    wrap.appendChild(d);
+  });
+  body.appendChild(wrap);
+};
+
+R.structures = function(sec, body){
+  const wrap = el("div", {class:"cards"});
+  sec.cards.forEach(c => {
+    wrap.appendChild(el("div", {class:"card open"},
+      '<div><span class="w" style="font-size:18px">' + fmt(c.name_vi) + '</span><span class="pos">' + fmt(c.name_en) + "</span></div>" +
+      '<div style="margin-top:8px;font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--accent-soft);padding:6px 10px;border-radius:8px;display:inline-block">' + fmt(c.form) + "</div>" +
+      '<div style="margin-top:8px;font-size:14.5px">' + fmt(c.function_vi) + "</div>" +
+      '<div class="ex serif" style="margin-top:8px">' + fmt(c.example) + "</div>" +
+      (c.pitfall_vi ? '<div style="font-size:14px;color:var(--bad)">⚠ ' + fmt(c.pitfall_vi) + "</div>" : "")));
+  });
+  body.appendChild(wrap);
+};
+
+R.match = function(sec, body){
+  const rights = shuffle(sec.pairs.map(p => p.right));
+  const head = el("div", {class:"mrow", style:"font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em"}, "<div>" + esc(sec.left_label||"") + "</div><div>" + esc(sec.right_label||"") + "</div>");
+  body.appendChild(head);
+  const rows = sec.pairs.map((p, i) => {
+    totalObj++;
+    const row = el("div", {class:"mrow"});
+    row.innerHTML = "<div><b>" + fmt(p.left) + "</b></div>";
+    const s = el("select"); s.innerHTML = '<option value="">— chọn · choose —</option>' + rights.map(r => '<option value="' + esc(r) + '">' + esc(r) + "</option>").join("");
+    row.appendChild(s); body.appendChild(row);
+    return {p, s, row, id: sec.id + ":" + i};
+  });
+  const bar = el("div", {class:"row"}), b = el("button", {class:"btn", type:"button"}, "Kiểm tra · Check");
+  bar.appendChild(b); body.appendChild(bar);
+  function apply(vals){
+    rows.forEach((x, i) => {
+      x.s.value = vals[i] || ""; x.s.disabled = true;
+      const ok = vals[i] === x.p.right; x.s.classList.add(ok ? "right" : "wrong");
+      if (!ok) x.row.appendChild(el("div", {class:"fix"}, "✓ " + fmt(x.p.right)));
+    });
+    b.disabled = true;
+  }
+  b.onclick = () => {
+    const vals = rows.map(x => x.s.value);
+    rows.forEach((x, i) => rec(x.id, {obj:true, done:true, ok: vals[i] === x.p.right, item: x.p.item, val: vals[i]}));
+    apply(vals);
+  };
+  if (rows.every(x => S.rec[x.id] && S.rec[x.id].done)) apply(rows.map(x => S.rec[x.id].val));
+};
+
+R.gap = function(sec, body){
+  if (sec.bank){ const items = shuffle(sec.questions.map(q => q.answers[0])); body.appendChild(el("div", {class:"checks"}, items.map(w => '<span class="ck">' + esc(w) + "</span>").join(""))); }
+  sec._qs.forEach(({q: qq, i}, n) => {
+    const id = sec.id + ":" + i, r = S.rec[id];
+    totalObj++;
+    const q = el("div", {class:"q"});
+    const parts = String(qq.text).split("___");
+    q.innerHTML = '<div class="qn">Câu ' + (n+1) + '</div><div class="serif">' + fmt(parts[0]) + '<input class="gap" autocomplete="off" spellcheck="false">' + fmt(parts.slice(1).join("___")) + "</div>";
+    const inp = q.querySelector("input"), row = el("div", {class:"row"}), fb = el("div");
+    const b = el("button", {class:"btn", type:"button"}, "Kiểm tra · Check");
+    row.appendChild(b);
+    let usedHint = false, hb = null;
+    if (qq.hint){ hb = el("button", {class:"btn sec2", type:"button"}, "Gợi ý · Hint"); row.appendChild(hb);
+      hb.onclick = () => { usedHint = true; hb.disabled = true; q.appendChild(el("div", {class:"hint"}, "💡 " + fmt(qq.hint))); }; }
+    function apply(val){
+      const ok = qq.answers.some(a => norm(a) === norm(val));
+      inp.value = val; inp.disabled = true; inp.classList.add(ok ? "right" : "wrong"); b.disabled = true; if (hb) hb.disabled = true;
+      fb.innerHTML = '<div class="fb ' + (ok ? "ok" : "no") + '"><span class="lab">' + (ok ? "Chính xác ✓ " : "Đáp án: " + esc(qq.answers.join(" / ")) + " · ") + "</span>" + fmt(qq.explain_vi || "") + "</div>";
+      return ok;
+    }
+    function check(){ if (!inp.value.trim()) { inp.focus(); return; } const ok = apply(inp.value); rec(id, {obj:true, done:true, ok, item: qq.item, val: inp.value, hint: usedHint}); }
+    b.onclick = check; inp.addEventListener("keydown", e => { if (e.key === "Enter") check(); });
+    if (r && r.done) apply(r.val);
+    q.append(row, fb); body.appendChild(q);
+  });
+};
+
+R.judge = function(sec, body){
+  sec._qs.forEach(({q: qq, i}, n) => {
+    const id = sec.id + ":" + i, r = S.rec[id];
+    totalObj++;
+    const q = el("div", {class:"q"});
+    q.innerHTML = '<div class="qn">Câu ' + (n+1) + '</div><div class="serif">' + fmt(qq.sentence) + "</div>";
+    const opts = el("div", {class:"row"}), fb = el("div");
+    const yes = el("button", {class:"opt", type:"button"}, "✓ Tự nhiên · Natural"), no = el("button", {class:"opt", type:"button"}, "✗ Không tự nhiên · Unnatural");
+    opts.append(yes, no);
+    function apply(v){
+      const ok = v === qq.natural; yes.disabled = no.disabled = true;
+      (qq.natural ? yes : no).classList.add("right"); if (!ok) (v ? yes : no).classList.add("wrong");
+      fb.innerHTML = '<div class="fb ' + (ok ? "ok" : "no") + '"><span class="lab">' + (ok ? "Chính xác ✓ " : "Chưa đúng ✗ ") + "</span>" +
+        (!qq.natural && qq.fix ? '<div class="serif" style="margin:4px 0">✓ ' + fmt(qq.fix) + "</div>" : "") + fmt(qq.explain_vi || "") + "</div>";
+    }
+    yes.onclick = () => { rec(id, {obj:true, done:true, ok: qq.natural === true, item: qq.item, val: true}); apply(true); };
+    no.onclick = () => { rec(id, {obj:true, done:true, ok: qq.natural === false, item: qq.item, val: false}); apply(false); };
+    if (r && r.done) apply(r.val);
+    q.append(opts, fb); body.appendChild(q);
+  });
+};
+
+R.rewrite = function(sec, body){
+  sec._qs.forEach(({q: qq, i}, n) => {
+    const id = sec.id + ":" + i, r = S.rec[id] || {};
+    const q = el("div", {class:"q"});
+    q.innerHTML = '<div class="qn">Câu ' + (n+1) + '</div><div class="src"><div class="lbl">Câu gốc / Ý gốc</div><div class="serif">' + fmt(qq.source) + "</div></div>" +
+      '<div style="margin:8px 0;font-size:14.5px">👉 ' + fmt(qq.task_vi) + "</div>";
+    const ta = el("textarea", {placeholder:"Viết câu của bạn · Your sentence"}); ta.value = r.text || "";
+    ta.addEventListener("input", () => rec(id, {text: ta.value, item: qq.item, kind: "rewrite", src: qq.source}));
+    const row = el("div", {class:"row"}), b = el("button", {class:"btn", type:"button"}, "Kiểm tra & xem mẫu · Check");
+    row.appendChild(b);
+    const out = el("div");
+    function show(text, self){
+      const res = (qq.must_use||[]).map(m => { const re = rx(m.pattern); return {label: m.label, ok: !!(re && re.test(text))}; });
+      out.innerHTML = '<div class="checks">' + res.map(x => '<span class="ck ' + (x.ok ? "y" : "n") + '">' + (x.ok ? "✓ " : "✗ ") + esc(x.label) + "</span>").join("") + "</div>" +
+        '<div class="model"><div class="lbl">Câu mẫu · Model' + ((qq.models||[]).length > 1 ? "s" : "") + "</div>" + (qq.models||[]).map(m => '<div class="serif">• ' + fmt(m) + "</div>").join("") +
+        (qq.explain_vi ? '<div style="margin-top:6px;font-size:14.5px">' + fmt(qq.explain_vi) + "</div>" : "") + "</div>" +
+        '<div class="self">Tự đánh giá câu của bạn · Self-check: </div>';
+      const sd = out.querySelector(".self");
+      const good = el("button", {class:"btn sec2", type:"button"}, "Đạt"), bad = el("button", {class:"btn sec2", type:"button"}, "Chưa đạt");
+      function mark(v){ good.classList.toggle("on", v === "ok"); bad.classList.toggle("on", v === "no"); good.style.background = v === "ok" ? "var(--ok-soft)" : ""; bad.style.background = v === "no" ? "var(--bad-soft)" : ""; }
+      good.onclick = () => { rec(id, {self: "ok"}); mark("ok"); }; bad.onclick = () => { rec(id, {self: "no"}); mark("no"); };
+      sd.append(" ", good, " ", bad); if (self) mark(self);
+      return res;
+    }
+    b.onclick = () => { if (!ta.value.trim()) { ta.focus(); return; } const res = show(ta.value, (S.rec[id]||{}).self); rec(id, {text: ta.value, item: qq.item, kind: "rewrite", src: qq.source, checked: true, checks: res}); };
+    if (r.checked) show(r.text || "", r.self);
+    q.append(ta, row, out); body.appendChild(q);
+  });
+};
+
+R.write = function(sec, body){
+  const id = sec.id + ":0", r = S.rec[id] || {};
+  body.appendChild(el("div", {class:"prompt"}, fmt(sec.task_en)));
+  if (sec.task_vi) body.appendChild(el("div", {style:"font-size:14.5px;margin-bottom:8px"}, fmt(sec.task_vi)));
+  const meta = el("div", {class:"wmeta"});
+  meta.innerHTML = "Số từ · Words: <b class='wc'>0</b> / " + sec.word_min + "–" + sec.word_max +
+    " &nbsp;·&nbsp; Từ đích đã dùng · Items used: <b class='ic'>0</b> / tối thiểu " + (sec.target_min||0) +
+    (sec.timer_minutes ? " &nbsp;·&nbsp; <span class='timer'>" + sec.timer_minutes + ":00</span> <button class='btn sec2 tb' type='button' style='padding:4px 10px;font-size:13px'>▶ Bấm giờ</button>" : "");
+  const chips = el("div", {class:"ichips"});
+  const items = M.items || [];
+  const cs = items.map(it => { const c = el("span", {class:"ichip"}, esc(it.item)); chips.appendChild(c); return c; });
+  const ta = el("textarea", {style:"min-height:230px", placeholder:"Viết đoạn văn của bạn ở đây… · Write here"}); ta.value = r.text || "";
+  function upd(){
+    const t = ta.value; meta.querySelector(".wc").textContent = words(t);
+    let n = 0; const used = [];
+    items.forEach((it, k) => { const re = rx(it.pattern); const on = !!(re && re.test(t)); cs[k].classList.toggle("on", on); if (on){ n++; used.push(it.item); } });
+    meta.querySelector(".ic").textContent = n;
+    return used;
+  }
+  ta.addEventListener("input", () => { const used = upd(); rec(id, {kind:"write", text: ta.value, words: words(ta.value), used}); });
+  const tb = meta.querySelector(".tb");
+  if (tb){
+    const tl = meta.querySelector(".timer"); let left = (r.left != null ? r.left : sec.timer_minutes * 60), h = null;
+    const draw = () => { const a = Math.abs(left); tl.textContent = (left < 0 ? "-" : "") + Math.floor(a/60) + ":" + String(a%60).padStart(2,"0"); tl.classList.toggle("over", left < 0); };
+    draw();
+    tb.onclick = () => { if (h){ clearInterval(h); h = null; tb.textContent = "▶ Tiếp tục"; return; } tb.textContent = "⏸ Tạm dừng"; h = setInterval(() => { left--; draw(); if (left % 5 === 0) rec(id, {left}); }, 1000); };
+  }
+  const row = el("div", {class:"row"}), sub = el("button", {class:"btn", type:"button"}, sec.model ? "Nộp & xem bài mẫu · Submit" : "Nộp · Submit");
+  row.appendChild(sub);
+  const out = el("div");
+  function show(){
+    sub.disabled = true;
+    let h = '<div class="cl" style="margin-top:14px"><div style="font-weight:600;margin-bottom:4px">Tự soát · Self-check</div>' +
+      (sec.checklist||[]).map((c, k) => '<label><input type="checkbox" data-k="' + k + '"' + ((S.rec[id]||{}).cl && S.rec[id].cl[k] ? " checked" : "") + "> " + fmt(c) + "</label>").join("") + "</div>";
+    if (sec.model) h += '<div class="model"><div class="lbl">Bài mẫu band 8.5–9 · Model</div><p class="para" style="margin:6px 0 0">' + fmt(sec.model) + "</p>" + (sec.model_note_vi ? '<div style="font-size:14.5px;margin-top:6px">' + fmt(sec.model_note_vi) + "</div>" : "") + "</div>";
+    out.innerHTML = h;
+    out.querySelectorAll("input[type=checkbox]").forEach(cb => cb.onchange = () => { const cl = ((S.rec[id]||{}).cl || {}); cl[cb.dataset.k] = cb.checked; rec(id, {cl}); });
+  }
+  sub.onclick = () => { if (words(ta.value) < 10) { ta.focus(); return; } const used = upd(); rec(id, {kind:"write", text: ta.value, words: words(ta.value), used, submitted:true}); show(); };
+  body.append(meta, chips, ta, row, out);
+  upd(); if (r.submitted) show();
+};
+
+R.reflect = function(sec, body){
+  const labels = ["Chưa nhớ", "Nhớ, chưa chắc cách dùng", "Dùng được tự tin"];
+  (M.items||[]).forEach(it => {
+    const id = sec.id + ":" + it.item, r = S.rec[id] || {};
+    const row = el("div", {class:"rf"}, "<div><b>" + esc(it.item) + '</b> <span style="color:var(--muted);font-size:14px">— ' + esc(it.vi||"") + "</span></div>");
+    const lv = el("div", {class:"lv"});
+    labels.forEach((l, k) => { const b = el("button", {type:"button"}, l); b.dataset.l = k; if (r.level === k) b.classList.add("on");
+      b.onclick = () => { lv.querySelectorAll("button").forEach(x => x.classList.remove("on")); b.classList.add("on"); rec(id, {kind:"reflect", item: it.item, level: k}); }; lv.appendChild(b); });
+    row.appendChild(lv); body.appendChild(row);
+  });
+};
+
+/* ---------- build sections ---------- */
+DATA.sections.forEach((sec, n) => {
+  const list = sec.questions || sec.prompts || [];
+  sec._qs = list.map((q, i) => ({q, i}));
+  if (sec.shuffle) sec._qs = shuffle(sec._qs);
+  const s = el("section", {class:"sec", id: sec.id});
+  s.innerHTML = '<div class="sec-h"><div class="num">' + (n+1) + "</div><div><h2>" + fmt(sec.title_vi) + '</h2><div class="en">' + fmt(sec.title_en || "") + "</div></div>" +
+    (sec.minutes ? '<span class="mins">≈ ' + sec.minutes + " phút</span>" : "") + "</div>" +
+    (sec.purpose_vi ? '<div class="purpose">🎯 ' + fmt(sec.purpose_vi) + "</div>" : "") +
+    ((sec.instructions_vi || sec.instructions_en) ? '<div class="instr">' + bi(sec.instructions_vi, sec.instructions_en) + "</div>" : "");
+  const body = el("div", {class:"body"});
+  s.appendChild(body);
+  const before = totalObj;
+  (R[sec.type] || (() => body.appendChild(el("p", null, "Unknown type: " + esc(sec.type)))))(sec, body);
+  const nObj = totalObj - before;
+  if (nObj > 0) body.appendChild(el("div", {class:"sscore", "data-sscore": sec.id, "data-total": nObj}));
+  $app.appendChild(s);
+  toc.appendChild(el("a", {href: "#" + sec.id}, (n+1) + ". " + esc(sec.title_vi)));
+});
+
+/* ---------- report ---------- */
+const rep = el("section", {class:"sec report", id:"report"});
+rep.innerHTML = '<div class="sec-h"><div class="num">✉</div><div><h2>Gửi bài cho thầy</h2><div class="en">Send your work to your teacher</div></div></div>' +
+  '<div class="instr"><div>Làm xong, bấm nút dưới đây để sao chép toàn bộ bài làm, rồi dán gửi thầy qua Zalo hoặc email.</div><div class="en">Copy your whole report and paste it to your teacher.</div></div>';
+const rb = el("div", {class:"body"});
+rb.innerHTML = '<div class="row"><button class="btn" type="button" id="mk">📋 Sao chép bài làm gửi thầy</button><span class="msg" id="msg"></span></div>';
+const out = el("textarea", {readonly: "", style: "margin-top:12px;display:none"});
+rb.appendChild(out); rep.appendChild(rb); $app.appendChild(rep);
+
+function buildReport(){
+  const L = [], line = "────────────────────────";
+  const d = new Date();
+  L.push("BÀI LÀM · " + M.topic_en + " (" + M.topic_vi + ") · Chu kỳ " + (M.cycle||"A") + " · Buổi " + M.session + "/" + M.total_sessions + " (Ngày " + M.day + ")");
+  L.push("Học viên: " + (S.name || "(chưa nhập tên)") + " · Ngày làm: " + d.toLocaleDateString("vi-VN") + " · Thời gian: " + Math.round((S.elapsed||0)/60) + " phút");
+  let ok = 0, done = 0; const weak = {};
+  for (const id in S.rec){ const r = S.rec[id]; if (r.obj && r.done){ done++; if (r.ok) ok++; else if (r.item) weak[r.item] = (weak[r.item]||0) + 1; if (r.ok && r.hint && r.item) weak[r.item] = (weak[r.item]||0) + 0.5; } }
+  L.push("Điểm phần tự chấm: " + ok + "/" + totalObj + (done < totalObj ? " (mới làm " + done + " câu)" : "") + (totalObj ? " · " + Math.round(ok/totalObj*100) + "%" : ""));
+  const wk = Object.keys(weak).sort((a, b) => weak[b] - weak[a]);
+  L.push("Từ cần ôn (sai hoặc phải dùng gợi ý): " + (wk.length ? wk.map(k => k + " (" + weak[k] + ")").join(", ") : "không có"));
+  L.push(line);
+  DATA.sections.forEach((sec, n) => {
+    const pre = sec.id + ":";
+    const keys = Object.keys(S.rec).filter(k => k.indexOf(pre) === 0);
+    if (OBJ.has(sec.type)){
+      let o = 0, t = 0; keys.forEach(k => { if (S.rec[k].obj && S.rec[k].done){ t++; if (S.rec[k].ok) o++; } });
+      const wrong = keys.filter(k => S.rec[k].obj && S.rec[k].done && !S.rec[k].ok).map(k => S.rec[k].item + (S.rec[k].val != null && typeof S.rec[k].val === "string" ? " [ghi: " + S.rec[k].val + "]" : ""));
+      L.push((n+1) + ". " + sec.title_vi + ": " + o + "/" + t + (wrong.length ? " · Sai: " + wrong.join("; ") : ""));
+    } else if (sec.type === "pretest" || sec.type === "rewrite"){
+      L.push((n+1) + ". " + sec.title_vi + ":");
+      (sec.questions || sec.prompts).forEach((q, i) => {
+        const r = S.rec[pre + i] || {};
+        L.push("   • [" + q.item + "] " + (q.source || q.vi));
+        L.push("     → " + (r.text ? r.text.trim() : "(bỏ trống)"));
+        if (r.checks) L.push("     Kiểm tra: " + r.checks.map(c => (c.ok ? "✓ " : "✗ ") + c.label).join(", ") + (r.self ? " · Tự đánh giá: " + (r.self === "ok" ? "Đạt" : "Chưa đạt") : ""));
+      });
+    } else if (sec.type === "write"){
+      const r = S.rec[pre + "0"] || {};
+      L.push((n+1) + ". " + sec.title_vi + " (" + (r.words||0) + " từ · từ đích: " + ((r.used||[]).join(", ") || "chưa có") + "):");
+      L.push(r.text ? r.text.trim() : "(chưa viết)");
+      if (sec.checklist && r.cl){ L.push("   Tự soát: " + sec.checklist.map((c, k) => (r.cl[k] ? "☑ " : "☐ ") + c.replace(/\*+/g,"")).join(" | ")); }
+    } else if (sec.type === "reflect"){
+      const lab = ["Chưa nhớ", "Chưa chắc cách dùng", "Tự tin"];
+      L.push((n+1) + ". Tự đánh giá: " + (M.items||[]).map(it => { const r = S.rec[pre + it.item]; return it.item + " = " + (r && r.level != null ? lab[r.level] : "?"); }).join(" · "));
+    }
+  });
+  return L.join("\n");
+}
+rb.querySelector("#mk").onclick = () => {
+  const txt = buildReport(); out.style.display = "block"; out.value = txt; S.reported = new Date().toISOString(); save();
+  const msg = rb.querySelector("#msg");
+  const fallback = () => { out.select(); try { document.execCommand("copy"); msg.textContent = "Đã sao chép ✓"; } catch(e) { msg.textContent = "Hãy chọn và sao chép nội dung bên dưới."; } };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(() => msg.textContent = "Đã sao chép ✓ Dán gửi thầy nhé.", fallback); else fallback();
+};
+$app.appendChild(el("div", {class:"foot"}, "Bài làm được lưu tự động trên trình duyệt này · Your answers are saved in this browser."));
+refresh();
+})();
+</script>
+</body>
+</html>
