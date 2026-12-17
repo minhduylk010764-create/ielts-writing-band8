@@ -1,0 +1,622 @@
+{
+ "meta": {
+  "topic_en": "Foreign interference set I",
+  "topic_vi": "Can thiệp vào nước khác (chính trị quốc tế)",
+  "cycle": "I",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 4,
+  "day": 1,
+  "title_vi": "Nạp có chủ đích",
+  "title_en": "Noticing & first retrieval",
+  "theme": "slate",
+  "intro_vi": "Bộ I: 9 mục từ bài mẫu *Countries should interfere less in the affairs of other nations*. Lưu ý 3 lỗi trong bài gốc: *interfere **with** affairs*, *called **to** question* và *becoming **immigrants*** (đúng ra là *refugees*).",
+  "intro_en": "Set I: 9 items from the foreign-interference sample.",
+  "items": [
+   {
+    "item": "refrain from",
+    "pattern": "refrain\\w*\\s+from",
+    "vi": "kiềm chế, tránh (làm gì)"
+   },
+   {
+    "item": "interfere in … affairs",
+    "pattern": "interfer\\w*\\s+(in|with)\\b|interference in",
+    "vi": "can thiệp vào công việc nội bộ"
+   },
+   {
+    "item": "take advantage of",
+    "pattern": "\\b(take|takes|took|taking|taken)\\s+advantage\\s+of",
+    "vi": "lợi dụng / tận dụng"
+   },
+   {
+    "item": "in the name of",
+    "pattern": "in the name of",
+    "vi": "nhân danh, lấy cớ là"
+   },
+   {
+    "item": "call into question",
+    "pattern": "call\\w*\\s+(\\w+\\s+){0,4}into question|called into question",
+    "vi": "đặt dấu hỏi, làm dấy lên nghi ngờ"
+   },
+   {
+    "item": "deleterious impact",
+    "pattern": "deleterious",
+    "vi": "tác động có hại"
+   },
+   {
+    "item": "under the guise of",
+    "pattern": "under the guise of",
+    "vi": "đội lốt, núp bóng"
+   },
+   {
+    "item": "go unchecked",
+    "pattern": "\\b(go|goes|went|gone|going)\\s+unchecked|unchecked",
+    "vi": "không bị kiểm soát, ngăn chặn"
+   },
+   {
+    "item": "be subjected to",
+    "pattern": "subject\\w*\\s+to",
+    "vi": "phải chịu, bị (đối xử…)"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "pretest",
+   "minutes": 3,
+   "title_vi": "Bạn sẽ viết thế nào?",
+   "title_en": "Try it first",
+   "purpose_vi": "Tự viết trước rồi so với câu band 8 giúp bạn thấy rõ mình đang thiếu từ nào.",
+   "instructions_vi": "Viết nhanh mỗi ý bằng tiếng Anh, không tra từ, rồi bấm xem câu band 8.",
+   "instructions_en": "Write first, then reveal.",
+   "prompts": [
+    {
+     "item": "call into question",
+     "vi": "Sự can thiệp của họ ngày càng bị đặt dấu hỏi.",
+     "model": "Their intervention has been increasingly [[called into question]].",
+     "note_vi": "Bài gốc viết *called to question*. Cụm đúng là *into question*."
+    },
+    {
+     "item": "under the guise of",
+     "vi": "Các tổ chức tội phạm hoạt động đội lốt công ty công nghệ.",
+     "model": "Crime syndicates operate [[under the guise of]] technology firms.",
+     "note_vi": "*under the guise of* = đội lốt."
+    },
+    {
+     "item": "go unchecked",
+     "vi": "Nếu không can thiệp, hoạt động tội phạm sẽ không bị kiểm soát.",
+     "model": "Without intervention, criminal activity will [[go unchecked]].",
+     "note_vi": "*go unchecked* = tiếp diễn không bị ngăn chặn."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "model_text",
+   "minutes": 5,
+   "title_vi": "Đọc lại bài mẫu (đã nâng cấp)",
+   "title_en": "Notice the items in context",
+   "purpose_vi": "Đoạn văn dựa trên bài mẫu thầy gửi, đã sửa những chỗ chưa tự nhiên. Các mục được tô màu.",
+   "instructions_vi": "Đọc kỹ, chú ý phần tô màu và từ đi kèm, rồi trả lời câu hỏi.",
+   "instructions_en": "Read and notice.",
+   "question_en": "Some people today have argued that countries should interfere less in the affairs of other nations. To what extent do you agree or disagree?",
+   "paragraphs": [
+    "Opinions are divided on whether nations should [[refrain from]] [[interfering in]] the [[affairs]] of other countries. The main argument for this view is that some powerful nations appear to [[take advantage of]] less developed ones [[in the name of]] progress. Military interventions justified by claims about weapons of mass destruction have been increasingly [[called into question]], not least because of the [[deleterious impact]] on local residents, many of whom became refugees.",
+    "However, under specific circumstances, intervention may be necessary. These include situations where people are [[subjected to]] oppressive treatment, or where criminal networks operate [[under the guise of]] legitimate businesses. In such cases, international action is essential, or such activity will [[go unchecked]] and spread across borders."
+   ],
+   "questions": [
+    {
+     "item": "interfere in … affairs",
+     "q": "Bài gốc viết *interfering with the affairs*. Giới từ đúng là…",
+     "options": [
+      "in",
+      "with",
+      "on",
+      "to"
+     ],
+     "answer": 0,
+     "explain_vi": "*interfere **in*** = can thiệp. *interfere **with*** = cản trở."
+    },
+    {
+     "item": "deleterious impact",
+     "q": "Bài gốc viết *many of them becoming immigrants to escape the constant war*. Từ chính xác là…",
+     "options": [
+      "refugees",
+      "immigrants",
+      "expatriates",
+      "tourists"
+     ],
+     "answer": 0,
+     "explain_vi": "Người chạy trốn chiến tranh là **refugees**. *immigrants* là người di cư nói chung."
+    },
+    {
+     "item": "call into question",
+     "q": "Cụm đúng là…",
+     "options": [
+      "called into question",
+      "called to question",
+      "called in question of",
+      "called on question"
+     ],
+     "answer": 0,
+     "explain_vi": "**call into question**."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "profiles",
+   "minutes": 8,
+   "title_vi": "Thẻ từ: đoán trước, lật sau",
+   "title_en": "Word cards: guess, then reveal",
+   "purpose_vi": "Biết một mục ở mức band 8 nghĩa là biết collocation, khung ngữ pháp, register và bẫy cho người Việt.",
+   "instructions_vi": "Đọc câu ví dụ, đoán nghĩa rồi mới lật thẻ.",
+   "instructions_en": "Read, guess, reveal.",
+   "cards": [
+    {
+     "item": "refrain from",
+     "pos": "v",
+     "example": "Many argue that nations should [[refrain from]] interfering in the affairs of other countries.",
+     "en_def": "to deliberately avoid doing something",
+     "vi": "kiềm chế, tránh (làm gì)",
+     "collocations": [
+      "refrain from doing sth",
+      "refrain from comment / violence",
+      "strongly urged to refrain from"
+     ],
+     "pattern": "refrain **from** + V-ing / N",
+     "register": "Trang trọng",
+     "connotation": "Trung tính, lịch sự.",
+     "pitfall_vi": "Sau *from* là **V-ing**. *refrain* là nội động từ, nên không viết *refrain sth* hay *refrain to do*.",
+     "wrong": "Countries should refrain to interfere.",
+     "right": "Countries should refrain from interfering.",
+     "contrast_vi": "*avoid* + V-ing trung tính. *refrain from* trang trọng, nhấn vào sự tự kiềm chế.",
+     "family": ""
+    },
+    {
+     "item": "interfere in … affairs",
+     "pos": "v frame",
+     "example": "Some argue that countries should [[interfere]] less [[in]] the internal [[affairs]] of other nations.",
+     "en_def": "to get involved in matters that are not your concern",
+     "vi": "can thiệp vào công việc (nội bộ) của nước khác",
+     "collocations": [
+      "interfere in the internal affairs of",
+      "foreign interference in",
+      "non-interference (principle)"
+     ],
+     "pattern": "interfere **in** + affairs / politics · interfere **with** + sth (= cản trở)",
+     "register": "Trang trọng, ngôn ngữ chính trị",
+     "connotation": "Thường tiêu cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *interfering **with** the affairs of other countries* → *interfering **in** the affairs*. Phân biệt: *interfere **in*** là can thiệp vào chuyện người khác, còn *interfere **with*** là cản trở (*Noise interferes with sleep*).",
+     "wrong": "Nations should not interfere with the affairs of others.",
+     "right": "Nations should not interfere in the affairs of others.",
+     "contrast_vi": "*intervene* (can thiệp, thường để giúp hoặc ngăn chặn) mang nghĩa tích cực hơn *interfere* (xen vào, chõ mũi).",
+     "family": "interference (n)"
+    },
+    {
+     "item": "take advantage of",
+     "pos": "v phrase",
+     "example": "Some powerful nations seem to be [[taking advantage of]] less developed ones in the name of progress.",
+     "en_def": "to unfairly use someone for your own benefit; or to make good use of an opportunity",
+     "vi": "lợi dụng (ai) / tận dụng (cơ hội)",
+     "collocations": [
+      "take (unfair) advantage of sb",
+      "take advantage of an opportunity",
+      "exploit (mạnh hơn)"
+     ],
+     "pattern": "take advantage **of** + sb / sth",
+     "register": "Trung tính",
+     "connotation": "Với người: tiêu cực (lợi dụng). Với cơ hội: tích cực (tận dụng).",
+     "pitfall_vi": "Bài mẫu viết *less **advanced** ones*. Với quốc gia, *less **developed** countries* là cách nói chuẩn. Ngữ cảnh quyết định nghĩa tốt hay xấu của *take advantage of*.",
+     "wrong": "Rich countries take advantage on poor ones.",
+     "right": "Rich countries sometimes take advantage of poorer ones.",
+     "contrast_vi": "*exploit* mạnh và tiêu cực hơn. *benefit from* trung tính.",
+     "family": ""
+    },
+    {
+     "item": "in the name of",
+     "pos": "prep phrase",
+     "example": "Wars have often been waged [[in the name of]] progress or security.",
+     "en_def": "claiming to act for the sake of something (often as an excuse)",
+     "vi": "nhân danh, lấy danh nghĩa (thường là cái cớ)",
+     "collocations": [
+      "in the name of progress / security / freedom",
+      "be justified in the name of"
+     ],
+     "pattern": "V + in the name of + N",
+     "register": "Trang trọng",
+     "connotation": "Thường hoài nghi (ngầm ý là cái cớ).",
+     "pitfall_vi": "Không thêm *for* (*for in the name of*). Cụm này rất mạnh khi phê phán: *Freedoms are often sacrificed in the name of security.*",
+     "wrong": "They invaded for the name of peace.",
+     "right": "They invaded in the name of peace.",
+     "contrast_vi": "*for the sake of* trung tính, chân thành. *in the name of* thường hàm ý cái cớ.",
+     "family": ""
+    },
+    {
+     "item": "call into question",
+     "pos": "v phrase",
+     "example": "Their intervention has been increasingly [[called into question]] in recent years.",
+     "en_def": "to cause doubts about something",
+     "vi": "đặt dấu hỏi về, làm dấy lên nghi ngờ",
+     "collocations": [
+      "call sth into question",
+      "be called into question",
+      "cast doubt on"
+     ],
+     "pattern": "call + N + into question · N + be called into question",
+     "register": "Trang trọng",
+     "connotation": "Phê phán.",
+     "pitfall_vi": "Sửa từ bài mẫu: *has been increasingly called **to question*** → *called **into** question*. Cụm cố định là *into question*.",
+     "wrong": "Their actions have been called to question.",
+     "right": "Their actions have been called into question.",
+     "contrast_vi": "*cast doubt on* đồng nghĩa. *question* (v) gọn hơn nhưng kém trang trọng.",
+     "family": ""
+    },
+    {
+     "item": "deleterious impact",
+     "pos": "adj",
+     "example": "Local residents have had to endure the [[deleterious]] impact of constant war.",
+     "en_def": "harmful, often in a subtle or gradual way",
+     "vi": "gây hại (trang trọng)",
+     "collocations": [
+      "a deleterious impact / effect on",
+      "deleterious consequences",
+      "harmful (trung tính)"
+     ],
+     "pattern": "a deleterious + effect / impact **on** + N",
+     "register": "Rất trang trọng, học thuật",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Đây là từ rất trang trọng. Dùng **một lần** mỗi bài là đủ, đừng thay toàn bộ *harmful*. Bài mẫu K cũng dùng *deleterious impact human activity has had on flora and fauna*.",
+     "wrong": "War has deleterious impact for residents.",
+     "right": "War has a deleterious impact on residents.",
+     "contrast_vi": "*detrimental* (bộ Environment) gần nghĩa. *deleterious* trang trọng hơn và hay gặp trong y khoa.",
+     "family": ""
+    },
+    {
+     "item": "under the guise of",
+     "pos": "prep phrase",
+     "example": "Crime syndicates operate [[under the guise of]] technology firms.",
+     "en_def": "pretending to be something in order to hide the truth",
+     "vi": "đội lốt, núp bóng (để che giấu)",
+     "collocations": [
+      "under the guise of",
+      "operate under the guise of",
+      "a facade for (tương tự)"
+     ],
+     "pattern": "operate / act + under the guise of + N",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực (lừa dối).",
+     "pitfall_vi": "Không viết *in the guise of* khi muốn nói 'đội lốt'. *under the guise of* phổ biến hơn. Phát âm *guise* /ɡaɪz/.",
+     "wrong": "They work in guise of tech companies.",
+     "right": "They operate under the guise of tech companies.",
+     "contrast_vi": "*in the name of* = nhân danh (cái cớ). *under the guise of* = đội lốt, giả làm.",
+     "family": ""
+    },
+    {
+     "item": "go unchecked",
+     "pos": "v phrase",
+     "example": "Without international cooperation, such criminal activity will [[go unchecked]] and spread to other nations.",
+     "en_def": "to continue without being controlled or stopped",
+     "vi": "tiếp diễn mà không bị kiểm soát",
+     "collocations": [
+      "go unchecked",
+      "unchecked growth / power",
+      "be kept in check (ngược)"
+     ],
+     "pattern": "N + go unchecked · if left unchecked",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực, cảnh báo.",
+     "pitfall_vi": "*go* ở đây là linking verb + tính từ (*go unchecked / unnoticed / unpunished*). Cụm ngược nghĩa trong kết bài mẫu: *be kept in check*.",
+     "wrong": "Crime will go uncheck.",
+     "right": "Crime will go unchecked.",
+     "contrast_vi": "*go unpunished* là không bị trừng phạt. *go unnoticed* là không ai để ý.",
+     "family": ""
+    },
+    {
+     "item": "be subjected to",
+     "pos": "v (passive)",
+     "example": "Intervention may be justified where people are [[subjected to]] oppressive treatment.",
+     "en_def": "to be made to experience something unpleasant",
+     "vi": "phải chịu, bị (đối xử tệ, áp bức…)",
+     "collocations": [
+      "be subjected to abuse / violence / oppression",
+      "be subject to + rules (khác nghĩa)",
+      "abuse of power"
+     ],
+     "pattern": "be subjected **to** + N",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Phân biệt: *be subjected to* là bị bắt chịu điều tệ, còn *be subject to* là phải tuân theo hoặc có thể bị (*subject to change*). Bài mẫu còn có lỗi *to be **victim** of the state's abuse of power* → *to be **victims** of*.",
+     "wrong": "The population would continue to be victim of abuse.",
+     "right": "The population would continue to be victims of the state's abuse of power.",
+     "contrast_vi": "*suffer* (chủ động) trung tính. *be subjected to* nhấn vào việc bị người khác gây ra.",
+     "family": ""
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Nối từ với định nghĩa",
+   "title_en": "Match items and definitions",
+   "purpose_vi": "Lần truy xuất đầu tiên: gắn hình thức với nghĩa bằng định nghĩa tiếng Anh.",
+   "instructions_vi": "Chọn định nghĩa phù hợp, rồi bấm Kiểm tra.",
+   "instructions_en": "Match and check.",
+   "left_label": "Item",
+   "right_label": "Definition",
+   "pairs": [
+    {
+     "item": "refrain from",
+     "left": "refrain from",
+     "right": "to deliberately avoid doing something"
+    },
+    {
+     "item": "interfere in … affairs",
+     "left": "interfere in … affairs",
+     "right": "to get involved in another country's internal matters"
+    },
+    {
+     "item": "take advantage of",
+     "left": "take advantage of",
+     "right": "to unfairly use someone, or make good use of something"
+    },
+    {
+     "item": "in the name of",
+     "left": "in the name of",
+     "right": "claiming to act for something (often as an excuse)"
+    },
+    {
+     "item": "call into question",
+     "left": "call into question",
+     "right": "to cause doubts about something"
+    },
+    {
+     "item": "deleterious impact",
+     "left": "deleterious impact",
+     "right": "harmful, especially gradually"
+    },
+    {
+     "item": "under the guise of",
+     "left": "under the guise of",
+     "right": "pretending to be something to hide the truth"
+    },
+    {
+     "item": "go unchecked",
+     "left": "go unchecked",
+     "right": "to continue without being controlled"
+    },
+    {
+     "item": "be subjected to",
+     "left": "be subjected to",
+     "right": "to be made to experience something unpleasant"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chọn collocation đúng",
+   "title_en": "Choose the natural collocation",
+   "purpose_vi": "Lỗi ở band 8 thường nằm ở từ đi kèm, giới từ và dạng từ.",
+   "instructions_vi": "Chọn phương án tự nhiên nhất.",
+   "instructions_en": "Choose the most natural option.",
+   "questions": [
+    {
+     "item": "refrain from",
+     "q": "Diplomats urged both sides to refrain ___ violence.",
+     "options": [
+      "from",
+      "of",
+      "to",
+      "against"
+     ],
+     "answer": 0,
+     "explain_vi": "**refrain from**."
+    },
+    {
+     "item": "interfere in … affairs",
+     "q": "Foreign powers should not interfere ___ another country's elections.",
+     "options": [
+      "in",
+      "with",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "explain_vi": "**interfere in** (can thiệp)."
+    },
+    {
+     "item": "take advantage of",
+     "q": "Some firms take advantage ___ cheap labour overseas.",
+     "options": [
+      "of",
+      "on",
+      "from",
+      "with"
+     ],
+     "answer": 0,
+     "explain_vi": "**take advantage of**."
+    },
+    {
+     "item": "in the name of",
+     "q": "Many freedoms have been sacrificed in the name ___ security.",
+     "options": [
+      "of",
+      "for",
+      "to",
+      "in"
+     ],
+     "answer": 0,
+     "explain_vi": "**in the name of**."
+    },
+    {
+     "item": "call into question",
+     "q": "New evidence has called the official account ___ question.",
+     "options": [
+      "into",
+      "to",
+      "in",
+      "for"
+     ],
+     "answer": 0,
+     "explain_vi": "**call into question**."
+    },
+    {
+     "item": "deleterious impact",
+     "q": "Sanctions can have a deleterious impact ___ ordinary citizens.",
+     "options": [
+      "on",
+      "for",
+      "to",
+      "against"
+     ],
+     "answer": 0,
+     "explain_vi": "**impact on**."
+    },
+    {
+     "item": "under the guise of",
+     "q": "The gang laundered money under the ___ of a charity.",
+     "options": [
+      "guise",
+      "guide",
+      "guess",
+      "gaze"
+     ],
+     "answer": 0,
+     "explain_vi": "**under the guise of**."
+    },
+    {
+     "item": "go unchecked",
+     "q": "If left ___, climate change will devastate coastal cities.",
+     "options": [
+      "unchecked",
+      "uncheck",
+      "unchecking",
+      "checkless"
+     ],
+     "answer": 0,
+     "explain_vi": "**if left unchecked**."
+    },
+    {
+     "item": "be subjected to",
+     "q": "Prisoners were subjected ___ torture.",
+     "options": [
+      "to",
+      "with",
+      "by",
+      "under"
+     ],
+     "answer": 0,
+     "explain_vi": "**subjected to**."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Điền từ (có gợi ý chữ cái đầu)",
+   "title_en": "Gap-fill with first-letter hints",
+   "purpose_vi": "Tự gõ ra từ giúp nhớ đúng hình thức, nhất là chính tả và giới từ.",
+   "instructions_vi": "Gõ đúng dạng rồi nhấn Enter.",
+   "instructions_en": "Type and press Enter.",
+   "questions": [
+    {
+     "item": "refrain from",
+     "text": "Powerful states should ___ from imposing their values on others.",
+     "answers": [
+      "refrain"
+     ],
+     "hint": "r______",
+     "explain_vi": "**refrain from + V-ing**."
+    },
+    {
+     "item": "interfere in … affairs",
+     "text": "Foreign ___ in elections undermines democracy.",
+     "answers": [
+      "interference"
+     ],
+     "hint": "i___________",
+     "explain_vi": "**interference in**."
+    },
+    {
+     "item": "take advantage of",
+     "text": "Scammers often take ___ of elderly people's trust.",
+     "answers": [
+      "advantage"
+     ],
+     "hint": "a________",
+     "explain_vi": "**take advantage of**."
+    },
+    {
+     "item": "in the name of",
+     "text": "Forests are cleared in the ___ of economic progress.",
+     "answers": [
+      "name"
+     ],
+     "hint": "n___",
+     "explain_vi": "**in the name of**."
+    },
+    {
+     "item": "call into question",
+     "text": "The scandal has ___ the minister's honesty into question.",
+     "answers": [
+      "called"
+     ],
+     "hint": "c_____ (V3)",
+     "explain_vi": "**called … into question**."
+    },
+    {
+     "item": "deleterious impact",
+     "text": "Pollution has had a ___ effect on coral reefs.",
+     "answers": [
+      "deleterious"
+     ],
+     "hint": "d__________",
+     "explain_vi": "**deleterious effect on**."
+    },
+    {
+     "item": "under the guise of",
+     "text": "Scammers often operate ___ the guise of investment firms.",
+     "answers": [
+      "under"
+     ],
+     "hint": "u____",
+     "explain_vi": "**under the guise of**."
+    },
+    {
+     "item": "go unchecked",
+     "text": "Corruption must not be allowed to go ___.",
+     "answers": [
+      "unchecked"
+     ],
+     "hint": "u________",
+     "explain_vi": "**go unchecked**."
+    },
+    {
+     "item": "be subjected to",
+     "text": "Many migrant workers are ___ to exploitation.",
+     "answers": [
+      "subjected"
+     ],
+     "hint": "s________",
+     "explain_vi": "**be subjected to**."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

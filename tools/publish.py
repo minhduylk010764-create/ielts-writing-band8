@@ -20,11 +20,15 @@ def main():
     ap.add_argument("--set", required=True)
     ap.add_argument("--start", required=True, help="YYYY-MM-DD of session 1")
     ap.add_argument("--topic", required=True)
+    ap.add_argument("--dates", help="comma-separated YYYY-MM-DD per session (overrides offsets)")
+    ap.add_argument("--kind", help="label for single-session files")
+    ap.add_argument("--minutes", type=int)
     ap.add_argument("files", nargs="+")
     a = ap.parse_args()
     files = sorted(a.files)
     n = len(files)
-    if n not in OFFSETS: sys.exit("a set needs 3 or 4 session files")
+    dates = [dt.date.fromisoformat(x) for x in a.dates.split(",")] if a.dates else None
+    if not dates and n not in OFFSETS: sys.exit("a set needs 3 or 4 session files (or --dates)")
     tmp = tempfile.mkdtemp()
     r = subprocess.run([sys.executable, BUILD, *files, "--outdir", tmp], capture_output=True, text=True)
     print(r.stdout)
@@ -34,16 +38,20 @@ def main():
     sched_path = os.path.join(ROOT, "data", "schedule.json")
     sched = json.load(open(sched_path, encoding="utf-8")) if os.path.exists(sched_path) else []
     sched = [e for e in sched if e["set"] != a.set]
+    import glob
+    for old in glob.glob(os.path.join(ROOT, "lessons", f"*-{a.set}-buoi*.html")): os.remove(old)
     rows = []
     os.makedirs(os.path.join(ROOT, "lessons"), exist_ok=True)
     for i, f in enumerate(built, start=1):
-        day = start + dt.timedelta(days=OFFSETS[n][i - 1])
+        day = dates[i - 1] if dates else start + dt.timedelta(days=OFFSETS[n][i - 1])
         slug = f"{day.isoformat()}-{a.set}-buoi{i}.html"
         shutil.copy(os.path.join(tmp, f), os.path.join(ROOT, "lessons", slug))
         meta = json.load(open(files[i - 1], encoding="utf-8"))["meta"]
         key = "v8:" + meta["topic_en"] + ":" + meta.get("cycle", "A") + ":" + str(meta["session"])
-        e = dict(date=day.isoformat(), set=a.set, topic=a.topic, session=i, total=n, kind=KIND[i] if n == 4 else KIND[[1, 3, 4][i - 1]],
-                 minutes=MINUTES[i] if n == 4 else MINUTES[[1, 3, 4][i - 1]], url="lessons/" + slug, key=key,
+        kind = a.kind or (KIND[i] if n == 4 else KIND[[1, 3, 4][i - 1]] if n == 3 else "Buổi")
+        mins = a.minutes or (MINUTES[i] if n == 4 else MINUTES[[1, 3, 4][i - 1]] if n == 3 else 15)
+        e = dict(date=day.isoformat(), set=a.set, topic=a.topic, session=i, total=n, kind=kind, minutes=mins,
+                 url="lessons/" + slug, key=key, json=os.path.relpath(os.path.abspath(files[i - 1]), ROOT),
                  items=[it["item"] for it in meta["items"]])
         sched.append(e)
         rows.append([day.strftime("%d/%m/%Y"), WEEKDAY[day.weekday()], day.strftime("%d/%m/%Y") + " 23:30", a.set, a.topic,

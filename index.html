@@ -31,12 +31,13 @@ h2 .tag{font-size:12px;font-weight:600;background:var(--soft);color:var(--accent
 <body>
 <div class="wrap">
   <h1>Luyện từ vựng Writing band 8+</h1>
-  <p class="sub">Mỗi ngày khoảng 40 phút · Deadline 23:30 · Đích: ngày thi 7/1/2027</p>
+  <p class="sub">Mỗi ngày khoảng 40 phút · Deadline 23:30 · Lịch kết thúc 3/1/2027 · Thi khoảng 1–7/1</p>
   <div class="stats">
     <div class="stat dl" id="dl"><div class="n">–</div><div class="l">Còn lại tới deadline hôm nay</div></div>
     <div class="stat"><div class="n" id="prog">–</div><div class="l">Bài đã nộp / đã đến hạn</div></div>
     <div class="stat"><div class="n" id="exam">–</div><div class="l">Ngày tới 7/1/2027</div></div>
   </div>
+  <a class="card" id="rev" href="review.html" style="border-color:#7a3b6e"><div class="badge" style="background:#7a3b6e">🔁</div><div><div class="t">Ôn lỗi hôm nay (tự động, Leitner)</div><div class="m" id="revm">Đang gom lỗi từ các bài đã làm…</div></div><span class="st todo" id="revs">Mở</span></a>
   <div id="late"></div>
   <h2>Hôm nay <span class="tag" id="todayTag"></span></h2>
   <div id="today"></div>
@@ -44,6 +45,7 @@ h2 .tag{font-size:12px;font-weight:600;background:var(--soft);color:var(--accent
   <div id="next"></div>
   <p class="links">Theo dõi chi tiết và ghi điểm: <a href="https://docs.google.com/spreadsheets/d/1UNN1Va1yfIoiwFnm1lJVX5suvFbdQd6n-5UsBQB_yWY/edit" target="_blank" rel="noopener">Google Sheet "học vocab writing band 8+"</a>. Trạng thái "Đã nộp" sáng lên khi bạn bấm "Sao chép bài làm gửi thầy" ở cuối mỗi bài (trên cùng trình duyệt này).</p>
 </div>
+<script src="assets/leitner.js"></script>
 <script>
 (function(){
 const TZ = "Asia/Ho_Chi_Minh";
@@ -71,6 +73,9 @@ fetch("data/schedule.json?v=" + Date.now()).then(r => r.json()).then(S => {
   for (let i = 1; i <= 7; i++){ const d = new Date(now); d.setDate(d.getDate() + i); const k = iso(d), L = S.filter(e => e.date === k);
     if (L.length) html += '<div class="day">' + fmtDate(k) + " · ~" + L.reduce((a, e) => a + e.minutes, 0) + " phút</div>" + L.map(e => card(e, today)).join(""); }
   document.getElementById("next").innerHTML = html || '<div class="empty">Các bộ mới sẽ được thêm dần mỗi sáng.</div>';
+  Leitner.collect(S.filter(e => e.date <= today)).then(all => { const d = Leitner.due(all).length;
+    document.getElementById("revm").textContent = all.length ? (d + " thẻ đến hạn · " + all.length + " thẻ lỗi đã gom · ~" + Math.max(3, Math.round(Math.min(d, 25) * 0.4)) + " phút") : "Chưa có lỗi nào. Câu sai ở các bài sẽ tự xuất hiện ở đây.";
+    const st = document.getElementById("revs"); st.textContent = d ? d + " thẻ" : "Xong ✓"; st.className = "st " + (d ? "open" : "done"); });
   const exam = Math.ceil((new Date(2027, 0, 7) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
   document.getElementById("exam").textContent = exam > 0 ? exam : "Hôm nay!";
   function tick(){ const n = vnNow(), dl = new Date(n); dl.setHours(23, 30, 0, 0); const ms = dl - n, box = document.getElementById("dl");

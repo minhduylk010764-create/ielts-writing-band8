@@ -1,0 +1,376 @@
+{
+ "meta": {
+  "topic_en": "Cumulative review R4",
+  "topic_vi": "Ôn tập tổng hợp",
+  "cycle": "R4",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 1,
+  "day": 1,
+  "title_vi": "Ôn tổng hợp G + H (công nghệ, sách)",
+  "title_en": "Cumulative review",
+  "theme": "plum",
+  "intro_vi": "Ôn tổng hợp các bộ G, H: trộn lẫn, không gợi ý, gọi lại mở.",
+  "intro_en": "Cumulative, interleaved review.",
+  "items": [
+   {
+    "item": "free up time",
+    "pattern": "free\\w*\\s+up\\b|free\\w*\\s+(\\w+\\s+){0,3}up\\b",
+    "vi": "giải phóng thời gian"
+   },
+   {
+    "item": "liberate … from",
+    "pattern": "liberat\\w*[^.]{0,40}?\\bfrom\\b",
+    "vi": "giải phóng ai khỏi"
+   },
+   {
+    "item": "augmented by",
+    "pattern": "augment\\w*",
+    "vi": "được tăng cường (bởi)"
+   },
+   {
+    "item": "the integration of … into",
+    "pattern": "integrat\\w*",
+    "vi": "sự tích hợp … vào"
+   },
+   {
+    "item": "supposedly",
+    "pattern": "supposedly",
+    "vi": "được cho là (nhưng chưa chắc)"
+   },
+   {
+    "item": "dedicate … to",
+    "pattern": "dedicat\\w*[^.]{0,40}?\\bto\\b",
+    "vi": "dành (thời gian, nguồn lực) cho"
+   },
+   {
+    "item": "work expands to fill the time available",
+    "pattern": "expand\\w*\\s+to fill",
+    "vi": "việc cứ phình ra lấp đầy thời gian (định luật Parkinson)"
+   },
+   {
+    "item": "with regard to",
+    "pattern": "with regard to|in regard to|regarding",
+    "vi": "xét về, đối với"
+   },
+   {
+    "item": "technology-based alternatives",
+    "pattern": "(technology-based|digital|technological) alternatives",
+    "vi": "các phương án thay thế dựa trên công nghệ"
+   },
+   {
+    "item": "a grasp of",
+    "pattern": "grasp of",
+    "vi": "sự nắm vững, hiểu rõ"
+   },
+   {
+    "item": "prove difficult to",
+    "pattern": "prov\\w*\\s+(\\w+\\s+)?(difficult|hard|challenging)(\\s+(for\\s+\\w+\\s+)?to)?",
+    "vi": "hóa ra khó (làm gì)"
+   },
+   {
+    "item": "the acquisition of",
+    "pattern": "acquisition of|acquir\\w*",
+    "vi": "sự tiếp thu (kỹ năng, kiến thức)"
+   },
+   {
+    "item": "attention span",
+    "pattern": "attention spans?",
+    "vi": "khả năng duy trì sự tập trung"
+   },
+   {
+    "item": "attention to detail",
+    "pattern": "attention to detail\\b",
+    "vi": "sự tỉ mỉ, chú ý tiểu tiết"
+   },
+   {
+    "item": "be sidetracked by",
+    "pattern": "sidetrack\\w*",
+    "vi": "bị xao nhãng bởi"
+   },
+   {
+    "item": "prolonged exposure to",
+    "pattern": "prolonged exposure to",
+    "vi": "tiếp xúc kéo dài với"
+   },
+   {
+    "item": "not without flaws",
+    "pattern": "not without (its |their )?(flaws|drawbacks|problems)",
+    "vi": "không phải không có khuyết điểm"
+   }
+  ],
+  "review_items": [],
+  "review_session": true
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 9,
+   "title_vi": "Gọi lại không gợi ý, trộn nhiều bộ",
+   "title_en": "Interleaved recall",
+   "purpose_vi": "Hơn 1–2 tuần sau buổi học đầu, đây là lần ôn quan trọng nhất để từ không bị quên trước ngày thi.",
+   "instructions_vi": "Điền phần còn thiếu. Đáp án có thể thuộc bất kỳ bộ nào trong G, H.",
+   "instructions_en": "Fill in; any set.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "free up time",
+     "text": "Robot vacuums ___ up time for leisure.",
+     "answers": [
+      "free"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn G."
+    },
+    {
+     "item": "liberate … from",
+     "text": "Machines have liberated people ___ drudgery.",
+     "answers": [
+      "from"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "augmented by",
+     "text": "Cars ___ by AI can park themselves.",
+     "answers": [
+      "augmented"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "the integration of … into",
+     "text": "The ___ of AI into schools raises concerns.",
+     "answers": [
+      "integration"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "supposedly",
+     "text": "The ___ paperless office still prints a lot.",
+     "answers": [
+      "supposedly"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "dedicate … to",
+     "text": "More time is ___ to emails than to real work.",
+     "answers": [
+      "dedicated"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "work expands to fill the time available",
+     "text": "Work ___ to fill the time available.",
+     "answers": [
+      "expands"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "with regard to",
+     "text": "With ___ to work, little has changed.",
+     "answers": [
+      "regard"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "technology-based alternatives",
+     "text": "Podcasts are a ___ alternative to lectures.",
+     "answers": [
+      "technology-based",
+      "digital"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn H."
+    },
+    {
+     "item": "a grasp of",
+     "text": "Games can deepen a child's ___ of maths.",
+     "answers": [
+      "grasp"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "prove difficult to",
+     "text": "The ban may ___ difficult to enforce.",
+     "answers": [
+      "prove"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "the acquisition of",
+     "text": "Reading aids the ___ of vocabulary.",
+     "answers": [
+      "acquisition"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "attention span",
+     "text": "Short videos shorten attention ___.",
+     "answers": [
+      "spans"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "attention to detail",
+     "text": "Editors need great attention to ___.",
+     "answers": [
+      "detail"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "be sidetracked by",
+     "text": "Students get ___ by notifications.",
+     "answers": [
+      "sidetracked"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "prolonged exposure to",
+     "text": "Prolonged ___ to screens harms sleep.",
+     "answers": [
+      "exposure"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "not without flaws",
+     "text": "The system is not ___ flaws.",
+     "answers": [
+      "without"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Gọi lại mở: từ ý đến từ",
+   "title_en": "Open recall: idea → item",
+   "purpose_vi": "Lúc viết bài thật, không ai đưa bạn danh sách từ. Ở đây bạn phải tự nhớ ra khung phù hợp.",
+   "instructions_vi": "Đọc ý tiếng Việt, tự viết một câu Task 2 dùng khung bạn thấy hợp nhất, rồi bấm Kiểm tra.",
+   "instructions_en": "Write a Task 2 sentence; choose the item yourself.",
+   "questions": [
+    {
+     "item": "work expands to fill the time available",
+     "source": "Công nghệ không cho ta thêm thời gian rảnh, vì công việc cứ phình ra lấp đầy thời gian.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "work expands to fill the time available",
+       "pattern": "expand\\w*\\s+to fill"
+      }
+     ],
+     "models": [
+      "Technology has not given us more free time, because work expands to fill the time available."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "prolonged exposure to",
+     "source": "Nhìn màn hình quá lâu có liên quan đến cận thị ở trẻ.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "prolonged exposure to",
+       "pattern": "prolonged exposure to"
+      }
+     ],
+     "models": [
+      "Prolonged exposure to screens has been linked to short-sightedness in children."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "liberate … from",
+     "source": "Máy giặt đã giải phóng phụ nữ khỏi hàng giờ lao động chân tay.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "liberate … from",
+       "pattern": "liberat\\w*[^.]{0,40}?\\bfrom\\b"
+      }
+     ],
+     "models": [
+      "Washing machines have liberated women from hours of manual labour."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "not without flaws",
+     "source": "Học trực tuyến tiện lợi nhưng không phải không có khuyết điểm.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "not without flaws",
+       "pattern": "not without (its |their )?(flaws|drawbacks|problems)"
+      }
+     ],
+     "models": [
+      "Online learning is convenient but not without flaws."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "write",
+   "minutes": 9,
+   "title_vi": "Viết đoạn ngắn, trộn từ nhiều bộ",
+   "title_en": "Mixed paragraph",
+   "purpose_vi": "Sản xuất tự do với từ của nhiều bộ cùng lúc.",
+   "instructions_vi": "Viết 120–150 từ. Các chip sẽ sáng lên khi bạn dùng đúng mục.",
+   "instructions_en": "Write 120–150 words.",
+   "task_en": "Some people think that children should use computers instead of books at school. Do you agree? Write ONE short paragraph using at least 4 items from sets G and H.",
+   "word_min": 120,
+   "word_max": 150,
+   "timer_minutes": 10,
+   "target_min": 4,
+   "checklist": [
+    "Dùng ≥ 4 mục từ ít nhất 2 bộ khác nhau",
+    "Không câu nào chứa quá 2 mục",
+    "Đúng collocation và giới từ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "topic_en": "Mock essay M2",
+  "topic_vi": "Thi thử Task 2",
+  "cycle": "M2",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 1,
+  "day": 1,
+  "title_vi": "Thi thử Task 2 số 2",
+  "title_en": "Mock Task 2",
+  "theme": "slate",
+  "intro_vi": "Bài thi thử Task 2 hoàn chỉnh. Gửi bài cho thầy (hoặc tự chấm theo checklist).",
+  "intro_en": "Cumulative, interleaved review.",
+  "items": [
+   {
+    "item": "earning power",
+    "pattern": "earning power",
+    "vi": "năng lực kiếm tiền"
+   },
+   {
+    "item": "cultivate technical competence",
+    "pattern": "cultivat\\w*\\s+(\\w+\\s+){0,2}competence",
+    "vi": "trau dồi năng lực chuyên môn"
+   },
+   {
+    "item": "a decent job with prospects",
+    "pattern": "decent jobs?( with (good )?prospects)?",
+    "vi": "công việc tử tế, có triển vọng"
+   },
+   {
+    "item": "elevate … above",
+    "pattern": "elevat\\w*[^.]*?\\babove\\b",
+    "vi": "đề cao X lên trên Y"
+   },
+   {
+    "item": "attention span",
+    "pattern": "attention spans?",
+    "vi": "khả năng duy trì sự tập trung"
+   },
+   {
+    "item": "instil moral values",
+    "pattern": "instill?\\w*\\s+(\\w+\\s+){0,2}values",
+    "vi": "bồi đắp giá trị đạo đức"
+   },
+   {
+    "item": "exercise sound judgment",
+    "pattern": "exercis\\w*\\s+(sound|good)\\s+judge?ment",
+    "vi": "đưa ra phán đoán sáng suốt"
+   },
+   {
+    "item": "navigate",
+    "pattern": "navigat\\w*",
+    "vi": "xoay xở, định hướng trong (hệ thống phức tạp)"
+   },
+   {
+    "item": "treat … as competing goals",
+    "pattern": "treat\\w*[^.]*?as competing (goals|priorities|aims)",
+    "vi": "xem X và Y như hai mục tiêu loại trừ nhau"
+   },
+   {
+    "item": "no less … than",
+    "pattern": "no less \\w+ than",
+    "vi": "không hề kém … hơn"
+   }
+  ],
+  "review_items": [],
+  "review_session": true,
+  "mock": true
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "write",
+   "minutes": 40,
+   "title_vi": "Bài Task 2 hoàn chỉnh, bấm giờ 40 phút",
+   "title_en": "Full Task 2 essay — 40 minutes",
+   "purpose_vi": "Thi thử điều kiện thật: lập dàn ý 5 phút, viết 30 phút, soát lỗi 5 phút. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ. Viết tối thiểu 250 từ. Các chip gợi ý những khung hợp với đề này; dùng khi tự nhiên, không ép.",
+   "instructions_en": "Start the timer. 250+ words. Use frames only where they fit.",
+   "task_en": "Many people believe that the main purpose of education is to prepare students for work, while others think it should help students develop as individuals. Discuss both views and give your own opinion.",
+   "word_min": 250,
+   "word_max": 320,
+   "timer_minutes": 40,
+   "target_min": 6,
+   "checklist": [
+    "Mở bài nêu rõ quan điểm",
+    "Mỗi đoạn thân bài có 1 ý chính, có giải thích và ví dụ",
+    "Dùng ≥ 6 khung đã học một cách tự nhiên",
+    "Không câu nào chứa quá 2 khung",
+    "Có ≥ 3 cấu trúc nâng cao khác nhau",
+    "Kết bài nhắc lại quan điểm, không thêm ý mới",
+    "Soát lỗi giới từ và số ít / số nhiều"
+   ],
+   "model": "The purpose of education has long been debated. Some argue that schools should primarily equip young people for employment, whereas others believe their role is to nurture well-rounded individuals. In my view, these aims are complementary rather than contradictory.\n\nThose who emphasise employability make a persuasive point. In competitive economies, a university degree significantly boosts a graduate's [[earning power]], and vocational courses [[cultivate technical competence]] that employers urgently need. Without such skills, young people may struggle to secure [[a decent job with prospects]], which can trap them in low-paid, insecure work. From this perspective, schools have a duty to align their curricula with the demands of the labour market.\n\nHowever, [[elevating]] employability [[above]] all other goals risks producing workers who are technically capable but poorly prepared for life. Education also shapes character: it [[instils moral values]], encourages empathy and teaches students to [[exercise sound judgment]] when facing difficult choices. These qualities are increasingly vital in a world where young people must [[navigate]] misinformation, ethical dilemmas and rapid technological change. Indeed, many employers now complain that graduates lack creativity, communication skills and a sufficient [[attention span]] to tackle complex problems, precisely the abilities that a broad education develops.\n\nIn conclusion, it would be a mistake to [[treat]] career preparation and personal development [[as competing goals]]. Personal growth is [[no less]] important [[than]] professional training, and a well-designed curriculum can achieve both.",
+   "model_note_vi": "Bài mẫu khoảng 285 từ, dùng 10 khung của 6 bộ. Dạng *Discuss both views*: thân bài 1 trình bày quan điểm thứ nhất một cách công bằng, thân bài 2 trình bày quan điểm thứ hai cộng ý của người viết, kết bài dùng *treat … as competing goals* và *no less … than* để chốt."
+  },
+  {
+   "id": "s9",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

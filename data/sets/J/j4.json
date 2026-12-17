@@ -1,0 +1,474 @@
+{
+ "meta": {
+  "topic_en": "Tourism and cultural understanding set J",
+  "topic_vi": "Du lịch & hiểu biết văn hóa",
+  "cycle": "J",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "terracotta",
+  "intro_vi": "Buổi cuối bộ: gọi lại nhanh, dùng ở chủ đề mới, và viết đoạn thân bài có bấm giờ.",
+  "intro_en": "Final session.",
+  "items": [
+   {
+    "item": "fuel misunderstandings",
+    "pattern": "fuel\\w*\\s+(\\w+\\s+){0,2}(misunderstandings?|conflicts?|tensions?|misconceptions?)",
+    "vi": "làm gia tăng hiểu lầm"
+   },
+   {
+    "item": "breed irreconcilable differences",
+    "pattern": "irreconcilable|\\bbreed\\w*|\\bbred\\b",
+    "vi": "sinh ra khác biệt không thể dung hòa"
+   },
+   {
+    "item": "perpetuate stereotypes",
+    "pattern": "perpetuat\\w*",
+    "vi": "duy trì, kéo dài định kiến"
+   },
+   {
+    "item": "embrace other cultures",
+    "pattern": "embrac\\w*\\s+(\\w+\\s+){0,2}(cultures?|diversity|customs)",
+    "vi": "đón nhận văn hóa khác"
+   },
+   {
+    "item": "social etiquette",
+    "pattern": "etiquette",
+    "vi": "phép tắc xã giao"
+   },
+   {
+    "item": "an enriching experience",
+    "pattern": "enriching",
+    "vi": "trải nghiệm làm giàu (hiểu biết)"
+   },
+   {
+    "item": "grow accustomed to",
+    "pattern": "\\b(grow|grows|grew|grown|growing|become|became|get|got|getting)\\s+accustomed to",
+    "vi": "dần quen với"
+   },
+   {
+    "item": "cultural sensitivity",
+    "pattern": "sensitivity",
+    "vi": "sự nhạy cảm văn hóa"
+   },
+   {
+    "item": "cultural awareness",
+    "pattern": "cultural (awareness|insights?)",
+    "vi": "hiểu biết văn hóa"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "erode social trust",
+    "pattern": "erod\\w*[^.]{0,30}?trust",
+    "vi": "làm xói mòn niềm tin xã hội"
+   },
+   {
+    "item": "treat … as competing goals",
+    "pattern": "treat\\w*[^.]*?as competing (goals|priorities|aims)",
+    "vi": "xem X và Y như hai mục tiêu loại trừ nhau"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại tốc độ",
+   "title_en": "Speed retrieval",
+   "purpose_vi": "Gọi lại nhanh là dấu hiệu từ đã đi vào trí nhớ dài hạn.",
+   "instructions_vi": "Điền một mục, không gợi ý, làm thật nhanh.",
+   "instructions_en": "Fast, no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "fuel misunderstandings",
+     "text": "Overtourism has ___ anger among residents of Barcelona.",
+     "answers": [
+      "fuelled"
+     ],
+     "hint": "",
+     "explain_vi": "**fuel anger** (BrE: fuelled)."
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "text": "Unequal treatment of workers can ___ resentment.",
+     "answers": [
+      "breed"
+     ],
+     "hint": "",
+     "explain_vi": "**breed resentment**."
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "text": "Children's toys can ___ gender stereotypes.",
+     "answers": [
+      "perpetuate"
+     ],
+     "hint": "",
+     "explain_vi": "**perpetuate stereotypes**."
+    },
+    {
+     "item": "embrace other cultures",
+     "text": "Schools should teach children to ___ cultural differences.",
+     "answers": [
+      "embrace"
+     ],
+     "hint": "",
+     "explain_vi": "**embrace differences**."
+    },
+    {
+     "item": "social etiquette",
+     "text": "Business ___ in Asia often involves exchanging cards with both hands.",
+     "answers": [
+      "etiquette"
+     ],
+     "hint": "",
+     "explain_vi": "**business etiquette**."
+    },
+    {
+     "item": "an enriching experience",
+     "text": "Studying abroad can be an ___ experience for young people.",
+     "answers": [
+      "enriching"
+     ],
+     "hint": "",
+     "explain_vi": "**enriching**."
+    },
+    {
+     "item": "grow accustomed to",
+     "text": "Consumers have grown ___ to next-day delivery.",
+     "answers": [
+      "accustomed"
+     ],
+     "hint": "",
+     "explain_vi": "**accustomed to**."
+    },
+    {
+     "item": "cultural sensitivity",
+     "text": "Marketing campaigns abroad require cultural ___.",
+     "answers": [
+      "sensitivity"
+     ],
+     "hint": "",
+     "explain_vi": "**cultural sensitivity**."
+    },
+    {
+     "item": "cultural awareness",
+     "text": "Global classrooms help children gain cultural ___.",
+     "answers": [
+      "insights"
+     ],
+     "hint": "",
+     "explain_vi": "**gain insights**."
+    },
+    {
+     "item": "erode social trust",
+     "text": "Viral videos of rude tourists ___ social trust.",
+     "answers": [
+      "erode"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "treat … as competing goals",
+     "text": "Treating tourism and conservation as ___ goals is short-sighted.",
+     "answers": [
+      "competing"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn từ cho ý lập luận",
+   "title_en": "Match ideas to items",
+   "purpose_vi": "Đi từ **ý** đến **từ**, đúng chiều bạn làm khi viết bài.",
+   "instructions_vi": "Chọn mục phù hợp nhất cho mỗi ý.",
+   "instructions_en": "Match each idea to an item.",
+   "left_label": "Idea",
+   "right_label": "Best item",
+   "pairs": [
+    {
+     "item": "fuel misunderstandings",
+     "left": "It makes misunderstandings between cultures even worse.",
+     "right": "fuel misunderstandings"
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "left": "It creates differences that can never be resolved.",
+     "right": "breed irreconcilable differences"
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "left": "It keeps an unfair idea alive for longer.",
+     "right": "perpetuate stereotypes"
+    },
+    {
+     "item": "embrace other cultures",
+     "left": "Welcoming other ways of life with an open mind.",
+     "right": "embrace other cultures"
+    },
+    {
+     "item": "social etiquette",
+     "left": "The polite rules everyone in a society follows.",
+     "right": "social etiquette"
+    },
+    {
+     "item": "an enriching experience",
+     "left": "A trip that makes you wiser and more knowledgeable.",
+     "right": "an enriching experience"
+    },
+    {
+     "item": "grow accustomed to",
+     "left": "Over time, it no longer feels strange.",
+     "right": "grow accustomed to"
+    },
+    {
+     "item": "cultural sensitivity",
+     "left": "Being careful and respectful about other people's customs.",
+     "right": "cultural sensitivity"
+    },
+    {
+     "item": "cultural awareness",
+     "left": "Knowing and understanding other ways of life.",
+     "right": "cultural awareness"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer check",
+   "purpose_vi": "Dùng từ ở chủ đề mới để từ trở nên linh hoạt.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "fuel misunderstandings",
+     "q": "[Media] Clickbait headlines ___ public anxiety.",
+     "options": [
+      "fuel",
+      "embrace",
+      "perpetuate of",
+      "grow accustomed"
+     ],
+     "answer": 0,
+     "explain_vi": "**fuel anxiety**."
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "q": "[Politics] Years of propaganda can ___ hatred between neighbours.",
+     "options": [
+      "breed",
+      "embrace",
+      "accustom",
+      "enrich"
+     ],
+     "answer": 0,
+     "explain_vi": "**breed hatred**."
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "q": "[Technology] Biased data can ___ discrimination in hiring.",
+     "options": [
+      "perpetuate",
+      "perpetrate",
+      "embrace",
+      "enrich"
+     ],
+     "answer": 0,
+     "explain_vi": "**perpetuate discrimination**."
+    },
+    {
+     "item": "embrace other cultures",
+     "q": "[Work] Companies must ___ change to survive.",
+     "options": [
+      "embrace",
+      "breed",
+      "perpetuate",
+      "fuel"
+     ],
+     "answer": 0,
+     "explain_vi": "**embrace change**."
+    },
+    {
+     "item": "social etiquette",
+     "q": "[Work] New employees must learn office ___.",
+     "options": [
+      "etiquette",
+      "etiquettes",
+      "enrichment",
+      "sensitivities"
+     ],
+     "answer": 0,
+     "explain_vi": "**office etiquette**."
+    },
+    {
+     "item": "an enriching experience",
+     "q": "[Education] Field trips provide students with ___ experiences.",
+     "options": [
+      "enriching",
+      "irreconcilable",
+      "perpetuated",
+      "fuelled"
+     ],
+     "answer": 0,
+     "explain_vi": "**enriching experiences**."
+    },
+    {
+     "item": "grow accustomed to",
+     "q": "[Technology] People have grown ___ to sharing personal data online.",
+     "options": [
+      "accustomed",
+      "custom",
+      "accustoming",
+      "customary"
+     ],
+     "answer": 0,
+     "explain_vi": "**grown accustomed to**."
+    },
+    {
+     "item": "cultural sensitivity",
+     "q": "[Media] Reporting on refugees requires great ___.",
+     "options": [
+      "sensitivity",
+      "sensibility of",
+      "etiquettes",
+      "accustom"
+     ],
+     "answer": 0,
+     "explain_vi": "**sensitivity**."
+    },
+    {
+     "item": "cultural awareness",
+     "q": "[Education] Learning a second language can ___ cultural awareness.",
+     "options": [
+      "raise",
+      "rise",
+      "breed",
+      "perpetuate"
+     ],
+     "answer": 0,
+     "explain_vi": "**raise awareness**."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 5,
+   "title_vi": "Viết lại ở chủ đề mới",
+   "title_en": "Transfer rewrite",
+   "purpose_vi": "Tự sản xuất ở ngữ cảnh mới.",
+   "instructions_vi": "Viết lại bằng mục được yêu cầu.",
+   "instructions_en": "Rewrite with the required item.",
+   "questions": [
+    {
+     "item": "perpetuate stereotypes",
+     "source": "[Media] Advertisements often show women only as housewives, which keeps old ideas alive.",
+     "task_vi": "Chủ đề Truyền thông: dùng *perpetuate stereotypes*.",
+     "must_use": [
+      {
+       "label": "perpetuate",
+       "pattern": "perpetuat\\w*"
+      }
+     ],
+     "models": [
+      "Advertisements that portray women only as housewives perpetuate gender stereotypes."
+     ],
+     "explain_vi": "*portray* = khắc họa."
+    },
+    {
+     "item": "embrace other cultures",
+     "source": "[Work] Global companies must be open to different cultures among their staff.",
+     "task_vi": "Chủ đề Công việc: dùng *embrace diversity / cultures*.",
+     "must_use": [
+      {
+       "label": "embrace",
+       "pattern": "embrac\\w*"
+      }
+     ],
+     "models": [
+      "Global companies must embrace cultural diversity among their staff."
+     ],
+     "explain_vi": "*embrace diversity*."
+    },
+    {
+     "item": "fuel misunderstandings",
+     "source": "[Politics] Fake news makes tension between countries worse.",
+     "task_vi": "Chủ đề Chính trị: dùng *fuel*.",
+     "must_use": [
+      {
+       "label": "fuel",
+       "pattern": "fuel\\w*"
+      }
+     ],
+     "models": [
+      "Fake news fuels tensions between countries."
+     ],
+     "explain_vi": "*fuel tensions*."
+    },
+    {
+     "item": "grow accustomed to",
+     "source": "[Technology] Older people slowly get used to online banking.",
+     "task_vi": "Chủ đề Công nghệ: dùng *grow accustomed to*.",
+     "must_use": [
+      {
+       "label": "accustomed to",
+       "pattern": "accustomed to"
+      }
+     ],
+     "models": [
+      "Older people gradually grow accustomed to online banking."
+     ],
+     "explain_vi": "Ngắn gọn, chuẩn."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối bộ: dùng từ đúng, nhanh và tự nhiên. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer and write.",
+   "task_en": "Some people think that international tourism mainly benefits tourists rather than the local communities they visit. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words).",
+   "task_vi": "Dùng ít nhất 5 mục của bộ **một cách tự nhiên** và ít nhất 2 cấu trúc đã học.",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục, đúng collocation",
+    "Không câu nào chứa quá 2 mục",
+    "Có ≥ 2 cấu trúc đã học",
+    "Có 1 ý chính, giải thích và ví dụ"
+   ],
+   "model": "It is often assumed that tourism benefits visitors at the expense of host communities, and in the short term this may be true. Badly behaved tourists can [[fuel misunderstandings]], and when their unpleasant encounters are shared online, they [[perpetuate]] stereotypes that [[breed]] mutual suspicion. However, these problems largely apply to travellers who lack the [[sensitivity]] to [[embrace other cultures]]. Most visitors today research local [[etiquette]] before they arrive, and many choose community-based tours that channel income directly to villagers. In northern Vietnam, for instance, homestays allow tourists to share meals with ethnic minority families, an [[enriching]] experience for the guests and a stable source of earnings for the hosts. Over time, both sides [[grow accustomed to]] each other's customs, and this repeated contact raises [[cultural awareness]] in both directions. Far from serving tourists alone, well-managed tourism can therefore strengthen rather than undermine the communities it touches.",
+   "model_note_vi": "Bài mẫu dùng đủ 9 mục, kết thúc bằng khung của bộ D (*strengthen rather than undermine*) để ôn xen kẽ. Ví dụ homestay ở Tây Bắc là ví dụ cụ thể, rất hợp với giám khảo."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "topic_en": "Mock essay M1",
+  "topic_vi": "Thi thử Task 2",
+  "cycle": "M1",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 1,
+  "day": 1,
+  "title_vi": "Thi thử Task 2 số 1",
+  "title_en": "Mock Task 2",
+  "theme": "slate",
+  "intro_vi": "Bài thi thử Task 2 hoàn chỉnh. Gửi bài cho thầy (hoặc tự chấm theo checklist).",
+  "intro_en": "Cumulative, interleaved review.",
+  "items": [
+   {
+    "item": "the case for … rests on",
+    "pattern": "case (for|against)[^.]*?rests? on",
+    "vi": "lập luận ủng hộ X dựa trên Y"
+   },
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "come at the expense of",
+    "pattern": "c(ome|omes|ame|oming)\\s+at the expense of",
+    "vi": "đánh đổi bằng việc làm tổn hại X"
+   },
+   {
+    "item": "below the poverty line",
+    "pattern": "below the poverty line",
+    "vi": "dưới mức nghèo"
+   },
+   {
+    "item": "take advantage of",
+    "pattern": "\\b(take|takes|took|taking|taken)\\s+advantage\\s+of",
+    "vi": "lợi dụng / tận dụng"
+   },
+   {
+    "item": "go unchecked",
+    "pattern": "\\b(go|goes|went|gone|going)\\s+unchecked|unchecked",
+    "vi": "không bị kiểm soát, ngăn chặn"
+   },
+   {
+    "item": "a sensible response to the demands of",
+    "pattern": "sensible response to the demands of",
+    "vi": "cách ứng phó hợp lý trước áp lực của…"
+   },
+   {
+    "item": "deleterious impact",
+    "pattern": "deleterious",
+    "vi": "tác động có hại"
+   },
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   },
+   {
+    "item": "in the name of",
+    "pattern": "in the name of",
+    "vi": "nhân danh, lấy cớ là"
+   }
+  ],
+  "review_items": [],
+  "review_session": true,
+  "mock": true
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "write",
+   "minutes": 40,
+   "title_vi": "Bài Task 2 hoàn chỉnh, bấm giờ 40 phút",
+   "title_en": "Full Task 2 essay — 40 minutes",
+   "purpose_vi": "Thi thử điều kiện thật: lập dàn ý 5 phút, viết 30 phút, soát lỗi 5 phút. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ. Viết tối thiểu 250 từ. Các chip gợi ý những khung hợp với đề này; dùng khi tự nhiên, không ép.",
+   "instructions_en": "Start the timer. 250+ words. Use frames only where they fit.",
+   "task_en": "Some people believe that the government should spend money on helping people in their own country rather than on international aid. To what extent do you agree or disagree?",
+   "word_min": 250,
+   "word_max": 320,
+   "timer_minutes": 40,
+   "target_min": 6,
+   "checklist": [
+    "Mở bài nêu rõ quan điểm",
+    "Mỗi đoạn thân bài có 1 ý chính, có giải thích và ví dụ",
+    "Dùng ≥ 6 khung đã học một cách tự nhiên",
+    "Không câu nào chứa quá 2 khung",
+    "Có ≥ 3 cấu trúc nâng cao khác nhau",
+    "Kết bài nhắc lại quan điểm, không thêm ý mới",
+    "Soát lỗi giới từ và số ít / số nhiều"
+   ],
+   "model": "Whether wealthy nations should prioritise their own citizens over foreign aid is a contentious issue. While I accept that domestic needs must come first, I believe that cutting international assistance altogether would be both short-sighted and morally questionable.\n\n[[The case for]] focusing on domestic spending [[rests on]] a compelling observation: even in prosperous countries, millions of people live [[below the poverty line]], and public services such as hospitals and schools are often underfunded. Seen in this light, redirecting resources towards struggling households appears to be [[a sensible response to the demands of]] an electorate facing rising living costs. Moreover, aid budgets have sometimes been misused, with corrupt officials [[taking advantage of]] donations [[in the name of]] development.\n\nNevertheless, framing the debate as domestic welfare versus foreign aid presents [[a false choice]]. Aid typically accounts for less than one per cent of national budgets in donor countries, so eliminating it would do little to improve services at home, yet withdrawing it could have a [[deleterious impact]] on millions of people abroad. Furthermore, global problems such as pandemics, climate change and organised crime do not respect borders; if they [[go unchecked]] in poorer regions, they inevitably spread to wealthier ones. Well-targeted aid, therefore, can [[strengthen rather than undermine]] a donor country's own security and prosperity. Domestic investment should not [[come at the expense of]] these shared interests.\n\nIn conclusion, although governments are right to address poverty at home, they should continue to fund carefully monitored international aid, as both goals ultimately serve their citizens.",
+   "model_note_vi": "Bài mẫu khoảng 290 từ, dùng 10 khung của 5 bộ, không câu nào có quá 2 khung. Cấu trúc bài: mở bài nêu quan điểm cân bằng → thân bài 1 trình bày lý lẽ phía bên kia (*The case for … rests on*) → thân bài 2 bác bỏ bằng *a false choice* cộng số liệu và hệ quả → kết bài."
+  },
+  {
+   "id": "s9",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

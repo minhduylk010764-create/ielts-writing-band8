@@ -1,0 +1,494 @@
+{
+ "meta": {
+  "topic_en": "Cumulative review R5",
+  "topic_vi": "Ôn tập tổng hợp",
+  "cycle": "R5",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 1,
+  "day": 1,
+  "title_vi": "Ôn tổng hợp I + J + K",
+  "title_en": "Cumulative review",
+  "theme": "plum",
+  "intro_vi": "Ôn tổng hợp các bộ I, J, K: trộn lẫn, không gợi ý, gọi lại mở.",
+  "intro_en": "Cumulative, interleaved review.",
+  "items": [
+   {
+    "item": "refrain from",
+    "pattern": "refrain\\w*\\s+from",
+    "vi": "kiềm chế, tránh (làm gì)"
+   },
+   {
+    "item": "interfere in … affairs",
+    "pattern": "interfer\\w*\\s+(in|with)\\b|interference in",
+    "vi": "can thiệp vào công việc nội bộ"
+   },
+   {
+    "item": "take advantage of",
+    "pattern": "\\b(take|takes|took|taking|taken)\\s+advantage\\s+of",
+    "vi": "lợi dụng / tận dụng"
+   },
+   {
+    "item": "in the name of",
+    "pattern": "in the name of",
+    "vi": "nhân danh, lấy cớ là"
+   },
+   {
+    "item": "call into question",
+    "pattern": "call\\w*\\s+(\\w+\\s+){0,4}into question|called into question",
+    "vi": "đặt dấu hỏi, làm dấy lên nghi ngờ"
+   },
+   {
+    "item": "deleterious impact",
+    "pattern": "deleterious",
+    "vi": "tác động có hại"
+   },
+   {
+    "item": "under the guise of",
+    "pattern": "under the guise of",
+    "vi": "đội lốt, núp bóng"
+   },
+   {
+    "item": "go unchecked",
+    "pattern": "\\b(go|goes|went|gone|going)\\s+unchecked|unchecked",
+    "vi": "không bị kiểm soát, ngăn chặn"
+   },
+   {
+    "item": "be subjected to",
+    "pattern": "subject\\w*\\s+to",
+    "vi": "phải chịu, bị (đối xử…)"
+   },
+   {
+    "item": "fuel misunderstandings",
+    "pattern": "fuel\\w*\\s+(\\w+\\s+){0,2}(misunderstandings?|conflicts?|tensions?|misconceptions?)",
+    "vi": "làm gia tăng hiểu lầm"
+   },
+   {
+    "item": "breed irreconcilable differences",
+    "pattern": "irreconcilable|\\bbreed\\w*|\\bbred\\b",
+    "vi": "sinh ra khác biệt không thể dung hòa"
+   },
+   {
+    "item": "perpetuate stereotypes",
+    "pattern": "perpetuat\\w*",
+    "vi": "duy trì, kéo dài định kiến"
+   },
+   {
+    "item": "embrace other cultures",
+    "pattern": "embrac\\w*\\s+(\\w+\\s+){0,2}(cultures?|diversity|customs)",
+    "vi": "đón nhận văn hóa khác"
+   },
+   {
+    "item": "social etiquette",
+    "pattern": "etiquette",
+    "vi": "phép tắc xã giao"
+   },
+   {
+    "item": "an enriching experience",
+    "pattern": "enriching",
+    "vi": "trải nghiệm làm giàu (hiểu biết)"
+   },
+   {
+    "item": "grow accustomed to",
+    "pattern": "\\b(grow|grows|grew|grown|growing|become|became|get|got|getting)\\s+accustomed to",
+    "vi": "dần quen với"
+   },
+   {
+    "item": "cultural sensitivity",
+    "pattern": "sensitivity",
+    "vi": "sự nhạy cảm văn hóa"
+   },
+   {
+    "item": "cultural awareness",
+    "pattern": "cultural (awareness|insights?)",
+    "vi": "hiểu biết văn hóa"
+   },
+   {
+    "item": "irreversible",
+    "pattern": "irreversibl\\w*",
+    "vi": "không thể đảo ngược"
+   },
+   {
+    "item": "inflict damage on",
+    "pattern": "inflict\\w*[^.]{0,40}?\\bon\\b",
+    "vi": "gây (thiệt hại) cho"
+   },
+   {
+    "item": "habitat loss",
+    "pattern": "habitat(s)?\\s+(loss|destruction)|loss of habitat",
+    "vi": "mất môi trường sống"
+   },
+   {
+    "item": "environmental degradation",
+    "pattern": "environmental degradation|degrad\\w*",
+    "vi": "suy thoái môi trường"
+   },
+   {
+    "item": "dwindling population",
+    "pattern": "dwindl\\w*",
+    "vi": "số lượng suy giảm dần"
+   },
+   {
+    "item": "forward-thinking policies",
+    "pattern": "forward-thinking",
+    "vi": "chính sách có tầm nhìn"
+   },
+   {
+    "item": "breeding programmes",
+    "pattern": "breeding program\\w*",
+    "vi": "chương trình nhân giống"
+   },
+   {
+    "item": "fragile ecosystems",
+    "pattern": "fragile (ecosystems?|environments?|habitats?)",
+    "vi": "hệ sinh thái mong manh"
+   },
+   {
+    "item": "thrive",
+    "pattern": "\\bthriv\\w*|\\bthrove\\b",
+    "vi": "phát triển mạnh, sinh sôi"
+   },
+   {
+    "item": "go extinct",
+    "pattern": "\\b(go|goes|went|gone|going)\\s+extinct|extinction",
+    "vi": "tuyệt chủng"
+   }
+  ],
+  "review_items": [],
+  "review_session": true
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 13,
+   "title_vi": "Gọi lại không gợi ý, trộn nhiều bộ",
+   "title_en": "Interleaved recall",
+   "purpose_vi": "Hơn 1–2 tuần sau buổi học đầu, đây là lần ôn quan trọng nhất để từ không bị quên trước ngày thi.",
+   "instructions_vi": "Điền phần còn thiếu. Đáp án có thể thuộc bất kỳ bộ nào trong I, J, K.",
+   "instructions_en": "Fill in; any set.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "refrain from",
+     "text": "States should ___ from meddling in elections abroad.",
+     "answers": [
+      "refrain"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn I."
+    },
+    {
+     "item": "interfere in … affairs",
+     "text": "Foreign powers should not interfere ___ domestic politics.",
+     "answers": [
+      "in"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "take advantage of",
+     "text": "Scammers take ___ of tourists.",
+     "answers": [
+      "advantage"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "in the name of",
+     "text": "Rights are often curtailed in the ___ of security.",
+     "answers": [
+      "name"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "call into question",
+     "text": "The leak has called his honesty ___ question.",
+     "answers": [
+      "into"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "deleterious impact",
+     "text": "Sanctions have a ___ impact on civilians.",
+     "answers": [
+      "deleterious"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "under the guise of",
+     "text": "They traded weapons under the ___ of aid.",
+     "answers": [
+      "guise"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "go unchecked",
+     "text": "If left ___, corruption spreads.",
+     "answers": [
+      "unchecked"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "be subjected to",
+     "text": "Prisoners were ___ to abuse.",
+     "answers": [
+      "subjected"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "fuel misunderstandings",
+     "text": "Rude tourists ___ misunderstandings.",
+     "answers": [
+      "fuel"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn J."
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "text": "Secrecy ___ mistrust.",
+     "answers": [
+      "breeds"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "text": "Films can ___ stereotypes.",
+     "answers": [
+      "perpetuate"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "embrace other cultures",
+     "text": "Exchange students learn to ___ other cultures.",
+     "answers": [
+      "embrace"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "social etiquette",
+     "text": "Learn local ___ before you travel.",
+     "answers": [
+      "etiquette"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "an enriching experience",
+     "text": "A homestay is an ___ experience.",
+     "answers": [
+      "enriching"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "grow accustomed to",
+     "text": "Visitors grow ___ to the heat.",
+     "answers": [
+      "accustomed"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "cultural sensitivity",
+     "text": "Guides must show cultural ___.",
+     "answers": [
+      "sensitivity"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "cultural awareness",
+     "text": "Travel can raise cultural ___.",
+     "answers": [
+      "awareness"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "irreversible",
+     "text": "Some climate damage is already ___.",
+     "answers": [
+      "irreversible"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn K."
+    },
+    {
+     "item": "inflict damage on",
+     "text": "Storms ___ damage on the coast.",
+     "answers": [
+      "inflicted"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "habitat loss",
+     "text": "Logging causes ___ loss.",
+     "answers": [
+      "habitat"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "environmental degradation",
+     "text": "Mining accelerates environmental ___.",
+     "answers": [
+      "degradation"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "dwindling population",
+     "text": "Rhinos have a ___ population.",
+     "answers": [
+      "dwindling"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "forward-thinking policies",
+     "text": "___ policies prevent future crises.",
+     "answers": [
+      "Forward-thinking"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "breeding programmes",
+     "text": "Captive ___ programmes saved the oryx.",
+     "answers": [
+      "breeding"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "fragile ecosystems",
+     "text": "Coral reefs are ___ ecosystems.",
+     "answers": [
+      "fragile"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "thrive",
+     "text": "Protected areas let wildlife ___.",
+     "answers": [
+      "thrive"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "go extinct",
+     "text": "Many frogs may go ___.",
+     "answers": [
+      "extinct"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "rewrite",
+   "minutes": 5,
+   "title_vi": "Gọi lại mở: từ ý đến từ",
+   "title_en": "Open recall: idea → item",
+   "purpose_vi": "Lúc viết bài thật, không ai đưa bạn danh sách từ. Ở đây bạn phải tự nhớ ra khung phù hợp.",
+   "instructions_vi": "Đọc ý tiếng Việt, tự viết một câu Task 2 dùng khung bạn thấy hợp nhất, rồi bấm Kiểm tra.",
+   "instructions_en": "Write a Task 2 sentence; choose the item yourself.",
+   "questions": [
+    {
+     "item": "go unchecked",
+     "source": "Nếu không được kiểm soát, nạn buôn người sẽ lan sang các nước khác.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "go unchecked",
+       "pattern": "\\b(go|goes|went|gone|going)\\s+unchecked|unchecked"
+      }
+     ],
+     "models": [
+      "If left unchecked, human trafficking will spread to other countries."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "source": "Các bài đăng tiêu cực trên mạng khiến định kiến tồn tại dai dẳng.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "perpetuate stereotypes",
+       "pattern": "perpetuat\\w*"
+      }
+     ],
+     "models": [
+      "Negative online posts perpetuate stereotypes."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "habitat loss",
+     "source": "Phá rừng là nguyên nhân chính khiến loài vật mất môi trường sống.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "habitat loss",
+       "pattern": "habitat(s)?\\s+(loss|destruction)|loss of habitat"
+      }
+     ],
+     "models": [
+      "Deforestation is the main cause of habitat loss."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

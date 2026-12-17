@@ -1,0 +1,391 @@
+{
+ "meta": {
+  "topic_en": "Cumulative review R3",
+  "topic_vi": "Ôn tập tổng hợp",
+  "cycle": "R3",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 1,
+  "day": 1,
+  "title_vi": "Ôn tổng hợp E + F (tội phạm, chất lượng sống)",
+  "title_en": "Cumulative review",
+  "theme": "plum",
+  "intro_vi": "Ôn tổng hợp các bộ E, F: trộn lẫn, không gợi ý, gọi lại mở.",
+  "intro_en": "Cumulative, interleaved review.",
+  "items": [
+   {
+    "item": "contemplate",
+    "pattern": "contemplat\\w*",
+    "vi": "cân nhắc, xem xét (một biện pháp)"
+   },
+   {
+    "item": "impose a curfew",
+    "pattern": "impos\\w*\\s+(a\\s+)?(\\w+\\s+){0,2}curfews?",
+    "vi": "áp lệnh giới nghiêm"
+   },
+   {
+    "item": "a spike in",
+    "pattern": "spikes?\\s+in",
+    "vi": "sự tăng vọt (đột ngột)"
+   },
+   {
+    "item": "spark public outcry",
+    "pattern": "(spark|cause|trigger|provok)\\w*\\s+(\\w+\\s+){0,2}(outcry|uproar)",
+    "vi": "gây làn sóng phẫn nộ"
+   },
+   {
+    "item": "deter … from",
+    "pattern": "deter\\w*[^.]*?\\bfrom\\b",
+    "vi": "răn đe, ngăn ai làm gì"
+   },
+   {
+    "item": "questionable at best",
+    "pattern": "questionable at best|at best questionable",
+    "vi": "đáng ngờ, khó thuyết phục"
+   },
+   {
+    "item": "engender a sense of",
+    "pattern": "engender\\w*\\s+(\\w+\\s+){0,2}(sense|feeling)s?\\s+of|engender\\w*",
+    "vi": "tạo ra, gây ra (cảm giác…)"
+   },
+   {
+    "item": "proactive measures",
+    "pattern": "proactive (measures|policies|approach|steps)",
+    "vi": "biện pháp chủ động (phòng ngừa)"
+   },
+   {
+    "item": "chaperone",
+    "pattern": "chaperon\\w*",
+    "vi": "đi kèm, giám hộ (người lớn đi cùng)"
+   },
+   {
+    "item": "higher living standards",
+    "pattern": "(higher|rising|better|improved)\\s+(living standards|standards of living)",
+    "vi": "mức sống cao hơn"
+   },
+   {
+    "item": "in material terms",
+    "pattern": "in material terms",
+    "vi": "xét về mặt vật chất"
+   },
+   {
+    "item": "below the poverty line",
+    "pattern": "below the poverty line",
+    "vi": "dưới mức nghèo"
+   },
+   {
+    "item": "lawlessness",
+    "pattern": "lawlessness",
+    "vi": "tình trạng vô pháp luật"
+   },
+   {
+    "item": "in the aggregate",
+    "pattern": "in the aggregate",
+    "vi": "xét tổng thể, cộng dồn lại"
+   },
+   {
+    "item": "a decent job with prospects",
+    "pattern": "decent jobs?( with (good )?prospects)?",
+    "vi": "công việc tử tế, có triển vọng"
+   },
+   {
+    "item": "stunt growth",
+    "pattern": "stunt\\w*[^.]{0,25}?(growth|development)",
+    "vi": "kìm hãm sự phát triển"
+   },
+   {
+    "item": "insular lifestyles",
+    "pattern": "insular (lifestyles?|communities|lives|life)",
+    "vi": "lối sống khép kín"
+   },
+   {
+    "item": "feel disconnected and isolated from",
+    "pattern": "feel\\w*\\s+(\\w+\\s+){0,2}(disconnected|isolated)",
+    "vi": "cảm thấy lạc lõng, cô lập"
+   }
+  ],
+  "review_items": [],
+  "review_session": true
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 9,
+   "title_vi": "Gọi lại không gợi ý, trộn nhiều bộ",
+   "title_en": "Interleaved recall",
+   "purpose_vi": "Hơn 1–2 tuần sau buổi học đầu, đây là lần ôn quan trọng nhất để từ không bị quên trước ngày thi.",
+   "instructions_vi": "Điền phần còn thiếu. Đáp án có thể thuộc bất kỳ bộ nào trong E, F.",
+   "instructions_en": "Fill in; any set.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "contemplate",
+     "text": "Several cities are ___ banning cars from their centres.",
+     "answers": [
+      "contemplating"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn E."
+    },
+    {
+     "item": "impose a curfew",
+     "text": "The government ___ a curfew after the riots.",
+     "answers": [
+      "imposed"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "a spike in",
+     "text": "There was a ___ in burglaries during the holidays.",
+     "answers": [
+      "spike"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "spark public outcry",
+     "text": "The verdict ___ public outcry.",
+     "answers": [
+      "sparked",
+      "provoked",
+      "triggered"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "deter … from",
+     "text": "Fines deter drivers ___ speeding.",
+     "answers": [
+      "from"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "questionable at best",
+     "text": "Its long-term benefits are questionable at ___.",
+     "answers": [
+      "best"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "engender a sense of",
+     "text": "Fair policing can ___ a sense of trust.",
+     "answers": [
+      "engender"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "proactive measures",
+     "text": "Schools should take ___ measures against bullying.",
+     "answers": [
+      "proactive"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "chaperone",
+     "text": "Pupils on trips must be ___ by teachers.",
+     "answers": [
+      "chaperoned"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "higher living standards",
+     "text": "Industrialisation raised living ___.",
+     "answers": [
+      "standards"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn F."
+    },
+    {
+     "item": "in material terms",
+     "text": "In ___ terms, life is better today.",
+     "answers": [
+      "material"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "below the poverty line",
+     "text": "Many pensioners live ___ the poverty line.",
+     "answers": [
+      "below"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "lawlessness",
+     "text": "The war left the region in a state of ___.",
+     "answers": [
+      "lawlessness"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "in the aggregate",
+     "text": "Small habits matter in the ___.",
+     "answers": [
+      "aggregate"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "a decent job with prospects",
+     "text": "Graduates struggle to find a ___ job with prospects.",
+     "answers": [
+      "decent"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "stunt growth",
+     "text": "Overprotective parenting can ___ a child's growth.",
+     "answers": [
+      "stunt"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "insular lifestyles",
+     "text": "Streaming may promote ___ lifestyles.",
+     "answers": [
+      "insular"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "feel disconnected and isolated from",
+     "text": "Migrants may feel isolated ___ local life.",
+     "answers": [
+      "from"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Gọi lại mở: từ ý đến từ",
+   "title_en": "Open recall: idea → item",
+   "purpose_vi": "Lúc viết bài thật, không ai đưa bạn danh sách từ. Ở đây bạn phải tự nhớ ra khung phù hợp.",
+   "instructions_vi": "Đọc ý tiếng Việt, tự viết một câu Task 2 dùng khung bạn thấy hợp nhất, rồi bấm Kiểm tra.",
+   "instructions_en": "Write a Task 2 sentence; choose the item yourself.",
+   "questions": [
+    {
+     "item": "deter … from",
+     "source": "Camera giao thông khiến tài xế không dám vượt đèn đỏ.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "deter … from",
+       "pattern": "deter\\w*[^.]*?\\bfrom\\b"
+      }
+     ],
+     "models": [
+      "Traffic cameras deter drivers from running red lights."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "stunt growth",
+     "source": "Áp lực thi cử có thể kìm hãm sự phát triển cá nhân của học sinh.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "stunt growth",
+       "pattern": "stunt\\w*[^.]{0,25}?(growth|development)"
+      }
+     ],
+     "models": [
+      "Exam pressure can stunt students' personal growth."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "questionable at best",
+     "source": "Hiệu quả của lệnh cấm này rất đáng ngờ.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "questionable at best",
+       "pattern": "questionable at best|at best questionable"
+      }
+     ],
+     "models": [
+      "The effectiveness of this ban is questionable at best."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "in material terms",
+     "source": "Xét về vật chất, người trẻ ngày nay sung túc hơn thế hệ trước.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "in material terms",
+       "pattern": "in material terms"
+      }
+     ],
+     "models": [
+      "In material terms, young people today are better off than previous generations."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "write",
+   "minutes": 9,
+   "title_vi": "Viết đoạn ngắn, trộn từ nhiều bộ",
+   "title_en": "Mixed paragraph",
+   "purpose_vi": "Sản xuất tự do với từ của nhiều bộ cùng lúc.",
+   "instructions_vi": "Viết 120–150 từ. Các chip sẽ sáng lên khi bạn dùng đúng mục.",
+   "instructions_en": "Write 120–150 words.",
+   "task_en": "Some people say that crime rates are falling because people today have better lives. Do you agree? Write ONE short paragraph using at least 4 items from sets E and F.",
+   "word_min": 120,
+   "word_max": 150,
+   "timer_minutes": 10,
+   "target_min": 4,
+   "checklist": [
+    "Dùng ≥ 4 mục từ ít nhất 2 bộ khác nhau",
+    "Không câu nào chứa quá 2 mục",
+    "Đúng collocation và giới từ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

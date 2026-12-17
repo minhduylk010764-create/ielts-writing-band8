@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn lỗi hôm nay · Writing band 8+</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5f1;--paper:#fff;--ink:#1f2328;--muted:#5f6670;--line:#e4e0d6;--accent:#7a3b6e;--soft:#f4e9f2;--ok:#1f7a4d;--oksoft:#e6f4ec;--bad:#b3362c;--badsoft:#fbeae8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:32px 20px 80px}
+a.back{color:var(--accent);text-decoration:none;font-size:14px}
+h1{font-size:26px;margin:10px 0 4px}.sub{color:var(--muted);margin:0 0 18px;font-size:14.5px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:13.5px;color:var(--muted)}
+.stat b{display:block;font-size:20px;color:var(--ink)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+.tag{font-size:12px;font-weight:600;color:var(--accent);background:var(--soft);padding:2px 9px;border-radius:999px}
+.q{font-family:"Source Serif 4",Georgia,serif;font-size:17.5px;margin:10px 0}
+mark{background:var(--soft);color:var(--accent);padding:0 3px;border-radius:4px}
+.opts{display:grid;gap:8px}
+.opt{font:inherit;text-align:left;padding:9px 13px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer}
+.opt:disabled{cursor:default}.opt.right{background:var(--oksoft);border-color:var(--ok)}.opt.wrong{background:var(--badsoft);border-color:var(--bad)}
+input.gap{font:inherit;font-family:"Source Serif 4",serif;font-size:17px;border:none;border-bottom:2px solid var(--accent);background:var(--soft);padding:1px 8px;min-width:150px}
+.btn{font:inherit;font-size:14px;font-weight:600;padding:7px 13px;border-radius:9px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;margin-top:10px}
+.fb{margin-top:10px;font-size:14.5px;border-radius:10px;padding:9px 12px}.fb.ok{background:var(--oksoft)}.fb.no{background:var(--badsoft)}
+.next{font-size:13px;color:var(--muted);margin-top:6px}
+.empty{background:var(--paper);border:1px dashed var(--line);border-radius:12px;padding:18px;color:var(--muted)}
+.weak{font-size:14px;color:var(--muted);margin-top:24px}.weak span{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="./">← Trang luyện hôm nay</a>
+  <h1>🔁 Ôn lỗi hôm nay</h1>
+  <p class="sub">Trang này tự gom những câu bạn đã làm sai hoặc phải bấm gợi ý ở các bài trước. Câu sai sẽ gặp lại vào ngày mai; câu đúng sẽ giãn ra 2 → 4 → 7 → 14 ngày (hệ thống Leitner). Chỉ hoạt động trên trình duyệt bạn dùng để làm bài. Mất khoảng 5–10 phút mỗi ngày.</p>
+  <div class="stats"><div class="stat"><b id="nDue">…</b>thẻ đến hạn hôm nay</div><div class="stat"><b id="nAll">…</b>thẻ lỗi đã gom</div><div class="stat"><b id="nMaster">…</b>thẻ đã thuộc (≥ 3 lần đúng liên tiếp)</div></div>
+  <div id="list"><div class="empty">Đang gom lỗi từ các bài đã làm…</div></div>
+  <div class="weak" id="weak"></div>
+</div>
+<script src="assets/leitner.js"></script>
+<script>
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function fmt(s){return esc(s).replace(/\[\[(.+?)\]\]/g,"<mark>$1</mark>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g,"$1<i>$2</i>");}
+function norm(s){return String(s||"").toLowerCase().replace(/[’‘`]/g,"'").replace(/\s+/g," ").replace(/^[\s"']+|[\s.,;:!?"']+$/g,"").trim();}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+const DAYS={1:"ngày mai",2:"2 ngày nữa",4:"4 ngày nữa",7:"1 tuần nữa",14:"2 tuần nữa"};
+function after(card,ok,box){const s=Leitner.grade(card,ok);const iv=[1,2,4,7,14][s.box];box.insertAdjacentHTML("beforeend",'<div class="next">Gặp lại thẻ này: '+(ok?DAYS[iv]:"ngày mai")+".</div>");refreshCount();}
+let ALL=[];
+function refreshCount(){document.getElementById("nDue").textContent=Leitner.due(ALL).length;document.getElementById("nMaster").textContent=Leitner.mastered(ALL);}
+function render(card,i){
+  const d=document.createElement("div");d.className="card";const q=card.q;
+  d.innerHTML='<span class="tag">Bộ '+esc(card.set)+" · Buổi "+card.session+" · "+esc(card.item||"")+"</span>";
+  const fb=document.createElement("div");
+  if(card.type==="mcq"){
+    d.insertAdjacentHTML("beforeend",'<div class="q">'+fmt(q.q)+"</div>");
+    const opts=document.createElement("div");opts.className="opts";
+    shuffle(q.options.map((o,k)=>k)).forEach(k=>{const b=document.createElement("button");b.className="opt";b.innerHTML=fmt(q.options[k]);b.onclick=()=>{const ok=k===q.answer;opts.querySelectorAll("button").forEach(x=>x.disabled=true);b.classList.add(ok?"right":"wrong");if(!ok)[...opts.children].forEach(x=>{if(x.innerHTML===fmt(q.options[q.answer]))x.classList.add("right");});fb.innerHTML='<div class="fb '+(ok?"ok":"no")+'">'+(ok?"✓ ":"✗ ")+fmt(q.explain_vi||"")+"</div>";after(card,ok,fb);};opts.appendChild(b);});
+    d.append(opts,fb);
+  } else if(card.type==="gap"){
+    const parts=String(q.text).split("___");
+    d.insertAdjacentHTML("beforeend",'<div class="q">'+fmt(parts[0])+'<input class="gap" autocomplete="off">'+fmt(parts.slice(1).join("___"))+"</div>");
+    const inp=d.querySelector("input");const b=document.createElement("button");b.className="btn";b.textContent="Kiểm tra";
+    const go=()=>{if(!inp.value.trim())return;const ok=q.answers.some(a=>norm(a)===norm(inp.value));inp.disabled=true;b.disabled=true;fb.innerHTML='<div class="fb '+(ok?"ok":"no")+'">'+(ok?"✓ ":"Đáp án: <b>"+esc(q.answers.join(" / "))+"</b> · ")+fmt(q.explain_vi||"")+"</div>";after(card,ok,fb);};
+    b.onclick=go;inp.addEventListener("keydown",e=>{if(e.key==="Enter")go();});d.append(b,fb);
+  } else if(card.type==="judge"){
+    d.insertAdjacentHTML("beforeend",'<div class="q">'+fmt(q.sentence)+"</div>");
+    const opts=document.createElement("div");opts.className="opts";
+    [["✓ Tự nhiên",true],["✗ Không tự nhiên",false]].forEach(([l,v])=>{const b=document.createElement("button");b.className="opt";b.textContent=l;b.onclick=()=>{const ok=v===q.natural;opts.querySelectorAll("button").forEach(x=>x.disabled=true);b.classList.add(ok?"right":"wrong");fb.innerHTML='<div class="fb '+(ok?"ok":"no")+'">'+(ok?"✓ ":"✗ ")+(!q.natural&&q.fix?"<i>"+fmt(q.fix)+"</i><br>":"")+fmt(q.explain_vi||"")+"</div>";after(card,ok,fb);};opts.appendChild(b);});
+    d.append(opts,fb);
+  }
+  return d;
+}
+fetch("data/schedule.json?v="+Date.now()).then(r=>r.json()).then(async S=>{
+  const today=Leitner.vnToday();
+  ALL=await Leitner.collect(S.filter(e=>e.date<=today));
+  document.getElementById("nAll").textContent=ALL.length;
+  const due=shuffle(Leitner.due(ALL)).slice(0,25);
+  refreshCount();
+  const list=document.getElementById("list");list.innerHTML="";
+  if(!due.length) list.innerHTML='<div class="empty">'+(ALL.length?"Hôm nay không còn thẻ nào đến hạn. Tốt lắm!":"Chưa có lỗi nào được ghi nhận. Hãy làm bài trên trang luyện; câu sai sẽ tự xuất hiện ở đây từ hôm sau.")+"</div>";
+  due.forEach((c,i)=>list.appendChild(render(c,i)));
+  const L=Leitner.load(),cnt={};ALL.forEach(c=>{const s=L[c.id];if(!s||s.box<3)cnt[c.item]=(cnt[c.item]||0)+1;});
+  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,12);
+  if(top.length)document.getElementById("weak").innerHTML="<b>Các mục bạn hay sai nhất:</b><br>"+top.map(([k,v])=>"<span>"+esc(k)+" ("+v+")</span>").join("");
+});
+</script>
+</body>
+</html>

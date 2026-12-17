@@ -1,0 +1,419 @@
+{
+ "meta": {
+  "topic_en": "Cumulative review R2",
+  "topic_vi": "Ôn tập tổng hợp",
+  "cycle": "R2",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 1,
+  "day": 1,
+  "title_vi": "Ôn tổng hợp C + D (tiền bạc, giáo dục)",
+  "title_en": "Cumulative review",
+  "theme": "plum",
+  "intro_vi": "Ôn tổng hợp các bộ C, D: trộn lẫn, không gợi ý, gọi lại mở.",
+  "intro_en": "Cumulative, interleaved review.",
+  "items": [
+   {
+    "item": "purely instrumental",
+    "pattern": "purely instrumental",
+    "vi": "thuần túy mang tính công cụ"
+   },
+   {
+    "item": "personal autonomy",
+    "pattern": "personal autonomy",
+    "vi": "quyền tự chủ cá nhân"
+   },
+   {
+    "item": "instil moral values",
+    "pattern": "instill?\\w*\\s+(\\w+\\s+){0,2}values",
+    "vi": "bồi đắp giá trị đạo đức"
+   },
+   {
+    "item": "internal standards",
+    "pattern": "internal(ised|ized)?\\s+(moral\\s+)?standards",
+    "vi": "chuẩn mực nội tại"
+   },
+   {
+    "item": "accountability",
+    "pattern": "accountab\\w*",
+    "vi": "trách nhiệm giải trình"
+   },
+   {
+    "item": "ethical judgment",
+    "pattern": "ethical judge?ment",
+    "vi": "khả năng phán đoán đạo đức"
+   },
+   {
+    "item": "erode social trust",
+    "pattern": "erod\\w*[^.]{0,30}?trust",
+    "vi": "làm xói mòn niềm tin xã hội"
+   },
+   {
+    "item": "wipe out",
+    "pattern": "\\bwip(e|es|ed|ing)\\b[^.]{0,30}?\\bout\\b",
+    "vi": "quét sạch, làm mất trắng"
+   },
+   {
+    "item": "earning power",
+    "pattern": "earning power",
+    "vi": "năng lực kiếm tiền"
+   },
+   {
+    "item": "meet basic living costs",
+    "pattern": "(meet|cover)\\w*\\s+(\\w+\\s+){0,2}living costs",
+    "vi": "trang trải chi phí sinh hoạt cơ bản"
+   },
+   {
+    "item": "structured access to",
+    "pattern": "structured access to",
+    "vi": "quyền tiếp cận có hệ thống"
+   },
+   {
+    "item": "cultivate technical competence",
+    "pattern": "cultivat\\w*\\s+(\\w+\\s+){0,2}competence",
+    "vi": "trau dồi năng lực chuyên môn"
+   },
+   {
+    "item": "ease pressure on",
+    "pattern": "eas(e|es|ed|ing)\\s+(the\\s+)?pressure\\s+on",
+    "vi": "giảm tải áp lực cho…"
+   },
+   {
+    "item": "well-intentioned",
+    "pattern": "well-intentioned",
+    "vi": "có thiện ý, có ý định tốt"
+   },
+   {
+    "item": "come at the expense of",
+    "pattern": "c(ome|omes|ame|oming)\\s+at the expense of",
+    "vi": "đánh đổi bằng việc làm tổn hại X"
+   },
+   {
+    "item": "elevate … above",
+    "pattern": "elevat\\w*[^.]*?\\babove\\b",
+    "vi": "đề cao X lên trên Y"
+   },
+   {
+    "item": "treat … as competing goals",
+    "pattern": "treat\\w*[^.]*?as competing (goals|priorities|aims)",
+    "vi": "xem X và Y như hai mục tiêu loại trừ nhau"
+   },
+   {
+    "item": "put … above",
+    "pattern": "\\bput(s|ting)?\\b[^.]*?\\babove\\b",
+    "vi": "đặt X lên trên Y (ưu tiên)"
+   },
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   },
+   {
+    "item": "let alone",
+    "pattern": "let alone",
+    "vi": "huống chi là…"
+   }
+  ],
+  "review_items": [],
+  "review_session": true
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 9,
+   "title_vi": "Gọi lại không gợi ý, trộn nhiều bộ",
+   "title_en": "Interleaved recall",
+   "purpose_vi": "Hơn 1–2 tuần sau buổi học đầu, đây là lần ôn quan trọng nhất để từ không bị quên trước ngày thi.",
+   "instructions_vi": "Điền phần còn thiếu. Đáp án có thể thuộc bất kỳ bộ nào trong C, D.",
+   "instructions_en": "Fill in; any set.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "purely instrumental",
+     "text": "For many students, a degree has a purely ___ value.",
+     "answers": [
+      "instrumental"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "personal autonomy",
+     "text": "A stable income brings greater personal ___.",
+     "answers": [
+      "autonomy"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "instil moral values",
+     "text": "Parents play a key role in ___ moral values in children.",
+     "answers": [
+      "instilling",
+      "instiling"
+     ],
+     "hint": "",
+     "explain_vi": "*instil … in*."
+    },
+    {
+     "item": "internal standards",
+     "text": "People with strong internal ___ behave well unsupervised.",
+     "answers": [
+      "standards"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "accountability",
+     "text": "Elections ensure the ___ of leaders.",
+     "answers": [
+      "accountability"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "ethical judgment",
+     "text": "AI researchers need sound ___ judgment.",
+     "answers": [
+      "ethical"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "erode social trust",
+     "text": "Corruption scandals ___ social trust.",
+     "answers": [
+      "erode"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "wipe out",
+     "text": "The crisis ___ out millions of jobs.",
+     "answers": [
+      "wiped"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "earning power",
+     "text": "Vocational training boosts ___ power.",
+     "answers": [
+      "earning"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "meet basic living costs",
+     "text": "Many students cannot ___ basic living costs.",
+     "answers": [
+      "meet",
+      "cover"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "structured access to",
+     "text": "Libraries provide ___ access to knowledge.",
+     "answers": [
+      "structured"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    },
+    {
+     "item": "cultivate technical competence",
+     "text": "Apprenticeships ___ technical competence.",
+     "answers": [
+      "cultivate"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "ease pressure on",
+     "text": "Telemedicine can ease ___ on hospitals.",
+     "answers": [
+      "pressure"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "well-intentioned",
+     "text": "Even ___ reforms can backfire.",
+     "answers": [
+      "well-intentioned"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "come at the expense of",
+     "text": "Speed should not come at the ___ of safety.",
+     "answers": [
+      "expense"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "elevate … above",
+     "text": "League tables ___ rankings above learning.",
+     "answers": [
+      "elevate"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "treat … as competing goals",
+     "text": "Don't treat growth and equality as ___ goals.",
+     "answers": [
+      "competing"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "put … above",
+     "text": "Some firms ___ profit above safety.",
+     "answers": [
+      "put"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "text": "Exams should strengthen rather than ___ curiosity.",
+     "answers": [
+      "undermine"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    },
+    {
+     "item": "let alone",
+     "text": "Many graduates can't afford rent, ___ alone a house.",
+     "answers": [
+      "let"
+     ],
+     "hint": "",
+     "explain_vi": "Nếu sai, hãy mở lại thẻ từ của bộ gốc ở trang Ôn lỗi."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Gọi lại mở: từ ý đến từ",
+   "title_en": "Open recall: idea → item",
+   "purpose_vi": "Lúc viết bài thật, không ai đưa bạn danh sách từ. Ở đây bạn phải tự nhớ ra khung phù hợp.",
+   "instructions_vi": "Đọc ý tiếng Việt, tự viết một câu Task 2 dùng khung bạn thấy hợp nhất, rồi bấm Kiểm tra.",
+   "instructions_en": "Write a Task 2 sentence; choose the item yourself.",
+   "questions": [
+    {
+     "item": "purely instrumental",
+     "source": "Với nhiều người, tiền chỉ có giá trị như một công cụ.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "purely instrumental",
+       "pattern": "purely instrumental"
+      }
+     ],
+     "models": [
+      "For many people, the value of money is purely instrumental."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "let alone",
+     "source": "Nhiều gia đình nông thôn còn không đủ tiền mua sách, nói gì đến máy tính.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "let alone",
+       "pattern": "let alone"
+      }
+     ],
+     "models": [
+      "Many rural families cannot afford books, let alone computers."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "come at the expense of",
+     "source": "Tăng trưởng nhanh thường phải đánh đổi bằng chất lượng không khí.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "come at the expense of",
+       "pattern": "c(ome|omes|ame|oming)\\s+at the expense of"
+      }
+     ],
+     "models": [
+      "Rapid growth often comes at the expense of air quality."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "erode social trust",
+     "source": "Tin giả dần dần làm xói mòn niềm tin của xã hội.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "erode social trust",
+       "pattern": "erod\\w*[^.]{0,30}?trust"
+      }
+     ],
+     "models": [
+      "Fake news gradually erodes social trust."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "write",
+   "minutes": 9,
+   "title_vi": "Viết đoạn ngắn, trộn từ nhiều bộ",
+   "title_en": "Mixed paragraph",
+   "purpose_vi": "Sản xuất tự do với từ của nhiều bộ cùng lúc.",
+   "instructions_vi": "Viết 120–150 từ. Các chip sẽ sáng lên khi bạn dùng đúng mục.",
+   "instructions_en": "Write 120–150 words.",
+   "task_en": "Some people believe that schools should teach children about money management. Discuss. Write ONE short paragraph using at least 4 items from sets C and D.",
+   "word_min": 120,
+   "word_max": 150,
+   "timer_minutes": 10,
+   "target_min": 4,
+   "checklist": [
+    "Dùng ≥ 4 mục từ ít nhất 2 bộ khác nhau",
+    "Không câu nào chứa quá 2 mục",
+    "Đúng collocation và giới từ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

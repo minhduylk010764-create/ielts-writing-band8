@@ -186,7 +186,8 @@ function fmt(s){
   return esc(s)
     .replace(/\[\[(.+?)\]\]/g, '<mark class="t">$1</mark>')
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
-    .replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<i>$2</i>");
+    .replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<i>$2</i>")
+    .replace(/\n/g, "<br>");
 }
 function el(tag, attrs, html){
   const e = document.createElement(tag);

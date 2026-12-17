@@ -1,0 +1,623 @@
+{
+ "meta": {
+  "topic_en": "Tourism and cultural understanding set J",
+  "topic_vi": "Du lịch & hiểu biết văn hóa",
+  "cycle": "J",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 4,
+  "day": 1,
+  "title_vi": "Nạp có chủ đích",
+  "title_en": "Noticing & first retrieval",
+  "theme": "terracotta",
+  "intro_vi": "Bộ J: 9 mục từ bài mẫu *Tourism creates tension rather than understanding*, áp dụng toàn bộ các chỗ sửa màu đỏ (misunderstandings, rather than promoting, irreconcilable differences, capacity / sensitivity, enriching…).",
+  "intro_en": "Set J: 9 items from the tourism sample, with all red corrections applied.",
+  "items": [
+   {
+    "item": "fuel misunderstandings",
+    "pattern": "fuel\\w*\\s+(\\w+\\s+){0,2}(misunderstandings?|conflicts?|tensions?|misconceptions?)",
+    "vi": "làm gia tăng hiểu lầm"
+   },
+   {
+    "item": "breed irreconcilable differences",
+    "pattern": "irreconcilable|\\bbreed\\w*|\\bbred\\b",
+    "vi": "sinh ra khác biệt không thể dung hòa"
+   },
+   {
+    "item": "perpetuate stereotypes",
+    "pattern": "perpetuat\\w*",
+    "vi": "duy trì, kéo dài định kiến"
+   },
+   {
+    "item": "embrace other cultures",
+    "pattern": "embrac\\w*\\s+(\\w+\\s+){0,2}(cultures?|diversity|customs)",
+    "vi": "đón nhận văn hóa khác"
+   },
+   {
+    "item": "social etiquette",
+    "pattern": "etiquette",
+    "vi": "phép tắc xã giao"
+   },
+   {
+    "item": "an enriching experience",
+    "pattern": "enriching",
+    "vi": "trải nghiệm làm giàu (hiểu biết)"
+   },
+   {
+    "item": "grow accustomed to",
+    "pattern": "\\b(grow|grows|grew|grown|growing|become|became|get|got|getting)\\s+accustomed to",
+    "vi": "dần quen với"
+   },
+   {
+    "item": "cultural sensitivity",
+    "pattern": "sensitivity",
+    "vi": "sự nhạy cảm văn hóa"
+   },
+   {
+    "item": "cultural awareness",
+    "pattern": "cultural (awareness|insights?)",
+    "vi": "hiểu biết văn hóa"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "pretest",
+   "minutes": 3,
+   "title_vi": "Bạn sẽ viết thế nào?",
+   "title_en": "Try it first",
+   "purpose_vi": "Tự viết trước rồi so với câu band 8 giúp bạn thấy rõ mình đang thiếu từ nào.",
+   "instructions_vi": "Viết nhanh mỗi ý bằng tiếng Anh, không tra từ, rồi bấm xem câu band 8.",
+   "instructions_en": "Write first, then reveal.",
+   "prompts": [
+    {
+     "item": "perpetuate stereotypes",
+     "vi": "Mạng xã hội có thể khiến các định kiến tồn tại dai dẳng.",
+     "model": "Social media can [[perpetuate]] stereotypes.",
+     "note_vi": "Đừng nhầm với *perpetrate* (gây ra tội ác)."
+    },
+    {
+     "item": "social etiquette",
+     "vi": "Đa số du khách tìm hiểu phép tắc xã giao địa phương trước chuyến đi.",
+     "model": "Most tourists learn about local [[etiquette]] before their trip.",
+     "note_vi": "*etiquette* không đếm được (bài gốc viết *etiquettes*)."
+    },
+    {
+     "item": "grow accustomed to",
+     "vi": "Du khách dần quen với những phong tục thoạt nhìn có vẻ gây sốc.",
+     "model": "Tourists gradually [[grow accustomed to]] seemingly shocking traditions.",
+     "note_vi": "*to* + N / V-ing."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "model_text",
+   "minutes": 5,
+   "title_vi": "Đọc lại bài mẫu (đã nâng cấp)",
+   "title_en": "Notice the items in context",
+   "purpose_vi": "Đoạn văn dựa trên bài mẫu thầy gửi, đã sửa những chỗ chưa tự nhiên. Các mục được tô màu.",
+   "instructions_vi": "Đọc kỹ, chú ý phần tô màu và từ đi kèm, rồi trả lời câu hỏi.",
+   "instructions_en": "Read and notice.",
+   "question_en": "Some believe that tourism does more to create tension between countries than to help individuals better understand other cultures. To what extent do you agree or disagree?",
+   "paragraphs": [
+    "Many are of the belief that tourism [[fuels]] international [[misunderstandings]] rather than promoting cultural understanding. While this might be true in the short term, I contend that in the long term the opposite effect is more likely. Critics highlight how different values may [[breed]] [[irreconcilable]] differences: unpleasant encounters are shared online, where stereotypes are formed and [[perpetuated]] by huge online traffic.",
+    "However, these downsides tend to apply to naive travellers who lack the capacity and [[sensitivity]] to [[embrace other cultures]]. Most modern tourists learn about local [[etiquette]] before booking their trips. Moreover, hiring a professional guide can provide a more [[enriching]] experience, enabling tourists to [[grow accustomed to]] seemingly shocking traditions. Over time, then, tourism can raise individuals' [[cultural awareness]]."
+   ],
+   "questions": [
+    {
+     "item": "fuel misunderstandings",
+     "q": "Bài gốc viết *fuels international conflicts more than promotes*. Bản sửa dùng…",
+     "options": [
+      "misunderstandings … rather than promoting",
+      "conflicts … more than promote",
+      "tension … than promotes",
+      "wars … rather promoting"
+     ],
+     "answer": 0,
+     "explain_vi": "Áp dụng đúng các chỗ sửa màu đỏ."
+    },
+    {
+     "item": "social etiquette",
+     "q": "*etiquette* là danh từ…",
+     "options": [
+      "uncountable",
+      "countable",
+      "plural only",
+      "a verb"
+     ],
+     "answer": 0,
+     "explain_vi": "Không đếm được."
+    },
+    {
+     "item": "an enriching experience",
+     "q": "*a more regulated experience* được sửa thành…",
+     "options": [
+      "a more enriching experience",
+      "a more regular experience",
+      "a more enriched experience",
+      "a more rich experience"
+     ],
+     "answer": 0,
+     "explain_vi": "**enriching**."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "profiles",
+   "minutes": 8,
+   "title_vi": "Thẻ từ: đoán trước, lật sau",
+   "title_en": "Word cards: guess, then reveal",
+   "purpose_vi": "Biết một mục ở mức band 8 nghĩa là biết collocation, khung ngữ pháp, register và bẫy cho người Việt.",
+   "instructions_vi": "Đọc câu ví dụ, đoán nghĩa rồi mới lật thẻ.",
+   "instructions_en": "Read, guess, reveal.",
+   "cards": [
+    {
+     "item": "fuel misunderstandings",
+     "pos": "v phrase",
+     "example": "Many believe that tourism [[fuels]] international [[misunderstandings]] rather than promoting cultural understanding.",
+     "en_def": "to make a negative situation stronger or worse",
+     "vi": "châm ngòi, làm gia tăng (hiểu lầm, căng thẳng)",
+     "collocations": [
+      "fuel misunderstandings / tensions / conflict",
+      "fuel speculation / inflation",
+      "rather than promoting"
+     ],
+     "pattern": "fuel + N (tiêu cực) · … rather than **promoting** + N",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *fuels international **conflicts** more than **promotes*** → *fuels international **misunderstandings** rather than **promoting***. Du lịch gây hiểu lầm, chứ hiếm khi gây xung đột quốc tế. Sau *rather than* ở đây dùng V-ing.",
+     "wrong": "Tourism fuels conflicts more than promotes understanding.",
+     "right": "Tourism fuels misunderstandings rather than promoting understanding.",
+     "contrast_vi": "*fuel* (châm thêm dầu vào lửa) thường dùng cho thứ xấu. *foster / promote* dùng cho thứ tốt.",
+     "family": ""
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "pos": "v phrase",
+     "example": "Different values and beliefs may [[breed]] [[irreconcilable]] differences.",
+     "en_def": "to cause differences that cannot be resolved",
+     "vi": "sinh ra những khác biệt không thể dung hòa",
+     "collocations": [
+      "irreconcilable differences",
+      "breed resentment / mistrust / contempt",
+      "familiarity breeds contempt"
+     ],
+     "pattern": "breed + N (tiêu cực) · irreconcilable + differences",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *breed irreconcilable **tension*** → *irreconcilable **differences***. *irreconcilable differences* là collocation cố định (cũng dùng trong luật ly hôn). *breed* đi với cảm xúc tiêu cực: *mistrust, resentment*.",
+     "wrong": "Different values breed irreconcilable tension.",
+     "right": "Different values may breed irreconcilable differences.",
+     "contrast_vi": "*breed* gần với *fuel*, nhưng *breed* nhấn vào việc sinh ra từ đầu, còn *fuel* là làm cho mạnh thêm.",
+     "family": ""
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "pos": "v phrase",
+     "example": "Negative posts on social media can [[perpetuate]] stereotypes about entire nationalities.",
+     "en_def": "to make something bad continue to exist",
+     "vi": "duy trì, kéo dài (định kiến, bất công)",
+     "collocations": [
+      "perpetuate stereotypes / myths / inequality",
+      "be formed and perpetuated by",
+      "challenge / break down stereotypes"
+     ],
+     "pattern": "perpetuate + N (tiêu cực) · be perpetuated by",
+     "register": "Học thuật",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Đúng như bài mẫu: *stereotypes … would be formed and **perpetuated** by online traffic*. Từ đối lập là *challenge / dispel stereotypes*. Lưu ý *perpetuate* ≠ *perpetrate* (gây ra tội ác).",
+     "wrong": "Social media perpetrates stereotypes.",
+     "right": "Social media perpetuates stereotypes.",
+     "contrast_vi": "*reinforce* là củng cố. *perpetuate* là kéo dài sự tồn tại.",
+     "family": "perpetuation (n)"
+    },
+    {
+     "item": "embrace other cultures",
+     "pos": "v phrase",
+     "example": "Inexperienced travellers may lack the capacity and sensitivity to [[embrace other cultures]].",
+     "en_def": "to accept and welcome other cultures willingly",
+     "vi": "đón nhận, cởi mở với văn hóa khác",
+     "collocations": [
+      "embrace other cultures / diversity / change",
+      "cultural sensitivity",
+      "lack the capacity to"
+     ],
+     "pattern": "embrace + cultures / diversity · lack the capacity / sensitivity to + V",
+     "register": "Trang trọng",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *lack the **mentality** and **skills** to embrace* → *lack the **capacity** and **sensitivity** to embrace*. *mentality* (lối nghĩ, thường tiêu cực) không hợp ở đây.",
+     "wrong": "Travellers lack the mentality and skills to embrace other cultures.",
+     "right": "Some travellers lack the sensitivity to embrace other cultures.",
+     "contrast_vi": "*tolerate* là chịu đựng. *accept* là chấp nhận. *embrace* là đón nhận một cách nhiệt tình.",
+     "family": ""
+    },
+    {
+     "item": "social etiquette",
+     "pos": "n (uncountable)",
+     "example": "Most modern tourists learn about local [[etiquette]] before booking their trips.",
+     "en_def": "the rules of polite behaviour in a society",
+     "vi": "phép lịch sự, quy tắc xã giao",
+     "collocations": [
+      "social / local / dining etiquette",
+      "a breach of etiquette",
+      "observe etiquette"
+     ],
+     "pattern": "learn about / observe + (local) etiquette",
+     "register": "Trung tính đến trang trọng",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "Sửa từ bài mẫu: *social **etiquettes*** → *social **etiquette***. *etiquette* không đếm được.",
+     "wrong": "Tourists learn about social etiquettes.",
+     "right": "Tourists learn about local etiquette.",
+     "contrast_vi": "*manners* là cách cư xử của một người. *etiquette* là bộ quy tắc của cả xã hội.",
+     "family": ""
+    },
+    {
+     "item": "an enriching experience",
+     "pos": "adj + n",
+     "example": "Hiring a professional guide can give tourists a more [[enriching]] experience.",
+     "en_def": "an experience that improves your knowledge or understanding",
+     "vi": "trải nghiệm bổ ích, làm phong phú hiểu biết",
+     "collocations": [
+      "an enriching experience",
+      "culturally enriching",
+      "enrich one's understanding"
+     ],
+     "pattern": "a (more) enriching experience · enrich + N",
+     "register": "Trang trọng",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *a more **regulated** experience* → *a more **enriching** experience*. Ngoài ra *enabling **to** them* → *enabling **them to***, và *if hiring* → *if they hire* (thiếu chủ ngữ).",
+     "wrong": "Tourists could be given a more regulated experience if hiring a guide.",
+     "right": "Tourists can enjoy a more enriching experience if they hire a guide.",
+     "contrast_vi": "*rewarding* là đáng công. *enriching* là làm phong phú hiểu biết.",
+     "family": "enrich (v)"
+    },
+    {
+     "item": "grow accustomed to",
+     "pos": "v phrase",
+     "example": "A guide can help tourists gradually [[grow accustomed to]] seemingly shocking traditions.",
+     "en_def": "to gradually become used to something",
+     "vi": "dần trở nên quen với",
+     "collocations": [
+      "grow / become accustomed to",
+      "be accustomed to + N / V-ing",
+      "seemingly shocking"
+     ],
+     "pattern": "grow accustomed **to** + N / **V-ing**",
+     "register": "Trang trọng",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "*to* ở đây là giới từ, nên sau nó là **N hoặc V-ing** (*accustomed to eating*), giống *get used to*.",
+     "wrong": "Tourists grow accustomed to eat spicy food.",
+     "right": "Tourists grow accustomed to eating spicy food.",
+     "contrast_vi": "*get used to* thân mật hơn. *grow accustomed to* nhấn vào quá trình dần dần.",
+     "family": ""
+    },
+    {
+     "item": "cultural sensitivity",
+     "pos": "n phrase",
+     "example": "Travellers with [[cultural sensitivity]] are less likely to offend local people.",
+     "en_def": "awareness of and respect for cultural differences",
+     "vi": "sự nhạy cảm, tinh tế về văn hóa",
+     "collocations": [
+      "cultural sensitivity",
+      "show / lack sensitivity",
+      "sensitive to sth"
+     ],
+     "pattern": "show / lack + (cultural) sensitivity · be sensitive **to** + N",
+     "register": "Học thuật",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Phân biệt *sensitive* (nhạy cảm, tinh tế) với *sensible* (hợp lý, bộ A). Đừng nhầm *cultural sensitivity* (phẩm chất) với *sensitive topic* (chủ đề nhạy cảm).",
+     "wrong": "Tourists should be sensible to local customs.",
+     "right": "Tourists should be sensitive to local customs.",
+     "contrast_vi": "*awareness* là biết. *sensitivity* là biết và cư xử tinh tế.",
+     "family": "sensitive (adj)"
+    },
+    {
+     "item": "cultural awareness",
+     "pos": "n phrase",
+     "example": "Over time, tourism can help individuals acquire greater [[cultural awareness]].",
+     "en_def": "knowledge and understanding of other cultures",
+     "vi": "hiểu biết về văn hóa",
+     "collocations": [
+      "raise / increase cultural awareness",
+      "gain cultural insights",
+      "short-term misunderstandings"
+     ],
+     "pattern": "acquire / raise / gain + cultural awareness",
+     "register": "Học thuật",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *acquire more cultural **insights / awareness*** → tự nhiên nhất là *gain cultural **insights*** hoặc *raise / increase cultural **awareness***. Cũng trong kết bài: *short-term **conflicts*** → *short-term **misunderstandings***.",
+     "wrong": "Individuals can acquire more cultural awareness thanks to tourism.",
+     "right": "Tourism can raise individuals' cultural awareness over time.",
+     "contrast_vi": "*knowledge* là kiến thức. *awareness* là ý thức, nhận biết. *insight* là sự thấu hiểu sâu.",
+     "family": ""
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Nối từ với định nghĩa",
+   "title_en": "Match items and definitions",
+   "purpose_vi": "Lần truy xuất đầu tiên: gắn hình thức với nghĩa bằng định nghĩa tiếng Anh.",
+   "instructions_vi": "Chọn định nghĩa phù hợp, rồi bấm Kiểm tra.",
+   "instructions_en": "Match and check.",
+   "left_label": "Item",
+   "right_label": "Definition",
+   "pairs": [
+    {
+     "item": "fuel misunderstandings",
+     "left": "fuel misunderstandings",
+     "right": "to make tension or misunderstanding stronger"
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "left": "breed irreconcilable differences",
+     "right": "to create differences that can't be resolved"
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "left": "perpetuate stereotypes",
+     "right": "to make something bad continue to exist"
+    },
+    {
+     "item": "embrace other cultures",
+     "left": "embrace other cultures",
+     "right": "to accept and welcome other cultures"
+    },
+    {
+     "item": "social etiquette",
+     "left": "social etiquette",
+     "right": "rules of polite behaviour in a society"
+    },
+    {
+     "item": "an enriching experience",
+     "left": "an enriching experience",
+     "right": "improving your knowledge or understanding"
+    },
+    {
+     "item": "grow accustomed to",
+     "left": "grow accustomed to",
+     "right": "to gradually become used to something"
+    },
+    {
+     "item": "cultural sensitivity",
+     "left": "cultural sensitivity",
+     "right": "awareness of and respect for cultural differences"
+    },
+    {
+     "item": "cultural awareness",
+     "left": "cultural awareness",
+     "right": "understanding of other cultures"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chọn collocation đúng",
+   "title_en": "Choose the natural collocation",
+   "purpose_vi": "Lỗi ở band 8 thường nằm ở từ đi kèm, giới từ và dạng từ.",
+   "instructions_vi": "Chọn phương án tự nhiên nhất.",
+   "instructions_en": "Choose the most natural option.",
+   "questions": [
+    {
+     "item": "fuel misunderstandings",
+     "q": "Sensational news coverage can ___ tensions between communities.",
+     "options": [
+      "fuel",
+      "foster",
+      "nurture",
+      "cultivate"
+     ],
+     "answer": 0,
+     "explain_vi": "*fuel* đi với điều tiêu cực. Ba từ kia đi với điều tích cực."
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "q": "Long-standing inequality can ___ resentment.",
+     "options": [
+      "breed",
+      "bred of",
+      "brew up of",
+      "born"
+     ],
+     "answer": 0,
+     "explain_vi": "**breed resentment**."
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "q": "Films that show only one side ___ stereotypes.",
+     "options": [
+      "perpetuate",
+      "perpetrate",
+      "permeate",
+      "penetrate"
+     ],
+     "answer": 0,
+     "explain_vi": "*perpetrate* = gây ra (tội ác): bẫy chính tả."
+    },
+    {
+     "item": "embrace other cultures",
+     "q": "Young travellers are often quick to ___ new cultures.",
+     "options": [
+      "embrace",
+      "tolerate of",
+      "accustom",
+      "endorse"
+     ],
+     "answer": 0,
+     "explain_vi": "**embrace cultures**."
+    },
+    {
+     "item": "social etiquette",
+     "q": "Visitors should observe local ___ when entering temples.",
+     "options": [
+      "etiquette",
+      "etiquettes",
+      "manner",
+      "etiquetting"
+     ],
+     "answer": 0,
+     "explain_vi": "*etiquette* không đếm được."
+    },
+    {
+     "item": "an enriching experience",
+     "q": "Living with a host family can be a deeply ___ experience.",
+     "options": [
+      "enriching",
+      "enriched",
+      "enrichment",
+      "rich"
+     ],
+     "answer": 0,
+     "explain_vi": "**enriching experience**."
+    },
+    {
+     "item": "grow accustomed to",
+     "q": "Visitors soon grow accustomed ___ the humid climate.",
+     "options": [
+      "to",
+      "with",
+      "for",
+      "at"
+     ],
+     "answer": 0,
+     "explain_vi": "**accustomed to**."
+    },
+    {
+     "item": "cultural sensitivity",
+     "q": "Guides should be sensitive ___ visitors' religious beliefs.",
+     "options": [
+      "to",
+      "for",
+      "with",
+      "about of"
+     ],
+     "answer": 0,
+     "explain_vi": "**sensitive to**."
+    },
+    {
+     "item": "cultural awareness",
+     "q": "Exchange programmes ___ cultural awareness among teenagers.",
+     "options": [
+      "raise",
+      "rise",
+      "grow up",
+      "do"
+     ],
+     "answer": 0,
+     "explain_vi": "**raise awareness**."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Điền từ (có gợi ý chữ cái đầu)",
+   "title_en": "Gap-fill with first-letter hints",
+   "purpose_vi": "Tự gõ ra từ giúp nhớ đúng hình thức, nhất là chính tả và giới từ.",
+   "instructions_vi": "Gõ đúng dạng rồi nhấn Enter.",
+   "instructions_en": "Type and press Enter.",
+   "questions": [
+    {
+     "item": "fuel misunderstandings",
+     "text": "Viral videos of rude tourists ___ misunderstandings between cultures.",
+     "answers": [
+      "fuel"
+     ],
+     "hint": "f___",
+     "explain_vi": "**fuel misunderstandings**."
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "text": "The couple divorced, citing ___ differences.",
+     "answers": [
+      "irreconcilable"
+     ],
+     "hint": "i_____________",
+     "explain_vi": "**irreconcilable differences**."
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "text": "Lazy journalism can ___ harmful myths about migrants.",
+     "answers": [
+      "perpetuate"
+     ],
+     "hint": "p_________",
+     "explain_vi": "**perpetuate myths**."
+    },
+    {
+     "item": "embrace other cultures",
+     "text": "Exchange programmes help students ___ other cultures.",
+     "answers": [
+      "embrace"
+     ],
+     "hint": "e______",
+     "explain_vi": "**embrace other cultures**."
+    },
+    {
+     "item": "social etiquette",
+     "text": "Bowing is an important part of Japanese social ___.",
+     "answers": [
+      "etiquette"
+     ],
+     "hint": "e________",
+     "explain_vi": "**etiquette**."
+    },
+    {
+     "item": "an enriching experience",
+     "text": "Volunteering abroad is often described as an ___ experience.",
+     "answers": [
+      "enriching"
+     ],
+     "hint": "e________",
+     "explain_vi": "**an enriching experience**."
+    },
+    {
+     "item": "grow accustomed to",
+     "text": "Migrants gradually grow ___ to local customs.",
+     "answers": [
+      "accustomed"
+     ],
+     "hint": "a_________",
+     "explain_vi": "**grow accustomed to**."
+    },
+    {
+     "item": "cultural sensitivity",
+     "text": "Cultural ___ training is now common in global companies.",
+     "answers": [
+      "sensitivity"
+     ],
+     "hint": "s__________",
+     "explain_vi": "**cultural sensitivity**."
+    },
+    {
+     "item": "cultural awareness",
+     "text": "Travel can significantly increase cultural ___.",
+     "answers": [
+      "awareness"
+     ],
+     "hint": "a________",
+     "explain_vi": "**cultural awareness**."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

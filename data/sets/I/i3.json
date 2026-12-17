@@ -1,0 +1,523 @@
+{
+ "meta": {
+  "topic_en": "Foreign interference set I",
+  "topic_vi": "Can thiệp vào nước khác (chính trị quốc tế)",
+  "cycle": "I",
+  "total_cycles": 2,
+  "session": 3,
+  "total_sessions": 4,
+  "day": 4,
+  "title_vi": "Sản xuất có kiểm soát + cấu trúc",
+  "title_en": "Controlled production with structures",
+  "theme": "slate",
+  "intro_vi": "Ghép các mục vào cấu trúc band 8, soát lỗi lần hai và viết đoạn ngắn.",
+  "intro_en": "Combine, check, write.",
+  "items": [
+   {
+    "item": "refrain from",
+    "pattern": "refrain\\w*\\s+from",
+    "vi": "kiềm chế, tránh (làm gì)"
+   },
+   {
+    "item": "interfere in … affairs",
+    "pattern": "interfer\\w*\\s+(in|with)\\b|interference in",
+    "vi": "can thiệp vào công việc nội bộ"
+   },
+   {
+    "item": "take advantage of",
+    "pattern": "\\b(take|takes|took|taking|taken)\\s+advantage\\s+of",
+    "vi": "lợi dụng / tận dụng"
+   },
+   {
+    "item": "in the name of",
+    "pattern": "in the name of",
+    "vi": "nhân danh, lấy cớ là"
+   },
+   {
+    "item": "call into question",
+    "pattern": "call\\w*\\s+(\\w+\\s+){0,4}into question|called into question",
+    "vi": "đặt dấu hỏi, làm dấy lên nghi ngờ"
+   },
+   {
+    "item": "deleterious impact",
+    "pattern": "deleterious",
+    "vi": "tác động có hại"
+   },
+   {
+    "item": "under the guise of",
+    "pattern": "under the guise of",
+    "vi": "đội lốt, núp bóng"
+   },
+   {
+    "item": "go unchecked",
+    "pattern": "\\b(go|goes|went|gone|going)\\s+unchecked|unchecked",
+    "vi": "không bị kiểm soát, ngăn chặn"
+   },
+   {
+    "item": "be subjected to",
+    "pattern": "subject\\w*\\s+to",
+    "vi": "phải chịu, bị (đối xử…)"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "weigh conflicting …",
+    "pattern": "weigh\\w*[^.]*?conflicting",
+    "vi": "cân nhắc những [ưu tiên / nguồn tin] mâu thuẫn"
+   },
+   {
+    "item": "test … against evidence",
+    "pattern": "test\\w*[^.]*?against[^.]*?evidence",
+    "vi": "kiểm chứng bằng bằng chứng"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 6,
+   "title_vi": "Gọi lại không gợi ý + ôn xen kẽ",
+   "title_en": "No-hint retrieval + review",
+   "purpose_vi": "Trộn từ mới với từ cũ giúp bạn chọn đúng giữa nhiều lựa chọn.",
+   "instructions_vi": "Điền một mục của bộ này hoặc của các bộ trước. Không có gợi ý.",
+   "instructions_en": "Fill in; no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "refrain from",
+     "text": "The UN called on all parties to ___ from further military action.",
+     "answers": [
+      "refrain"
+     ],
+     "hint": "",
+     "explain_vi": "**refrain from**."
+    },
+    {
+     "item": "interfere in … affairs",
+     "text": "The principle of non-___ forbids states from meddling in others' politics.",
+     "answers": [
+      "interference"
+     ],
+     "hint": "",
+     "explain_vi": "**non-interference**."
+    },
+    {
+     "item": "take advantage of",
+     "text": "Colonial powers took ___ of local divisions to seize control.",
+     "answers": [
+      "advantage"
+     ],
+     "hint": "",
+     "explain_vi": "**took advantage of**."
+    },
+    {
+     "item": "in the name of",
+     "text": "Terrible crimes have been committed in the ___ of religion.",
+     "answers": [
+      "name"
+     ],
+     "hint": "",
+     "explain_vi": "**in the name of**."
+    },
+    {
+     "item": "call into question",
+     "text": "Repeated failures ___ the effectiveness of the policy into question.",
+     "answers": [
+      "call"
+     ],
+     "hint": "",
+     "explain_vi": "**call … into question**."
+    },
+    {
+     "item": "deleterious impact",
+     "text": "Overfishing has a ___ impact on marine biodiversity.",
+     "answers": [
+      "deleterious"
+     ],
+     "hint": "",
+     "explain_vi": "**deleterious impact**."
+    },
+    {
+     "item": "under the guise of",
+     "text": "Data is often harvested under the ___ of 'improving user experience'.",
+     "answers": [
+      "guise"
+     ],
+     "hint": "",
+     "explain_vi": "**under the guise of**."
+    },
+    {
+     "item": "go unchecked",
+     "text": "Monopolies that go ___ can harm consumers.",
+     "answers": [
+      "unchecked"
+     ],
+     "hint": "",
+     "explain_vi": "**go unchecked**."
+    },
+    {
+     "item": "be subjected to",
+     "text": "Whistle-blowers are often ___ to harassment.",
+     "answers": [
+      "subjected"
+     ],
+     "hint": "",
+     "explain_vi": "**subjected to**."
+    },
+    {
+     "item": "a false choice",
+     "text": "Framing it as sovereignty versus human rights is a ___ choice.",
+     "answers": [
+      "false"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A."
+    },
+    {
+     "item": "weigh conflicting …",
+     "text": "Leaders must ___ conflicting interests before intervening abroad.",
+     "answers": [
+      "weigh"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn B."
+    },
+    {
+     "item": "test … against evidence",
+     "text": "Claims about weapons should be tested ___ evidence.",
+     "answers": [
+      "against"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn B."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "structures",
+   "minutes": 3,
+   "title_vi": "Cấu trúc cho bộ này",
+   "title_en": "Structures",
+   "purpose_vi": "Cấu trúc phục vụ lập luận, không phải để làm câu trông phức tạp.",
+   "instructions_vi": "Đọc công thức, ví dụ và lỗi hay gặp.",
+   "instructions_en": "Study.",
+   "cards": [
+    {
+     "name_en": "Third conditional inversion",
+     "name_vi": "Đảo ngữ điều kiện loại 3",
+     "form": "Had it not been for + N, S + would have + V3 …",
+     "function_vi": "Nhấn mạnh vai trò quyết định của một sự kiện trong quá khứ (có trong bài mẫu).",
+     "example": "Had it not been for foreign intervention, the population would have continued to be [[subjected to]] abuse.",
+     "pitfall_vi": "Không dùng *If* cùng lúc với đảo ngữ."
+    },
+    {
+     "name_en": "…, or + clause (warning)",
+     "name_vi": "Cảnh báo với or",
+     "form": "S + must / is necessary …, or + S + will + V",
+     "function_vi": "Nêu hậu quả nếu không hành động (có trong bài mẫu).",
+     "example": "International action is necessary, or such crime will [[go unchecked]].",
+     "pitfall_vi": "*or* ở đây = *otherwise* (nếu không thì)."
+    },
+    {
+     "name_en": "Not least because …",
+     "name_vi": "Nhấn mạnh lý do: not least because",
+     "form": "…, not least because + clause",
+     "function_vi": "Thêm một lý do quan trọng (giọng band 8–9).",
+     "example": "The intervention was [[called into question]], not least because no weapons were found.",
+     "pitfall_vi": "*not least* = đặc biệt là, chứ không phải 'ít nhất'."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Ghép câu: từ + cấu trúc",
+   "title_en": "Combine: item + structure",
+   "purpose_vi": "Xử lý cùng lúc từ vựng và ngữ pháp.",
+   "instructions_vi": "Ghép theo đúng cấu trúc và từ được yêu cầu.",
+   "instructions_en": "Combine.",
+   "questions": [
+    {
+     "item": "be subjected to",
+     "source": "(1) Neighbouring countries intervened. (2) Without them, the people would have continued to suffer abuse.",
+     "task_vi": "Ghép bằng *Had it not been for …* và dùng *be subjected to*.",
+     "must_use": [
+      {
+       "label": "Had it not been for",
+       "pattern": "^\\s*had it not been for\\b"
+      },
+      {
+       "label": "subjected to",
+       "pattern": "subjected\\s+to"
+      }
+     ],
+     "models": [
+      "Had it not been for the intervention of neighbouring countries, the people would have continued to be subjected to abuse."
+     ],
+     "explain_vi": "Đảo ngữ loại 3 cộng bị động."
+    },
+    {
+     "item": "go unchecked",
+     "source": "(1) Countries must cooperate against cybercrime. (2) Otherwise it will spread without control.",
+     "task_vi": "Ghép bằng *…, or …* và dùng *go unchecked*.",
+     "must_use": [
+      {
+       "label": ", or",
+       "pattern": ",\\s*or\\b"
+      },
+      {
+       "label": "unchecked",
+       "pattern": "unchecked"
+      }
+     ],
+     "models": [
+      "Countries must cooperate against cybercrime, or it will go unchecked and spread."
+     ],
+     "explain_vi": "*or* = otherwise."
+    },
+    {
+     "item": "call into question",
+     "source": "(1) The invasion has been doubted. (2) An important reason is that no weapons were ever found.",
+     "task_vi": "Ghép bằng *not least because*.",
+     "must_use": [
+      {
+       "label": "not least because",
+       "pattern": "not least because"
+      },
+      {
+       "label": "into question",
+       "pattern": "into question"
+      }
+     ],
+     "models": [
+      "The invasion has been called into question, not least because no weapons were ever found."
+     ],
+     "explain_vi": "*not least because*."
+    },
+    {
+     "item": "under the guise of",
+     "source": "(1) Some gangs pretend to be tech firms. (2) This helps them avoid the police.",
+     "task_vi": "Gộp bằng *under the guise of*.",
+     "must_use": [
+      {
+       "label": "under the guise of",
+       "pattern": "under the guise of"
+      }
+     ],
+     "models": [
+      "Some gangs operate under the guise of tech firms to avoid detection."
+     ],
+     "explain_vi": "*avoid detection* = tránh bị phát hiện."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Câu nào tự nhiên hơn?",
+   "title_en": "Which version sounds more natural?",
+   "purpose_vi": "Chính xác quan trọng hơn hoa mỹ.",
+   "instructions_vi": "Chọn câu tốt hơn.",
+   "instructions_en": "Choose the better version.",
+   "questions": [
+    {
+     "item": "refrain from",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The minister refrained from commenting.",
+      "The minister refrained commenting."
+     ],
+     "answer": 0,
+     "explain_vi": "Thiếu *from*."
+    },
+    {
+     "item": "interfere in … affairs",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The UN intervened to stop the genocide.",
+      "The UN interfered with the genocide to help."
+     ],
+     "answer": 0,
+     "explain_vi": "Ngữ cảnh cứu giúp nên dùng *intervene*."
+    },
+    {
+     "item": "take advantage of",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Tourists can take advantage of off-peak prices.",
+      "Tourists can take advantage from off-peak prices."
+     ],
+     "answer": 0,
+     "explain_vi": "*of*."
+    },
+    {
+     "item": "in the name of",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Data is collected in the name of convenience.",
+      "Data is collected for the name of convenience."
+     ],
+     "answer": 0,
+     "explain_vi": "*in the name of*."
+    },
+    {
+     "item": "call into question",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "These findings call the theory into question.",
+      "These findings call the theory to question."
+     ],
+     "answer": 0,
+     "explain_vi": "*into*."
+    },
+    {
+     "item": "deleterious impact",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Sleep loss has deleterious effects on memory.",
+      "Sleep loss has deleterious effects for memory."
+     ],
+     "answer": 0,
+     "explain_vi": "*on*."
+    },
+    {
+     "item": "under the guise of",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "They entered under the guise of tourists.",
+      "They entered under guise the tourists."
+     ],
+     "answer": 0,
+     "explain_vi": "Cụm cố định *under the guise of*."
+    },
+    {
+     "item": "go unchecked",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The virus spread unchecked for months.",
+      "The virus spread uncheck for months."
+     ],
+     "answer": 0,
+     "explain_vi": "*unchecked*."
+    },
+    {
+     "item": "be subjected to",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Journalists were subjected to intimidation.",
+      "Journalists were subjected with intimidation."
+     ],
+     "answer": 0,
+     "explain_vi": "*to*."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "judge",
+   "minutes": 4,
+   "title_vi": "Soát lỗi lần hai",
+   "title_en": "Natural or not? (round 2)",
+   "purpose_vi": "Ngữ cảnh mới, lỗi tinh vi hơn.",
+   "instructions_vi": "Quyết định câu có tự nhiên không.",
+   "instructions_en": "Natural or not?",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "refrain from",
+     "sentence": "Journalists should refrain from naming victims of crime.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "interfere in … affairs",
+     "sentence": "Social media use at night can interfere with sleep.",
+     "natural": true,
+     "explain_vi": "*interfere with* = cản trở: đúng."
+    },
+    {
+     "item": "take advantage of",
+     "sentence": "Many countries have taken advantage of cheap solar technology.",
+     "natural": true,
+     "explain_vi": "Nghĩa tích cực (tận dụng)."
+    },
+    {
+     "item": "in the name of",
+     "sentence": "Historic buildings were demolished in the name of modernisation.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "call into question",
+     "sentence": "The data leak has called the company's security practices into question.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "deleterious impact",
+     "sentence": "Excessive screen time may have deleterious consequences for children's sleep.",
+     "natural": true,
+     "explain_vi": "*consequences for* cũng đúng."
+    },
+    {
+     "item": "under the guise of",
+     "sentence": "Child labour sometimes continues under the guise of family farming.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "go unchecked",
+     "sentence": "Many hate crimes go unreported.",
+     "natural": true,
+     "explain_vi": "Cùng mẫu *go + un-V3*."
+    },
+    {
+     "item": "be subjected to",
+     "sentence": "All flights are subject to delays in bad weather.",
+     "natural": true,
+     "explain_vi": "*subject to* = có thể bị: đúng."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "write",
+   "minutes": 5,
+   "title_vi": "Viết câu chủ đề + triển khai",
+   "title_en": "Topic sentence + development",
+   "purpose_vi": "Bạn tự chọn từ và cấu trúc cho ý của chính mình.",
+   "instructions_vi": "Viết 1 câu chủ đề và 2–3 câu triển khai. Thầy sẽ chấm phần này.",
+   "instructions_en": "Write; your teacher will mark this.",
+   "task_en": "Should rich countries provide military help to protect people in other countries? Write a topic sentence and 2–3 supporting sentences (70–100 words). Use at least 3 items from set I and 1 structure from Section 2.",
+   "task_vi": "",
+   "word_min": 70,
+   "word_max": 100,
+   "timer_minutes": 6,
+   "target_min": 3,
+   "checklist": [
+    "Dùng ≥ 3 mục của bộ, đúng collocation",
+    "Có ≥ 1 cấu trúc của Phần 2",
+    "Không câu nào chứa quá 2 mục"
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

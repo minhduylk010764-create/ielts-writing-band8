@@ -1,0 +1,527 @@
+{
+ "meta": {
+  "topic_en": "Tourism and cultural understanding set J",
+  "topic_vi": "Du lịch & hiểu biết văn hóa",
+  "cycle": "J",
+  "total_cycles": 2,
+  "session": 3,
+  "total_sessions": 4,
+  "day": 4,
+  "title_vi": "Sản xuất có kiểm soát + cấu trúc",
+  "title_en": "Controlled production with structures",
+  "theme": "terracotta",
+  "intro_vi": "Ghép các mục vào cấu trúc band 8, soát lỗi lần hai và viết đoạn ngắn.",
+  "intro_en": "Combine, check, write.",
+  "items": [
+   {
+    "item": "fuel misunderstandings",
+    "pattern": "fuel\\w*\\s+(\\w+\\s+){0,2}(misunderstandings?|conflicts?|tensions?|misconceptions?)",
+    "vi": "làm gia tăng hiểu lầm"
+   },
+   {
+    "item": "breed irreconcilable differences",
+    "pattern": "irreconcilable|\\bbreed\\w*|\\bbred\\b",
+    "vi": "sinh ra khác biệt không thể dung hòa"
+   },
+   {
+    "item": "perpetuate stereotypes",
+    "pattern": "perpetuat\\w*",
+    "vi": "duy trì, kéo dài định kiến"
+   },
+   {
+    "item": "embrace other cultures",
+    "pattern": "embrac\\w*\\s+(\\w+\\s+){0,2}(cultures?|diversity|customs)",
+    "vi": "đón nhận văn hóa khác"
+   },
+   {
+    "item": "social etiquette",
+    "pattern": "etiquette",
+    "vi": "phép tắc xã giao"
+   },
+   {
+    "item": "an enriching experience",
+    "pattern": "enriching",
+    "vi": "trải nghiệm làm giàu (hiểu biết)"
+   },
+   {
+    "item": "grow accustomed to",
+    "pattern": "\\b(grow|grows|grew|grown|growing|become|became|get|got|getting)\\s+accustomed to",
+    "vi": "dần quen với"
+   },
+   {
+    "item": "cultural sensitivity",
+    "pattern": "sensitivity",
+    "vi": "sự nhạy cảm văn hóa"
+   },
+   {
+    "item": "cultural awareness",
+    "pattern": "cultural (awareness|insights?)",
+    "vi": "hiểu biết văn hóa"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "erode social trust",
+    "pattern": "erod\\w*[^.]{0,30}?trust",
+    "vi": "làm xói mòn niềm tin xã hội"
+   },
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   },
+   {
+    "item": "treat … as competing goals",
+    "pattern": "treat\\w*[^.]*?as competing (goals|priorities|aims)",
+    "vi": "xem X và Y như hai mục tiêu loại trừ nhau"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 6,
+   "title_vi": "Gọi lại không gợi ý + ôn xen kẽ",
+   "title_en": "No-hint retrieval + review",
+   "purpose_vi": "Trộn từ mới với từ cũ giúp bạn chọn đúng giữa nhiều lựa chọn.",
+   "instructions_vi": "Điền một mục của bộ này hoặc của các bộ trước. Không có gợi ý.",
+   "instructions_en": "Fill in; no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "fuel misunderstandings",
+     "text": "Political rhetoric can ___ hostility towards foreign visitors.",
+     "answers": [
+      "fuel"
+     ],
+     "hint": "",
+     "explain_vi": "**fuel hostility**."
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "text": "Segregated neighbourhoods tend to ___ suspicion between communities.",
+     "answers": [
+      "breed"
+     ],
+     "hint": "",
+     "explain_vi": "**breed suspicion**."
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "text": "Travel can dispel rather than ___ stereotypes.",
+     "answers": [
+      "perpetuate"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn khung *rather than* (bộ D)."
+    },
+    {
+     "item": "embrace other cultures",
+     "text": "Cities that ___ cultural diversity tend to attract talent.",
+     "answers": [
+      "embrace"
+     ],
+     "hint": "",
+     "explain_vi": "**embrace diversity**."
+    },
+    {
+     "item": "social etiquette",
+     "text": "Online ___ (netiquette) discourages typing in capital letters.",
+     "answers": [
+      "etiquette"
+     ],
+     "hint": "",
+     "explain_vi": "**etiquette**."
+    },
+    {
+     "item": "an enriching experience",
+     "text": "Museums offer a culturally ___ alternative to shopping trips.",
+     "answers": [
+      "enriching"
+     ],
+     "hint": "",
+     "explain_vi": "**culturally enriching**."
+    },
+    {
+     "item": "grow accustomed to",
+     "text": "Office workers have grown ___ to hybrid working.",
+     "answers": [
+      "accustomed"
+     ],
+     "hint": "",
+     "explain_vi": "**grown accustomed to**."
+    },
+    {
+     "item": "cultural sensitivity",
+     "text": "Diplomats are trained to show cultural ___.",
+     "answers": [
+      "sensitivity"
+     ],
+     "hint": "",
+     "explain_vi": "**cultural sensitivity**."
+    },
+    {
+     "item": "cultural awareness",
+     "text": "International festivals help ___ cultural awareness.",
+     "answers": [
+      "raise"
+     ],
+     "hint": "",
+     "explain_vi": "**raise awareness**."
+    },
+    {
+     "item": "erode social trust",
+     "text": "Hostile online comments can ___ social trust between nations.",
+     "answers": [
+      "erode"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "text": "Tourism should strengthen rather than ___ local traditions.",
+     "answers": [
+      "undermine"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    },
+    {
+     "item": "treat … as competing goals",
+     "text": "Governments should not treat tourism and heritage protection as ___ goals.",
+     "answers": [
+      "competing"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "structures",
+   "minutes": 3,
+   "title_vi": "Cấu trúc cho bộ này",
+   "title_en": "Structures",
+   "purpose_vi": "Cấu trúc phục vụ lập luận, không phải để làm câu trông phức tạp.",
+   "instructions_vi": "Đọc công thức, ví dụ và lỗi hay gặp.",
+   "instructions_en": "Study.",
+   "cards": [
+    {
+     "name_en": "While this might be true in the short term, …",
+     "name_vi": "Mở bài nhượng bộ theo thời gian",
+     "form": "While this might be true in the short term, I contend that in the long term …",
+     "function_vi": "Mở bài *partly agree* rất mạnh (bản sửa của bài mẫu).",
+     "example": "While tourism may [[fuel misunderstandings]] in the short term, I contend that the opposite effect is more likely in the long term.",
+     "pitfall_vi": "Comment sửa bài: *initially* → *in the short term*; *opposing effect* → *opposite effect*."
+    },
+    {
+     "name_en": "Enable + O + to V",
+     "name_vi": "Cấu trúc enable sb to V",
+     "form": "…, enabling + O + to + V",
+     "function_vi": "Nêu kết quả tích cực (bản sửa của bài mẫu).",
+     "example": "Hiring a guide offers an [[enriching]] experience, enabling tourists to [[grow accustomed to]] local customs.",
+     "pitfall_vi": "Không viết *enabling to them*."
+    },
+    {
+     "name_en": "Tend to apply to …, who …",
+     "name_vi": "Giới hạn phạm vi với tend to",
+     "form": "These downsides tend to apply to + N, who + V …",
+     "function_vi": "Thu hẹp phạm vi phản biện: chỉ đúng với một nhóm (bản sửa của bài mẫu).",
+     "example": "These downsides tend to apply to naive travellers who lack the [[sensitivity]] to [[embrace other cultures]].",
+     "pitfall_vi": "Comment sửa bài: *the above downside tends* → *these downsides tend*."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Ghép câu: từ + cấu trúc",
+   "title_en": "Combine: item + structure",
+   "purpose_vi": "Xử lý cùng lúc từ vựng và ngữ pháp.",
+   "instructions_vi": "Ghép theo đúng cấu trúc và từ được yêu cầu.",
+   "instructions_en": "Combine.",
+   "questions": [
+    {
+     "item": "fuel misunderstandings",
+     "source": "(1) Tourism may cause misunderstandings at first. (2) In the long run, it improves understanding.",
+     "task_vi": "Ghép bằng *While … in the short term, …*.",
+     "must_use": [
+      {
+       "label": "While",
+       "pattern": "^\\s*while\\b"
+      },
+      {
+       "label": "short term",
+       "pattern": "short term"
+      },
+      {
+       "label": "fuel",
+       "pattern": "fuel\\w*"
+      }
+     ],
+     "models": [
+      "While tourism may fuel misunderstandings in the short term, it improves cultural understanding in the long term."
+     ],
+     "explain_vi": "Mở bài kiểu partly agree."
+    },
+    {
+     "item": "an enriching experience",
+     "source": "(1) A guide makes the trip more educational. (2) Tourists can then get used to local customs.",
+     "task_vi": "Ghép bằng *, enabling … to …*.",
+     "must_use": [
+      {
+       "label": ", enabling",
+       "pattern": ",\\s*enabling\\b"
+      },
+      {
+       "label": "enriching",
+       "pattern": "enriching"
+      }
+     ],
+     "models": [
+      "A guide provides a more enriching experience, enabling tourists to grow accustomed to local customs."
+     ],
+     "explain_vi": "*enabling sb to V*."
+    },
+    {
+     "item": "cultural sensitivity",
+     "source": "(1) These problems mainly happen with naive tourists. (2) These tourists are not sensitive to other cultures.",
+     "task_vi": "Ghép bằng *tend to apply to …, who …*.",
+     "must_use": [
+      {
+       "label": "tend to apply to",
+       "pattern": "tend\\w*\\s+to\\s+apply\\s+to"
+      },
+      {
+       "label": "sensitiv",
+       "pattern": "sensitiv\\w*"
+      }
+     ],
+     "models": [
+      "These problems tend to apply to naive tourists who lack cultural sensitivity."
+     ],
+     "explain_vi": "Thu hẹp phạm vi."
+    },
+    {
+     "item": "social etiquette",
+     "source": "(1) Most tourists research local rules of behaviour. (2) Conflicts with locals are therefore less likely.",
+     "task_vi": "Gộp thành 1 câu, dùng *etiquette*.",
+     "must_use": [
+      {
+       "label": "etiquette",
+       "pattern": "etiquette"
+      }
+     ],
+     "models": [
+      "Since most tourists research local etiquette, conflicts with residents are less likely."
+     ],
+     "explain_vi": "*Since* chỉ lý do."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Câu nào tự nhiên hơn?",
+   "title_en": "Which version sounds more natural?",
+   "purpose_vi": "Chính xác quan trọng hơn hoa mỹ.",
+   "instructions_vi": "Chọn câu tốt hơn.",
+   "instructions_en": "Choose the better version.",
+   "questions": [
+    {
+     "item": "fuel misunderstandings",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Stereotypes fuel tension between groups.",
+      "Stereotypes fuel understanding between groups."
+     ],
+     "answer": 0,
+     "explain_vi": "*fuel* + điều tiêu cực."
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Secrecy breeds mistrust.",
+      "Secrecy breeds trust and mistrust."
+     ],
+     "answer": 0,
+     "explain_vi": "Câu 2 mâu thuẫn."
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Some textbooks perpetuate outdated views.",
+      "Some textbooks perpetrate outdated views."
+     ],
+     "answer": 0,
+     "explain_vi": "*perpetrate* = gây (tội)."
+    },
+    {
+     "item": "embrace other cultures",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Tourists who embrace local customs are welcomed.",
+      "Tourists who embrace with local customs are welcomed."
+     ],
+     "answer": 0,
+     "explain_vi": "Không có *with*."
+    },
+    {
+     "item": "social etiquette",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Dining etiquette varies across cultures.",
+      "Dining etiquettes vary across cultures."
+     ],
+     "answer": 0,
+     "explain_vi": "Không đếm được."
+    },
+    {
+     "item": "an enriching experience",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "The exchange was an enriching experience.",
+      "The exchange was an enriched experience."
+     ],
+     "answer": 0,
+     "explain_vi": "*enriching* (gây ra), không phải *enriched*."
+    },
+    {
+     "item": "grow accustomed to",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "She grew accustomed to living alone.",
+      "She grew accustomed to live alone."
+     ],
+     "answer": 0,
+     "explain_vi": "V-ing."
+    },
+    {
+     "item": "cultural sensitivity",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Teachers should be sensitive to pupils' backgrounds.",
+      "Teachers should be sensible to pupils' backgrounds."
+     ],
+     "answer": 0,
+     "explain_vi": "*sensitive to*."
+    },
+    {
+     "item": "cultural awareness",
+     "q": "Chọn câu tự nhiên hơn:",
+     "options": [
+      "Tourism can raise cultural awareness.",
+      "Tourism can rise cultural awareness."
+     ],
+     "answer": 0,
+     "explain_vi": "*raise* (ngoại động từ)."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "judge",
+   "minutes": 4,
+   "title_vi": "Soát lỗi lần hai",
+   "title_en": "Natural or not? (round 2)",
+   "purpose_vi": "Ngữ cảnh mới, lỗi tinh vi hơn.",
+   "instructions_vi": "Quyết định câu có tự nhiên không.",
+   "instructions_en": "Natural or not?",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "fuel misunderstandings",
+     "sentence": "Rising prices fuelled resentment among local residents.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "breed irreconcilable differences",
+     "sentence": "The two parties have irreconcilable differences over taxation.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "perpetuate stereotypes",
+     "sentence": "Algorithms may perpetuate existing biases.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "embrace other cultures",
+     "sentence": "Many older people find it hard to embrace new technology.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "social etiquette",
+     "sentence": "Tipping etiquette differs widely between countries.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "an enriching experience",
+     "sentence": "A local guide can enable tourists to understand sacred rituals.",
+     "natural": true,
+     "explain_vi": "*enable sb to V*: đúng."
+    },
+    {
+     "item": "grow accustomed to",
+     "sentence": "Many Vietnamese students are accustomed to studying late at night.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    },
+    {
+     "item": "cultural sensitivity",
+     "sentence": "Tourists showed little sensitivity towards local traditions.",
+     "natural": true,
+     "explain_vi": "*sensitivity towards* cũng đúng."
+    },
+    {
+     "item": "cultural awareness",
+     "sentence": "Reading foreign literature offers deep cultural insights.",
+     "natural": true,
+     "explain_vi": "Câu chuẩn."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "write",
+   "minutes": 5,
+   "title_vi": "Viết câu chủ đề + triển khai",
+   "title_en": "Topic sentence + development",
+   "purpose_vi": "Bạn tự chọn từ và cấu trúc cho ý của chính mình.",
+   "instructions_vi": "Viết 1 câu chủ đề và 2–3 câu triển khai. Thầy sẽ chấm phần này.",
+   "instructions_en": "Write; your teacher will mark this.",
+   "task_en": "Does international tourism help to protect traditional cultures? Write a topic sentence and 2–3 supporting sentences (70–100 words). Use at least 3 items from set J and 1 structure from Section 2.",
+   "task_vi": "",
+   "word_min": 70,
+   "word_max": 100,
+   "timer_minutes": 6,
+   "target_min": 3,
+   "checklist": [
+    "Dùng ≥ 3 mục của bộ, đúng collocation",
+    "Có ≥ 1 cấu trúc của Phần 2",
+    "Không câu nào chứa quá 2 mục"
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

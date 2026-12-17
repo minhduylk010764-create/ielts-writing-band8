@@ -1,0 +1,305 @@
+{
+ "meta": {
+  "topic_en": "Cumulative review R6",
+  "topic_vi": "Ôn tập tổng hợp",
+  "cycle": "R6",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 1,
+  "day": 1,
+  "title_vi": "Trộn A–H: gọi lại mở",
+  "title_en": "Open recall mix",
+  "theme": "amber",
+  "intro_vi": "Gọi lại mở trên toàn bộ các bộ đã học: không gợi ý, tự chọn từ.",
+  "intro_en": "Cumulative, interleaved review.",
+  "items": [
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "the case for … rests on",
+    "pattern": "case (for|against)[^.]*?rests? on",
+    "vi": "lập luận ủng hộ X dựa trên Y"
+   },
+   {
+    "item": "test … against evidence",
+    "pattern": "test\\w*[^.]*?against[^.]*?evidence",
+    "vi": "kiểm chứng bằng bằng chứng"
+   },
+   {
+    "item": "navigate",
+    "pattern": "navigat\\w*",
+    "vi": "xoay xở, định hướng trong (hệ thống phức tạp)"
+   },
+   {
+    "item": "accountability",
+    "pattern": "accountab\\w*",
+    "vi": "trách nhiệm giải trình"
+   },
+   {
+    "item": "elevate … above",
+    "pattern": "elevat\\w*[^.]*?\\babove\\b",
+    "vi": "đề cao X lên trên Y"
+   },
+   {
+    "item": "spark public outcry",
+    "pattern": "(spark|cause|trigger|provok)\\w*\\s+(\\w+\\s+){0,2}(outcry|uproar)",
+    "vi": "gây làn sóng phẫn nộ"
+   },
+   {
+    "item": "proactive measures",
+    "pattern": "proactive (measures|policies|approach|steps)",
+    "vi": "biện pháp chủ động (phòng ngừa)"
+   },
+   {
+    "item": "insular lifestyles",
+    "pattern": "insular (lifestyles?|communities|lives|life)",
+    "vi": "lối sống khép kín"
+   },
+   {
+    "item": "free up time",
+    "pattern": "free\\w*\\s+up\\b|free\\w*\\s+(\\w+\\s+){0,3}up\\b",
+    "vi": "giải phóng thời gian"
+   },
+   {
+    "item": "attention span",
+    "pattern": "attention spans?",
+    "vi": "khả năng duy trì sự tập trung"
+   },
+   {
+    "item": "supposedly",
+    "pattern": "supposedly",
+    "vi": "được cho là (nhưng chưa chắc)"
+   }
+  ],
+  "review_items": [],
+  "review_session": true
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "rewrite",
+   "minutes": 16,
+   "title_vi": "Gọi lại mở, trộn 8 bộ",
+   "title_en": "Open recall across sets",
+   "purpose_vi": "Không có danh sách từ. Đây là cách sát nhất với lúc viết bài thi.",
+   "instructions_vi": "Đọc ý tiếng Việt, tự chọn khung phù hợp nhất trong mọi bộ đã học rồi viết câu.",
+   "instructions_en": "Choose any item yourself.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "a false choice",
+     "source": "Bắt học sinh chọn giữa nghệ thuật và khoa học là một lựa chọn sai lầm.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "a false choice",
+       "pattern": "false (choice|dichotomy)"
+      }
+     ],
+     "models": [
+      "Forcing students to choose between the arts and the sciences is a false choice."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "the case for … rests on",
+     "source": "Lập luận ủng hộ việc đánh thuế đồ uống có đường dựa trên dữ liệu y tế.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "the case for … rests on",
+       "pattern": "case (for|against)[^.]*?rests? on"
+      }
+     ],
+     "models": [
+      "The case for taxing sugary drinks rests on health data."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "test … against evidence",
+     "source": "Người đọc nên kiểm chứng các tuyên bố về sức khỏe bằng bằng chứng.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "test … against evidence",
+       "pattern": "test\\w*[^.]*?against[^.]*?evidence"
+      }
+     ],
+     "models": [
+      "Readers should test health claims against evidence."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "navigate",
+     "source": "Người lớn tuổi khó xoay xở với các dịch vụ công trực tuyến.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "navigate",
+       "pattern": "navigat\\w*"
+      }
+     ],
+     "models": [
+      "Older people struggle to navigate online public services."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "accountability",
+     "source": "Các công ty công nghệ phải chịu trách nhiệm về thuật toán của mình.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "accountability",
+       "pattern": "accountab\\w*"
+      }
+     ],
+     "models": [
+      "Tech companies must be held accountable for their algorithms."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "elevate … above",
+     "source": "Xã hội đề cao thành tích thi cử lên trên sự sáng tạo.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "elevate … above",
+       "pattern": "elevat\\w*[^.]*?\\babove\\b"
+      }
+     ],
+     "models": [
+      "Society elevates exam results above creativity."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "spark public outcry",
+     "source": "Kế hoạch đóng cửa bệnh viện đã gây làn sóng phẫn nộ.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "spark public outcry",
+       "pattern": "(spark|cause|trigger|provok)\\w*\\s+(\\w+\\s+){0,2}(outcry|uproar)"
+      }
+     ],
+     "models": [
+      "The plan to close the hospital sparked public outcry."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "proactive measures",
+     "source": "Thành phố nên chủ động phòng ngừa thay vì đợi khủng hoảng xảy ra.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "proactive measures",
+       "pattern": "proactive (measures|policies|approach|steps)"
+      }
+     ],
+     "models": [
+      "Cities should take proactive measures rather than wait for a crisis."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "insular lifestyles",
+     "source": "Điện thoại khiến lối sống của người trẻ ngày càng khép kín.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "insular lifestyles",
+       "pattern": "insular (lifestyles?|communities|lives|life)"
+      }
+     ],
+     "models": [
+      "Smartphones promote increasingly insular lifestyles among young people."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "free up time",
+     "source": "Máy rửa bát giúp gia đình có thêm thời gian bên nhau.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "free up time",
+       "pattern": "free\\w*\\s+up\\b|free\\w*\\s+(\\w+\\s+){0,3}up\\b"
+      }
+     ],
+     "models": [
+      "Dishwashers free up time for families to spend together."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "attention span",
+     "source": "Video ngắn làm giảm khả năng tập trung của trẻ.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "attention span",
+       "pattern": "attention spans?"
+      }
+     ],
+     "models": [
+      "Short videos shorten children's attention spans."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "supposedly",
+     "source": "Thời gian được cho là tiết kiệm thường bị dùng cho thêm việc.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "supposedly",
+       "pattern": "supposedly"
+      }
+     ],
+     "models": [
+      "The supposedly saved time is often spent on more work."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "write",
+   "minutes": 12,
+   "title_vi": "Đoạn thân bài trộn từ",
+   "title_en": "Mixed body paragraph",
+   "purpose_vi": "Sản xuất tự do, có bấm giờ.",
+   "instructions_vi": "Viết 150–180 từ trong 12 phút.",
+   "instructions_en": "Write 150–180 words in 12 minutes.",
+   "task_en": "Some people believe that technology has made our lives more complicated. To what extent do you agree or disagree? Write ONE body paragraph.",
+   "word_min": 150,
+   "word_max": 180,
+   "timer_minutes": 12,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục từ ≥ 3 bộ khác nhau",
+    "Không câu nào chứa quá 2 mục",
+    "Có ≥ 2 cấu trúc nâng cao"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

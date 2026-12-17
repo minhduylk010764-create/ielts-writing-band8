@@ -1,0 +1,673 @@
+{
+ "meta": {
+  "topic_en": "Wildlife and human activity set K",
+  "topic_vi": "Động thực vật & tác động của con người",
+  "cycle": "K",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 4,
+  "day": 1,
+  "title_vi": "Nạp có chủ đích",
+  "title_en": "Noticing & first retrieval",
+  "theme": "forest",
+  "intro_vi": "Bộ K: 10 mục từ bài mẫu *Human activity has had a negative impact on plants and animals*. Lưu ý các chỗ sửa: *habit losses* → *habitat loss*, *positive reform* → *recovery*, *installment* → *installation*.",
+  "intro_en": "Set K: 10 items from the wildlife sample.",
+  "items": [
+   {
+    "item": "irreversible",
+    "pattern": "irreversibl\\w*",
+    "vi": "không thể đảo ngược"
+   },
+   {
+    "item": "inflict damage on",
+    "pattern": "inflict\\w*[^.]{0,40}?\\bon\\b",
+    "vi": "gây (thiệt hại) cho"
+   },
+   {
+    "item": "habitat loss",
+    "pattern": "habitat(s)?\\s+(loss|destruction)|loss of habitat",
+    "vi": "mất môi trường sống"
+   },
+   {
+    "item": "environmental degradation",
+    "pattern": "environmental degradation|degrad\\w*",
+    "vi": "suy thoái môi trường"
+   },
+   {
+    "item": "dwindling population",
+    "pattern": "dwindl\\w*",
+    "vi": "số lượng suy giảm dần"
+   },
+   {
+    "item": "forward-thinking policies",
+    "pattern": "forward-thinking",
+    "vi": "chính sách có tầm nhìn"
+   },
+   {
+    "item": "breeding programmes",
+    "pattern": "breeding program\\w*",
+    "vi": "chương trình nhân giống"
+   },
+   {
+    "item": "fragile ecosystems",
+    "pattern": "fragile (ecosystems?|environments?|habitats?)",
+    "vi": "hệ sinh thái mong manh"
+   },
+   {
+    "item": "thrive",
+    "pattern": "\\bthriv\\w*|\\bthrove\\b",
+    "vi": "phát triển mạnh, sinh sôi"
+   },
+   {
+    "item": "go extinct",
+    "pattern": "\\b(go|goes|went|gone|going)\\s+extinct|extinction",
+    "vi": "tuyệt chủng"
+   }
+  ],
+  "review_items": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "pretest",
+   "minutes": 3,
+   "title_vi": "Bạn sẽ viết thế nào?",
+   "title_en": "Try it first",
+   "purpose_vi": "Tự viết trước rồi so với câu band 8 giúp bạn thấy rõ mình đang thiếu từ nào.",
+   "instructions_vi": "Viết nhanh mỗi ý bằng tiếng Anh, không tra từ, rồi bấm xem câu band 8.",
+   "instructions_en": "Write first, then reveal.",
+   "prompts": [
+    {
+     "item": "habitat loss",
+     "vi": "Nạn phá rừng đã khiến nhiều loài động vật mất môi trường sống.",
+     "model": "Deforestation has caused [[habitat loss]] for many animals.",
+     "note_vi": "Bài gốc viết *habit losses* (sai chính tả, sai nghĩa)."
+    },
+    {
+     "item": "inflict damage on",
+     "vi": "Con người đã gây ra thiệt hại nặng nề cho thiên nhiên.",
+     "model": "Humans have [[inflicted]] severe damage [[on]] nature.",
+     "note_vi": "*inflict … on*, không dùng *to*."
+    },
+    {
+     "item": "thrive",
+     "vi": "Các quy định chặt hơn sẽ giúp động thực vật phát triển mạnh.",
+     "model": "Stricter regulations would allow plants and animals to [[thrive]].",
+     "note_vi": "*allow sth to thrive*."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "model_text",
+   "minutes": 5,
+   "title_vi": "Đọc lại bài mẫu (đã nâng cấp)",
+   "title_en": "Notice the items in context",
+   "purpose_vi": "Đoạn văn dựa trên bài mẫu thầy gửi, đã sửa những chỗ chưa tự nhiên. Các mục được tô màu.",
+   "instructions_vi": "Đọc kỹ, chú ý phần tô màu và từ đi kèm, rồi trả lời câu hỏi.",
+   "instructions_en": "Read and notice.",
+   "question_en": "Human activity has had a negative impact on plants and animals around the world. Some people think that this cannot be changed, while others believe actions can be taken to bring about a change. Discuss both views and give your opinion.",
+   "paragraphs": [
+    "Opinions are divided on whether the deleterious impact of human activity on flora and fauna is [[irreversible]]. Supporters of the first view highlight the extensive damage humans have [[inflicted on]] nature. Widespread deforestation has caused severe [[habitat loss]], while industrial pollution further exacerbates [[environmental degradation]]. Excessive hunting, meanwhile, has caused many species to [[go extinct]].",
+    "Nonetheless, there are arguments in favour of a recovery brought about by [[forward-thinking]] policies. In China, the formerly [[dwindling]] population of the giant panda has stabilised thanks to effective [[breeding programmes]]. In the long term, regulations supporting renewable energy and the installation of waste-treatment systems would safeguard [[fragile ecosystems]] and allow wildlife to [[thrive]]."
+   ],
+   "questions": [
+    {
+     "item": "habitat loss",
+     "q": "*habit losses* trong bài gốc là lỗi gì?",
+     "options": [
+      "wrong word: habit (thói quen) instead of habitat",
+      "wrong tense",
+      "wrong preposition"
+     ],
+     "answer": 0,
+     "explain_vi": "*habitat* = môi trường sống."
+    },
+    {
+     "item": "irreversible",
+     "q": "Với thiên nhiên, từ thay cho *positive reform* là…",
+     "options": [
+      "recovery",
+      "reformation",
+      "renovation",
+      "revolution"
+     ],
+     "answer": 0,
+     "explain_vi": "*recovery*."
+    },
+    {
+     "item": "fragile ecosystems",
+     "q": "*installment* trong bài gốc nên sửa thành…",
+     "options": [
+      "installation",
+      "instalment",
+      "installing of",
+      "installance"
+     ],
+     "answer": 0,
+     "explain_vi": "*installation* (việc lắp đặt). *instalment* là trả góp."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "profiles",
+   "minutes": 9,
+   "title_vi": "Thẻ từ: đoán trước, lật sau",
+   "title_en": "Word cards: guess, then reveal",
+   "purpose_vi": "Biết một mục ở mức band 8 nghĩa là biết collocation, khung ngữ pháp, register và bẫy cho người Việt.",
+   "instructions_vi": "Đọc câu ví dụ, đoán nghĩa rồi mới lật thẻ.",
+   "instructions_en": "Read, guess, reveal.",
+   "cards": [
+    {
+     "item": "irreversible",
+     "pos": "adj",
+     "example": "Opinions are divided on whether the damage done to wildlife is [[irreversible]].",
+     "en_def": "impossible to change back to the previous state",
+     "vi": "không thể đảo ngược, không thể khôi phục",
+     "collocations": [
+      "irreversible damage / decline / loss",
+      "largely irreversible",
+      "reverse the decline (v)"
+     ],
+     "pattern": "be + irreversible · irreversible + damage / loss",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *measures for a **positive reform*** (cho thiên nhiên) → *measures to bring about a **recovery***. *reform* dùng cho hệ thống hoặc luật, không dùng cho hệ sinh thái. Từ đối lập với *irreversible* là *reversible*, động từ là *reverse a decline*.",
+     "wrong": "The damage is unreversible.",
+     "right": "The damage is irreversible.",
+     "contrast_vi": "*permanent* là vĩnh viễn. *irreversible* là không thể quay lại như cũ.",
+     "family": "irreversibly (adv)"
+    },
+    {
+     "item": "inflict damage on",
+     "pos": "v frame",
+     "example": "Supporters of the first view highlight the extensive damage human development has [[inflicted on]] nature.",
+     "en_def": "to cause something unpleasant to happen to someone or something",
+     "vi": "gây ra (thiệt hại, tổn thương) cho",
+     "collocations": [
+      "inflict damage / harm / suffering on",
+      "extensive / lasting damage",
+      "self-inflicted (adj)"
+     ],
+     "pattern": "inflict + damage / harm + **on** + N",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Giới từ là **on**, không phải *to*. Chỉ dùng với thứ tiêu cực (*damage, harm, pain*).",
+     "wrong": "Humans inflicted damage to nature.",
+     "right": "Humans have inflicted serious damage on nature.",
+     "contrast_vi": "*cause damage to* trung tính (dùng *to*). *inflict damage on* mạnh hơn và có chủ ý.",
+     "family": ""
+    },
+    {
+     "item": "habitat loss",
+     "pos": "n phrase",
+     "example": "Widespread deforestation has caused [[habitat loss]] for countless animals.",
+     "en_def": "the destruction of the natural home of animals or plants",
+     "vi": "sự mất môi trường sống (của động thực vật)",
+     "collocations": [
+      "habitat loss / destruction",
+      "natural habitats",
+      "protect habitats"
+     ],
+     "pattern": "cause / lead to + habitat loss (không đếm được)",
+     "register": "Học thuật",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Sửa từ bài mẫu: *caused **habit losses*** → *caused **habitat loss***. *habit* là thói quen (lỗi chính tả rất dễ mắc). *habitat loss* thường không đếm được. Cũng trong bài: *Tesmanian* → *Tasmanian tiger*.",
+     "wrong": "Deforestation caused habit losses to animals.",
+     "right": "Deforestation has caused habitat loss for many animals.",
+     "contrast_vi": "*habitat* (môi trường sống) ≠ *habit* (thói quen) ≠ *inhabitant* (cư dân).",
+     "family": ""
+    },
+    {
+     "item": "environmental degradation",
+     "pos": "n phrase",
+     "example": "Pollution from industry further exacerbates [[environmental degradation]].",
+     "en_def": "the gradual deterioration of the natural environment",
+     "vi": "sự suy thoái môi trường",
+     "collocations": [
+      "environmental degradation",
+      "land / soil degradation",
+      "degrade ecosystems (v)"
+     ],
+     "pattern": "exacerbate / accelerate / halt + environmental degradation",
+     "register": "Học thuật",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Đây là cụm cố định trong văn học thuật về môi trường. Đi rất tự nhiên với *exacerbate* (từ bộ Environment mẫu).",
+     "wrong": "Pollution makes environmental degradate.",
+     "right": "Pollution exacerbates environmental degradation.",
+     "contrast_vi": "*pollution* là ô nhiễm (một nguyên nhân). *degradation* là sự suy thoái (kết quả tổng thể).",
+     "family": "degrade (v)"
+    },
+    {
+     "item": "dwindling population",
+     "pos": "adj / v",
+     "example": "In China, the formerly [[dwindling]] population of giant pandas has stabilised.",
+     "en_def": "becoming gradually smaller in number",
+     "vi": "đang suy giảm dần (về số lượng)",
+     "collocations": [
+      "a dwindling population / supply",
+      "dwindling resources",
+      "dwindle to (v)"
+     ],
+     "pattern": "a dwindling + population / supply · N + dwindle (to …)",
+     "register": "Trang trọng",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "*dwindle* là giảm **dần dần** về số lượng. Không dùng cho giá cả tăng giảm thất thường. Phát âm /ˈdwɪndl/.",
+     "wrong": "Prices dwindled suddenly.",
+     "right": "The tiger population has dwindled to a few thousand.",
+     "contrast_vi": "*decline* trung tính. *dwindle* nhấn vào việc teo nhỏ dần. *plummet* là giảm mạnh, đột ngột.",
+     "family": ""
+    },
+    {
+     "item": "forward-thinking policies",
+     "pos": "adj",
+     "example": "Recovery can be brought about by [[forward-thinking]] policies.",
+     "en_def": "planning wisely for the future",
+     "vi": "có tầm nhìn xa, đi trước thời đại",
+     "collocations": [
+      "forward-thinking policies / leaders",
+      "far-sighted",
+      "short-sighted (đối lập)"
+     ],
+     "pattern": "forward-thinking + policies / approach",
+     "register": "Trang trọng",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Có gạch nối. Từ đối lập là *short-sighted*. Bài mẫu viết *a reform brought about by forward-thinking policies* (tốt).",
+     "wrong": "Governments need forward thinking policy.",
+     "right": "Governments need forward-thinking policies.",
+     "contrast_vi": "*proactive* (bộ E) là chủ động phòng ngừa. *forward-thinking* là có tầm nhìn dài hạn.",
+     "family": ""
+    },
+    {
+     "item": "breeding programmes",
+     "pos": "n phrase",
+     "example": "Effective [[breeding programmes]] have helped stabilise the panda population.",
+     "en_def": "organised efforts to help endangered animals reproduce",
+     "vi": "chương trình nhân giống (bảo tồn)",
+     "collocations": [
+      "captive breeding programmes",
+      "conservation efforts",
+      "endangered species"
+     ],
+     "pattern": "effective / captive + breeding programmes",
+     "register": "Học thuật",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "Chính tả: *programme* (Anh) và *program* (Mỹ); chọn một và thống nhất cả bài. Bài mẫu viết *program* nhưng lại dùng *favor* / *favour* lẫn lộn, cần thống nhất.",
+     "wrong": "Breed programs saved pandas.",
+     "right": "Captive breeding programmes have saved pandas.",
+     "contrast_vi": "*conservation efforts* rộng hơn, gồm cả bảo vệ môi trường sống.",
+     "family": ""
+    },
+    {
+     "item": "fragile ecosystems",
+     "pos": "adj + n",
+     "example": "Stricter regulations would safeguard [[fragile ecosystems]] and allow plants and animals to thrive.",
+     "en_def": "natural systems that are easily damaged",
+     "vi": "hệ sinh thái mong manh, dễ tổn thương",
+     "collocations": [
+      "safeguard / protect fragile ecosystems",
+      "a delicate balance",
+      "biodiversity"
+     ],
+     "pattern": "safeguard + fragile ecosystems",
+     "register": "Học thuật",
+     "connotation": "Trung tính.",
+     "pitfall_vi": "*safeguard* (bảo vệ) đi rất tự nhiên với cụm này. Bài mẫu còn có *the mandatory **installment** of waste-treating systems* → *installation*.",
+     "wrong": "Laws protect fragile ecosystem.",
+     "right": "Laws safeguard fragile ecosystems.",
+     "contrast_vi": "*fragile* là dễ vỡ, dễ tổn thương. *vulnerable* là dễ bị tấn công hay bị hại.",
+     "family": ""
+    },
+    {
+     "item": "thrive",
+     "pos": "v",
+     "example": "Comprehensive regulations would allow plants and animals to [[thrive]].",
+     "en_def": "to grow or develop well and successfully",
+     "vi": "phát triển mạnh mẽ, sinh sôi nảy nở",
+     "collocations": [
+      "allow sth to thrive",
+      "thrive in / on",
+      "a thriving community / economy"
+     ],
+     "pattern": "allow + N + to thrive · thrive in + N",
+     "register": "Trung tính đến trang trọng",
+     "connotation": "Tích cực.",
+     "pitfall_vi": "*thrive* là nội động từ, không viết *thrive animals*. Tính từ *thriving* rất hữu ích (*a thriving tourism industry*).",
+     "wrong": "Laws thrive animals.",
+     "right": "Laws allow animals to thrive.",
+     "contrast_vi": "*survive* là sống sót. *thrive* là sống và phát triển tốt.",
+     "family": ""
+    },
+    {
+     "item": "go extinct",
+     "pos": "v phrase",
+     "example": "Excessive hunting has caused many species to [[go extinct]], such as the dodo and the Tasmanian tiger.",
+     "en_def": "to stop existing as a species",
+     "vi": "tuyệt chủng",
+     "collocations": [
+      "go / become extinct",
+      "be driven to extinction",
+      "on the brink of extinction"
+     ],
+     "pattern": "go extinct · be driven to extinction · face extinction",
+     "register": "Trung tính đến học thuật",
+     "connotation": "Tiêu cực.",
+     "pitfall_vi": "Bài mẫu viết *the **permanent** disappearance* (thừa nghĩa, vì tuyệt chủng đã là vĩnh viễn). Có thể viết gọn *the extinction of the dodo*. *on the brink of extinction* là cụm rất mạnh.",
+     "wrong": "The dodo went to extinct.",
+     "right": "The dodo went extinct in the 17th century.",
+     "contrast_vi": "*endangered* là đang có nguy cơ tuyệt chủng. *extinct* là đã tuyệt chủng.",
+     "family": "extinction (n)"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Nối từ với định nghĩa",
+   "title_en": "Match items and definitions",
+   "purpose_vi": "Lần truy xuất đầu tiên: gắn hình thức với nghĩa bằng định nghĩa tiếng Anh.",
+   "instructions_vi": "Chọn định nghĩa phù hợp, rồi bấm Kiểm tra.",
+   "instructions_en": "Match and check.",
+   "left_label": "Item",
+   "right_label": "Definition",
+   "pairs": [
+    {
+     "item": "irreversible",
+     "left": "irreversible",
+     "right": "impossible to change back"
+    },
+    {
+     "item": "inflict damage on",
+     "left": "inflict damage on",
+     "right": "to cause harm to something"
+    },
+    {
+     "item": "habitat loss",
+     "left": "habitat loss",
+     "right": "destruction of animals' natural homes"
+    },
+    {
+     "item": "environmental degradation",
+     "left": "environmental degradation",
+     "right": "the gradual worsening of the natural environment"
+    },
+    {
+     "item": "dwindling population",
+     "left": "dwindling population",
+     "right": "gradually becoming smaller in number"
+    },
+    {
+     "item": "forward-thinking policies",
+     "left": "forward-thinking policies",
+     "right": "planning wisely for the future"
+    },
+    {
+     "item": "breeding programmes",
+     "left": "breeding programmes",
+     "right": "organised efforts to help endangered animals reproduce"
+    },
+    {
+     "item": "fragile ecosystems",
+     "left": "fragile ecosystems",
+     "right": "natural systems that are easily damaged"
+    },
+    {
+     "item": "thrive",
+     "left": "thrive",
+     "right": "to grow or develop well"
+    },
+    {
+     "item": "go extinct",
+     "left": "go extinct",
+     "right": "to stop existing as a species"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chọn collocation đúng",
+   "title_en": "Choose the natural collocation",
+   "purpose_vi": "Lỗi ở band 8 thường nằm ở từ đi kèm, giới từ và dạng từ.",
+   "instructions_vi": "Chọn phương án tự nhiên nhất.",
+   "instructions_en": "Choose the most natural option.",
+   "questions": [
+    {
+     "item": "irreversible",
+     "q": "Scientists warn that some coral loss is already ___.",
+     "options": [
+      "irreversible",
+      "unreversible",
+      "irreversal",
+      "non-reverse"
+     ],
+     "answer": 0,
+     "explain_vi": "**irreversible**."
+    },
+    {
+     "item": "inflict damage on",
+     "q": "Mining has inflicted lasting damage ___ the region's rivers.",
+     "options": [
+      "on",
+      "to",
+      "at",
+      "for"
+     ],
+     "answer": 0,
+     "explain_vi": "**inflict damage on**."
+    },
+    {
+     "item": "habitat loss",
+     "q": "Palm oil plantations are a major cause of ___ loss.",
+     "options": [
+      "habitat",
+      "habit",
+      "inhabit",
+      "habitual"
+     ],
+     "answer": 0,
+     "explain_vi": "**habitat**."
+    },
+    {
+     "item": "environmental degradation",
+     "q": "Unregulated mining accelerates environmental ___.",
+     "options": [
+      "degradation",
+      "degrade",
+      "degrading",
+      "degrades"
+     ],
+     "answer": 0,
+     "explain_vi": "**environmental degradation**."
+    },
+    {
+     "item": "dwindling population",
+     "q": "The number of wild elephants has ___ to fewer than 400,000.",
+     "options": [
+      "dwindled",
+      "dwindling",
+      "dwindle",
+      "dwindles"
+     ],
+     "answer": 0,
+     "explain_vi": "Hiện tại hoàn thành: *has dwindled*."
+    },
+    {
+     "item": "forward-thinking policies",
+     "q": "Copenhagen is known for its ___ urban planning.",
+     "options": [
+      "forward-thinking",
+      "forward-thought",
+      "forwardly thinking",
+      "thinking-forward"
+     ],
+     "answer": 0,
+     "explain_vi": "**forward-thinking**."
+    },
+    {
+     "item": "breeding programmes",
+     "q": "Captive ___ programmes have saved several species from extinction.",
+     "options": [
+      "breeding",
+      "breed",
+      "bred",
+      "breeder"
+     ],
+     "answer": 0,
+     "explain_vi": "**breeding programmes**."
+    },
+    {
+     "item": "fragile ecosystems",
+     "q": "Coral reefs are among the world's most ___ ecosystems.",
+     "options": [
+      "fragile",
+      "fragility",
+      "frail of",
+      "fragilely"
+     ],
+     "answer": 0,
+     "explain_vi": "**fragile ecosystems**."
+    },
+    {
+     "item": "thrive",
+     "q": "Bees ___ in gardens with diverse flowers.",
+     "options": [
+      "thrive",
+      "thrive on of",
+      "thriving of",
+      "thrived to"
+     ],
+     "answer": 0,
+     "explain_vi": "**thrive in**."
+    },
+    {
+     "item": "go extinct",
+     "q": "The Javan rhino is on the brink of ___.",
+     "options": [
+      "extinction",
+      "extinct",
+      "extinguish",
+      "extinctive"
+     ],
+     "answer": 0,
+     "explain_vi": "**on the brink of extinction**."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Điền từ (có gợi ý chữ cái đầu)",
+   "title_en": "Gap-fill with first-letter hints",
+   "purpose_vi": "Tự gõ ra từ giúp nhớ đúng hình thức, nhất là chính tả và giới từ.",
+   "instructions_vi": "Gõ đúng dạng rồi nhấn Enter.",
+   "instructions_en": "Type and press Enter.",
+   "questions": [
+    {
+     "item": "irreversible",
+     "text": "Melting permafrost could cause ___ damage to the climate.",
+     "answers": [
+      "irreversible"
+     ],
+     "hint": "i___________",
+     "explain_vi": "**irreversible damage**."
+    },
+    {
+     "item": "inflict damage on",
+     "text": "Storms ___ severe damage on coastal villages.",
+     "answers": [
+      "inflicted"
+     ],
+     "hint": "i________ (quá khứ)",
+     "explain_vi": "**inflicted damage on**."
+    },
+    {
+     "item": "habitat loss",
+     "text": "Orangutans are endangered mainly because of ___ loss.",
+     "answers": [
+      "habitat"
+     ],
+     "hint": "h______",
+     "explain_vi": "**habitat loss**."
+    },
+    {
+     "item": "environmental degradation",
+     "text": "Overgrazing has led to severe soil ___.",
+     "answers": [
+      "degradation"
+     ],
+     "hint": "d__________",
+     "explain_vi": "**soil degradation**."
+    },
+    {
+     "item": "dwindling population",
+     "text": "Conservationists are trying to protect the ___ population of rhinos.",
+     "answers": [
+      "dwindling"
+     ],
+     "hint": "d________",
+     "explain_vi": "**dwindling population**."
+    },
+    {
+     "item": "forward-thinking policies",
+     "text": "___ leaders invest in renewable energy before a crisis hits.",
+     "answers": [
+      "Forward-thinking"
+     ],
+     "hint": "F______-________",
+     "explain_vi": "**Forward-thinking**."
+    },
+    {
+     "item": "breeding programmes",
+     "text": "Zoos run captive ___ programmes for endangered species.",
+     "answers": [
+      "breeding"
+     ],
+     "hint": "b_______",
+     "explain_vi": "**breeding programmes**."
+    },
+    {
+     "item": "fragile ecosystems",
+     "text": "Tourism must be limited to protect ___ ecosystems.",
+     "answers": [
+      "fragile"
+     ],
+     "hint": "f______",
+     "explain_vi": "**fragile ecosystems**."
+    },
+    {
+     "item": "thrive",
+     "text": "Protected areas allow endangered species to ___.",
+     "answers": [
+      "thrive"
+     ],
+     "hint": "t_____",
+     "explain_vi": "**allow … to thrive**."
+    },
+    {
+     "item": "go extinct",
+     "text": "Without protection, many frogs may go ___.",
+     "answers": [
+      "extinct"
+     ],
+     "hint": "e______",
+     "explain_vi": "**go extinct**."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

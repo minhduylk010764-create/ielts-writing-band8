@@ -126,9 +126,10 @@ def check(fname, d):
                     if re.search(items[it]["pattern"], s["model"], re.I): expo[it] += 1
     if not (28 <= total <= 32): W(fname, f"total minutes = {total:g} (target 28–32)")
     sess = m.get("session")
+    need = 0 if m.get("mock") else (1 if m.get("review_session") else 3)
     for it in core:
-        if retr[it] < 3: E(fname, f"'{it}' retrieved only {retr[it]}× in this session (need ≥3)")
-        if sess and sess >= 2 and prod[it] < 1: W(fname, f"'{it}' has no productive retrieval (gap/rewrite) in session {sess}")
+        if retr[it] < need: E(fname, f"'{it}' retrieved only {retr[it]}× in this session (need ≥{need})")
+        if sess and sess >= 2 and prod[it] < 1 and not m.get("review_session"): W(fname, f"'{it}' has no productive retrieval (gap/rewrite) in session {sess}")
     return {"core": core, "retr": retr, "prod": prod, "expo": expo, "minutes": total, "session": sess, "types": [s.get("type") for s in secs]}
 
 def build(d, out):
@@ -170,7 +171,7 @@ def main():
                 row += f"{r['retr'][it]}/{r['prod'][it]}/{r['expo'][it]}".rjust(12)
                 tot += r["retr"][it] + r["expo"][it]
             print(row + f"   {tot}")
-            if len(reports) >= 3 and tot < 12: W("cycle", f"'{it}' total encounters {tot} < 12")
+            if len(reports) >= 3 and tot < 12 and not reports[0][1].get("review"): W("cycle", f"'{it}' total encounters {tot} < 12")
         print("minutes:".ljust(26) + "".join(f"{r['minutes']:g}".rjust(12) for _, r in reports))
     print()
     for w in warns: print(w)

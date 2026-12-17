@@ -1,5 +1,8 @@
 # Quy trình hằng ngày (cho tác vụ tự động và cho Claude)
 
+> **Cập nhật 17/12/2026:** lịch đã kín tới 3/1/2027 (11 bộ A–K, 7 buổi ôn tổng hợp R1–R7, 2 bài viết thử M1–M2) và tác vụ tự động hằng ngày đã tắt. **Không tạo bộ mới tự động nữa.** Chỉ thêm bài khi thầy gửi danh sách hoặc bài mẫu mới; khi đó xếp vào ngày còn nhẹ (xem cột Phút trong `data/schedule.json`, mục tiêu ≤ 45 phút/ngày) và giữ khoảng cách +0, +1, +3, +7. Trang `review.html` (Ôn lỗi hôm nay) tự gom câu sai, không cần soạn.
+
+
 Mục tiêu: Minh Duy tự luyện từ vựng / khung lập luận Writing Task 2 band 8+ mỗi ngày ~40 phút, deadline 23:30 (giờ Việt Nam), đến ngày thi 07/01/2027. Mỗi file HTML thầy làm hết khoảng 10 phút, nên mỗi ngày cần ~4 file.
 
 ## Nhịp lịch

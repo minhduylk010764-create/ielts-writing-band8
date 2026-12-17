@@ -1,0 +1,474 @@
+{
+ "meta": {
+  "topic_en": "Foreign interference set I",
+  "topic_vi": "Can thiệp vào nước khác (chính trị quốc tế)",
+  "cycle": "I",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "slate",
+  "intro_vi": "Buổi cuối bộ: gọi lại nhanh, dùng ở chủ đề mới, và viết đoạn thân bài có bấm giờ.",
+  "intro_en": "Final session.",
+  "items": [
+   {
+    "item": "refrain from",
+    "pattern": "refrain\\w*\\s+from",
+    "vi": "kiềm chế, tránh (làm gì)"
+   },
+   {
+    "item": "interfere in … affairs",
+    "pattern": "interfer\\w*\\s+(in|with)\\b|interference in",
+    "vi": "can thiệp vào công việc nội bộ"
+   },
+   {
+    "item": "take advantage of",
+    "pattern": "\\b(take|takes|took|taking|taken)\\s+advantage\\s+of",
+    "vi": "lợi dụng / tận dụng"
+   },
+   {
+    "item": "in the name of",
+    "pattern": "in the name of",
+    "vi": "nhân danh, lấy cớ là"
+   },
+   {
+    "item": "call into question",
+    "pattern": "call\\w*\\s+(\\w+\\s+){0,4}into question|called into question",
+    "vi": "đặt dấu hỏi, làm dấy lên nghi ngờ"
+   },
+   {
+    "item": "deleterious impact",
+    "pattern": "deleterious",
+    "vi": "tác động có hại"
+   },
+   {
+    "item": "under the guise of",
+    "pattern": "under the guise of",
+    "vi": "đội lốt, núp bóng"
+   },
+   {
+    "item": "go unchecked",
+    "pattern": "\\b(go|goes|went|gone|going)\\s+unchecked|unchecked",
+    "vi": "không bị kiểm soát, ngăn chặn"
+   },
+   {
+    "item": "be subjected to",
+    "pattern": "subject\\w*\\s+to",
+    "vi": "phải chịu, bị (đối xử…)"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "test … against evidence",
+    "pattern": "test\\w*[^.]*?against[^.]*?evidence",
+    "vi": "kiểm chứng bằng bằng chứng"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại tốc độ",
+   "title_en": "Speed retrieval",
+   "purpose_vi": "Gọi lại nhanh là dấu hiệu từ đã đi vào trí nhớ dài hạn.",
+   "instructions_vi": "Điền một mục, không gợi ý, làm thật nhanh.",
+   "instructions_en": "Fast, no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "refrain from",
+     "text": "Parents should ___ from comparing their children with others.",
+     "answers": [
+      "refrain"
+     ],
+     "hint": "",
+     "explain_vi": "**refrain from**."
+    },
+    {
+     "item": "interfere in … affairs",
+     "text": "Wealthy donors should not ___ in how universities are run.",
+     "answers": [
+      "interfere"
+     ],
+     "hint": "",
+     "explain_vi": "**interfere in**."
+    },
+    {
+     "item": "take advantage of",
+     "text": "Smugglers take ___ of weak border controls.",
+     "answers": [
+      "advantage"
+     ],
+     "hint": "",
+     "explain_vi": "**take advantage of**."
+    },
+    {
+     "item": "in the name of",
+     "text": "Workers' rights are often eroded in the ___ of efficiency.",
+     "answers": [
+      "name"
+     ],
+     "hint": "",
+     "explain_vi": "**in the name of**."
+    },
+    {
+     "item": "call into question",
+     "text": "Rising costs have called the value of a degree ___ question.",
+     "answers": [
+      "into"
+     ],
+     "hint": "",
+     "explain_vi": "**into question**."
+    },
+    {
+     "item": "deleterious impact",
+     "text": "Prolonged conflict has a ___ effect on children's education.",
+     "answers": [
+      "deleterious"
+     ],
+     "hint": "",
+     "explain_vi": "**deleterious**."
+    },
+    {
+     "item": "under the guise of",
+     "text": "Propaganda is often spread under the ___ of independent news.",
+     "answers": [
+      "guise"
+     ],
+     "hint": "",
+     "explain_vi": "**under the guise of**."
+    },
+    {
+     "item": "go unchecked",
+     "text": "If left ___, misinformation can destabilise democracies.",
+     "answers": [
+      "unchecked"
+     ],
+     "hint": "",
+     "explain_vi": "**if left unchecked**."
+    },
+    {
+     "item": "be subjected to",
+     "text": "No child should be ___ to violence at school.",
+     "answers": [
+      "subjected"
+     ],
+     "hint": "",
+     "explain_vi": "**subjected to**."
+    },
+    {
+     "item": "a false choice",
+     "text": "Treating sovereignty and human rights as opposites presents a ___ choice.",
+     "answers": [
+      "false"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A."
+    },
+    {
+     "item": "test … against evidence",
+     "text": "Intelligence reports must be tested ___ evidence before any invasion.",
+     "answers": [
+      "against"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn B."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn từ cho ý lập luận",
+   "title_en": "Match ideas to items",
+   "purpose_vi": "Đi từ **ý** đến **từ**, đúng chiều bạn làm khi viết bài.",
+   "instructions_vi": "Chọn mục phù hợp nhất cho mỗi ý.",
+   "instructions_en": "Match each idea to an item.",
+   "left_label": "Idea",
+   "right_label": "Best item",
+   "pairs": [
+    {
+     "item": "refrain from",
+     "left": "Hold yourself back and don't do it.",
+     "right": "refrain from"
+    },
+    {
+     "item": "interfere in … affairs",
+     "left": "One country getting involved in another's internal matters.",
+     "right": "interfere in … affairs"
+    },
+    {
+     "item": "take advantage of",
+     "left": "Strong countries unfairly using weaker ones.",
+     "right": "take advantage of"
+    },
+    {
+     "item": "in the name of",
+     "left": "Claiming to do it for progress, but it's really an excuse.",
+     "right": "in the name of"
+    },
+    {
+     "item": "call into question",
+     "left": "This makes people doubt whether it was right.",
+     "right": "call into question"
+    },
+    {
+     "item": "deleterious impact",
+     "left": "It causes serious harm over time.",
+     "right": "deleterious impact"
+    },
+    {
+     "item": "under the guise of",
+     "left": "Pretending to be a legal business to hide crime.",
+     "right": "under the guise of"
+    },
+    {
+     "item": "go unchecked",
+     "left": "Nobody stops it, so it keeps growing.",
+     "right": "go unchecked"
+    },
+    {
+     "item": "be subjected to",
+     "left": "People are forced to suffer cruel treatment.",
+     "right": "be subjected to"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer check",
+   "purpose_vi": "Dùng từ ở chủ đề mới để từ trở nên linh hoạt.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "refrain from",
+     "q": "[Media] Newspapers should ___ from publishing unverified rumours.",
+     "options": [
+      "refrain",
+      "subject",
+      "interfere",
+      "call"
+     ],
+     "answer": 0,
+     "explain_vi": "**refrain from**."
+    },
+    {
+     "item": "interfere in … affairs",
+     "q": "[Family] Grandparents sometimes ___ in how their grandchildren are raised.",
+     "options": [
+      "interfere",
+      "intervene with",
+      "refrain",
+      "subject"
+     ],
+     "answer": 0,
+     "explain_vi": "**interfere in**."
+    },
+    {
+     "item": "take advantage of",
+     "q": "[Work] Some employers ___ young interns by not paying them.",
+     "options": [
+      "take advantage of",
+      "take advantage on",
+      "refrain from",
+      "call into"
+     ],
+     "answer": 0,
+     "explain_vi": "**take advantage of**."
+    },
+    {
+     "item": "in the name of",
+     "q": "[Technology] Constant surveillance is justified ___ public safety.",
+     "options": [
+      "in the name of",
+      "on the name of",
+      "under the name to",
+      "for name of"
+     ],
+     "answer": 0,
+     "explain_vi": "**in the name of**."
+    },
+    {
+     "item": "call into question",
+     "q": "[Science] Flawed data ___ the study's conclusions.",
+     "options": [
+      "calls into question",
+      "calls to question",
+      "calls question in",
+      "calls off question"
+     ],
+     "answer": 0,
+     "explain_vi": "**call into question**."
+    },
+    {
+     "item": "deleterious impact",
+     "q": "[Health] Ultra-processed food may have a ___ effect on gut health.",
+     "options": [
+      "deleterious",
+      "unchecked",
+      "guise",
+      "subjected"
+     ],
+     "answer": 0,
+     "explain_vi": "**deleterious effect**."
+    },
+    {
+     "item": "under the guise of",
+     "q": "[Media] Adverts are sometimes published ___ news articles.",
+     "options": [
+      "under the guise of",
+      "in the guise to",
+      "under guise",
+      "on the guise of"
+     ],
+     "answer": 0,
+     "explain_vi": "**under the guise of**."
+    },
+    {
+     "item": "go unchecked",
+     "q": "[Technology] If AI development goes ___, the risks could be severe.",
+     "options": [
+      "unchecked",
+      "under the guise",
+      "subjected",
+      "refrained"
+     ],
+     "answer": 0,
+     "explain_vi": "**go unchecked**."
+    },
+    {
+     "item": "be subjected to",
+     "q": "[Work] Factory workers were ___ dangerous conditions.",
+     "options": [
+      "subjected to",
+      "subject of",
+      "subjected with",
+      "refrained from"
+     ],
+     "answer": 0,
+     "explain_vi": "**subjected to**."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 5,
+   "title_vi": "Viết lại ở chủ đề mới",
+   "title_en": "Transfer rewrite",
+   "purpose_vi": "Tự sản xuất ở ngữ cảnh mới.",
+   "instructions_vi": "Viết lại bằng mục được yêu cầu.",
+   "instructions_en": "Rewrite with the required item.",
+   "questions": [
+    {
+     "item": "interfere in … affairs",
+     "source": "[Family] Parents should not get too involved in their adult children's decisions.",
+     "task_vi": "Chủ đề Gia đình: dùng *interfere in*.",
+     "must_use": [
+      {
+       "label": "interfere in",
+       "pattern": "interfer\\w*\\s+in\\b"
+      }
+     ],
+     "models": [
+      "Parents should not interfere in their adult children's decisions."
+     ],
+     "explain_vi": "*interfere in* dùng được cho cả chuyện gia đình."
+    },
+    {
+     "item": "take advantage of",
+     "source": "[Tourism] Some hotels charge tourists far too much because they don't know local prices.",
+     "task_vi": "Chủ đề Du lịch: dùng *take advantage of*.",
+     "must_use": [
+      {
+       "label": "take advantage of",
+       "pattern": "\\b(take|takes|took|taking|taken)\\s+advantage\\s+of"
+      }
+     ],
+     "models": [
+      "Some hotels take advantage of tourists' unfamiliarity with local prices."
+     ],
+     "explain_vi": "*unfamiliarity with* = không quen với."
+    },
+    {
+     "item": "deleterious impact",
+     "source": "[Health] Not sleeping enough seriously damages teenagers' mental health.",
+     "task_vi": "Chủ đề Y tế: dùng *deleterious*.",
+     "must_use": [
+      {
+       "label": "deleterious",
+       "pattern": "deleterious"
+      }
+     ],
+     "models": [
+      "Sleep deprivation has a deleterious impact on teenagers' mental health."
+     ],
+     "explain_vi": "*sleep deprivation*."
+    },
+    {
+     "item": "refrain from",
+     "source": "[Work] Managers should not send emails to staff late at night.",
+     "task_vi": "Chủ đề Công việc: dùng *refrain from*.",
+     "must_use": [
+      {
+       "label": "refrain from",
+       "pattern": "refrain\\w*\\s+from"
+      }
+     ],
+     "models": [
+      "Managers should refrain from emailing staff late at night."
+     ],
+     "explain_vi": "*email* dùng được như động từ."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối bộ: dùng từ đúng, nhanh và tự nhiên. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer and write.",
+   "task_en": "Some people believe that international organisations, rather than individual countries, should deal with global problems such as crime and human rights abuses. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words).",
+   "task_vi": "Dùng ít nhất 5 mục của bộ **một cách tự nhiên** và ít nhất 2 cấu trúc đã học.",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục, đúng collocation",
+    "Không câu nào chứa quá 2 mục",
+    "Có ≥ 2 cấu trúc đã học",
+    "Có 1 ý chính, giải thích và ví dụ"
+   ],
+   "model": "Admittedly, when a single powerful country acts alone, its motives are often [[called into question]]. History offers numerous examples of states that claimed to act [[in the name of]] freedom or security while [[taking advantage of]] weaker nations to secure resources or strategic influence, with a [[deleterious impact]] on local populations. For this reason, most countries should [[refrain from]] [[interfering in]] the internal affairs of others on their own initiative. However, certain problems cannot be ignored. Where civilians are [[subjected to]] systematic abuse, or where criminal networks operate [[under the guise of]] legitimate businesses, a coordinated international response is essential. Organisations such as the United Nations and Interpol can share intelligence, impose sanctions and, when necessary, authorise intervention, all with far greater legitimacy than any single government. Without such collective action, cross-border crimes like human trafficking would [[go unchecked]], eventually threatening the security of every nation. Global problems, in short, demand global rather than unilateral solutions.",
+   "model_note_vi": "Bài mẫu dùng đủ 9 mục, không câu nào có quá 2 mục. Lập luận: nhượng bộ (can thiệp đơn phương đáng nghi ngờ) → nguyên tắc → ngoại lệ → giải pháp đa phương → hệ quả nếu không làm → kết luận."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

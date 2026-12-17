@@ -1,0 +1,362 @@
+{
+ "meta": {
+  "topic_en": "Cumulative review R1",
+  "topic_vi": "Ôn tập tổng hợp",
+  "cycle": "R1",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 1,
+  "day": 1,
+  "title_vi": "Ôn tổng hợp A + B (Minimalism)",
+  "title_en": "Cumulative review",
+  "theme": "plum",
+  "intro_vi": "Ôn tổng hợp các bộ A, B: trộn lẫn, không gợi ý, gọi lại mở.",
+  "intro_en": "Cumulative, interleaved review.",
+  "items": [
+   {
+    "item": "devote … at the expense of",
+    "pattern": "devot\\w*[^.]*?at the expense of",
+    "vi": "dồn nguồn lực cho A, hy sinh B"
+   },
+   {
+    "item": "the case for … rests on",
+    "pattern": "case (for|against)[^.]*?rests? on",
+    "vi": "lập luận ủng hộ X dựa trên Y"
+   },
+   {
+    "item": "a sensible response to the demands of",
+    "pattern": "sensible response to the demands of",
+    "vi": "cách ứng phó hợp lý trước áp lực của…"
+   },
+   {
+    "item": "sideline",
+    "pattern": "sidelin\\w*",
+    "vi": "gạt ra bên lề, xem nhẹ"
+   },
+   {
+    "item": "a false choice",
+    "pattern": "false (choice|dichotomy)",
+    "vi": "lựa chọn giả (thực ra có thể có cả hai)"
+   },
+   {
+    "item": "reshape",
+    "pattern": "reshap\\w*",
+    "vi": "định hình lại"
+   },
+   {
+    "item": "drive",
+    "pattern": "\\bdriv(e|es|ing|en)\\b|\\bdrove\\b",
+    "vi": "thúc đẩy, là động lực chính"
+   },
+   {
+    "item": "face a shrinking pool of",
+    "pattern": "shrinking pool of",
+    "vi": "nguồn [lựa chọn] ngày càng thu hẹp"
+   },
+   {
+    "item": "play out / unfold in practice",
+    "pattern": "(unfold\\w*|play\\w*\\s+out|work\\w*)\\b[^.]{0,40}?\\bin practice",
+    "vi": "diễn ra trên thực tế (chứ không chỉ trên lý thuyết)"
+   },
+   {
+    "item": "prove its lasting value",
+    "pattern": "prov\\w*\\s+(its|their)\\s+lasting value",
+    "vi": "chứng tỏ giá trị bền vững"
+   },
+   {
+    "item": "navigate",
+    "pattern": "navigat\\w*",
+    "vi": "xoay xở, định hướng trong (hệ thống phức tạp)"
+   },
+   {
+    "item": "weigh conflicting …",
+    "pattern": "weigh\\w*[^.]*?conflicting",
+    "vi": "cân nhắc những [ưu tiên / nguồn tin] mâu thuẫn"
+   },
+   {
+    "item": "test … against evidence",
+    "pattern": "test\\w*[^.]*?against[^.]*?evidence",
+    "vi": "kiểm chứng bằng bằng chứng"
+   },
+   {
+    "item": "exercise sound judgment",
+    "pattern": "exercis\\w*\\s+(sound|good)\\s+judge?ment",
+    "vi": "đưa ra phán đoán sáng suốt"
+   },
+   {
+    "item": "no less … than",
+    "pattern": "no less \\w+ than",
+    "vi": "không hề kém … hơn"
+   }
+  ],
+  "review_items": [],
+  "review_session": true
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 9,
+   "title_vi": "Gọi lại không gợi ý, trộn nhiều bộ",
+   "title_en": "Interleaved recall",
+   "purpose_vi": "Hơn 1–2 tuần sau buổi học đầu, đây là lần ôn quan trọng nhất để từ không bị quên trước ngày thi.",
+   "instructions_vi": "Điền phần còn thiếu. Đáp án có thể thuộc bất kỳ bộ nào trong A, B.",
+   "instructions_en": "Fill in; any set.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "text": "Many airlines devote resources to luxury cabins ___ economy passengers.",
+     "answers": [
+      "at the expense of"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn A."
+    },
+    {
+     "item": "the case for … rests on",
+     "text": "The case for a meat tax ___ on its environmental benefits.",
+     "answers": [
+      "rests"
+     ],
+     "hint": "",
+     "explain_vi": "*The case for … rests on*."
+    },
+    {
+     "item": "a sensible response to the demands of",
+     "text": "Online learning was a sensible ___ to the demands of the lockdown.",
+     "answers": [
+      "response"
+     ],
+     "hint": "",
+     "explain_vi": "*a sensible response to*."
+    },
+    {
+     "item": "sideline",
+     "text": "Rural voices are often ___ in national debates.",
+     "answers": [
+      "sidelined"
+     ],
+     "hint": "",
+     "explain_vi": "*be sidelined*."
+    },
+    {
+     "item": "a false choice",
+     "text": "Pitting freedom against safety is a ___ choice.",
+     "answers": [
+      "false"
+     ],
+     "hint": "",
+     "explain_vi": "*a false choice*."
+    },
+    {
+     "item": "reshape",
+     "text": "AI is set to ___ the translation industry.",
+     "answers": [
+      "reshape"
+     ],
+     "hint": "",
+     "explain_vi": "*reshape an industry*."
+    },
+    {
+     "item": "drive",
+     "text": "Foreign tourists ___ demand for local crafts.",
+     "answers": [
+      "drive"
+     ],
+     "hint": "",
+     "explain_vi": "*drive demand*."
+    },
+    {
+     "item": "face a shrinking pool of",
+     "text": "Factories in remote areas face a shrinking ___ of skilled workers.",
+     "answers": [
+      "pool"
+     ],
+     "hint": "",
+     "explain_vi": "*a shrinking pool of*."
+    },
+    {
+     "item": "play out / unfold in practice",
+     "text": "Rent caps often play ___ very differently in practice.",
+     "answers": [
+      "out"
+     ],
+     "hint": "",
+     "explain_vi": "*play out in practice*."
+    },
+    {
+     "item": "prove its lasting value",
+     "text": "Handwritten notes continue to prove their ___ value.",
+     "answers": [
+      "lasting"
+     ],
+     "hint": "",
+     "explain_vi": "*lasting value*."
+    },
+    {
+     "item": "navigate",
+     "text": "Newcomers struggle to ___ the visa system.",
+     "answers": [
+      "navigate"
+     ],
+     "hint": "",
+     "explain_vi": "*navigate a system*."
+    },
+    {
+     "item": "weigh conflicting …",
+     "text": "Planners must ___ conflicting demands for land.",
+     "answers": [
+      "weigh"
+     ],
+     "hint": "",
+     "explain_vi": "*weigh conflicting*."
+    },
+    {
+     "item": "test … against evidence",
+     "text": "Bold claims should be tested ___ evidence.",
+     "answers": [
+      "against"
+     ],
+     "hint": "",
+     "explain_vi": "*test … against evidence*."
+    },
+    {
+     "item": "exercise sound judgment",
+     "text": "Teenagers must learn to ___ sound judgment online.",
+     "answers": [
+      "exercise"
+     ],
+     "hint": "",
+     "explain_vi": "*exercise sound judgment*."
+    },
+    {
+     "item": "no less … than",
+     "text": "Rest is no less important ___ hard work.",
+     "answers": [
+      "than"
+     ],
+     "hint": "",
+     "explain_vi": "*no less … than*."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "rewrite",
+   "minutes": 7,
+   "title_vi": "Gọi lại mở: từ ý đến từ",
+   "title_en": "Open recall: idea → item",
+   "purpose_vi": "Lúc viết bài thật, không ai đưa bạn danh sách từ. Ở đây bạn phải tự nhớ ra khung phù hợp.",
+   "instructions_vi": "Đọc ý tiếng Việt, tự viết một câu Task 2 dùng khung bạn thấy hợp nhất, rồi bấm Kiểm tra.",
+   "instructions_en": "Write a Task 2 sentence; choose the item yourself.",
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "source": "Nhiều trường dồn thời gian cho luyện thi mà bỏ bê thể thao.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "devote … at the expense of",
+       "pattern": "devot\\w*[^.]*?at the expense of"
+      }
+     ],
+     "models": [
+      "Many schools devote most of their time to exam practice at the expense of sport."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "a false choice",
+     "source": "Bắt người dân chọn giữa việc làm và môi trường là một sự lựa chọn sai lầm.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "a false choice",
+       "pattern": "false (choice|dichotomy)"
+      }
+     ],
+     "models": [
+      "Forcing people to choose between jobs and the environment is a false choice."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "weigh conflicting …",
+     "source": "Chính phủ phải cân nhắc những lợi ích mâu thuẫn của người dân và doanh nghiệp.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "weigh conflicting …",
+       "pattern": "weigh\\w*[^.]*?conflicting"
+      }
+     ],
+     "models": [
+      "Governments must weigh the conflicting interests of residents and businesses."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "play out / unfold in practice",
+     "source": "Chính sách này nghe hay trên lý thuyết nhưng thực tế diễn ra rất khác.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "play out / unfold in practice",
+       "pattern": "(unfold\\w*|play\\w*\\s+out|work\\w*)\\b[^.]{0,40}?\\bin practice"
+      }
+     ],
+     "models": [
+      "The policy sounds good in theory but plays out very differently in practice."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "no less … than",
+     "source": "Kỹ năng mềm quan trọng không kém điểm số.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "no less … than",
+       "pattern": "no less \\w+ than"
+      }
+     ],
+     "models": [
+      "Soft skills are no less important than grades."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "write",
+   "minutes": 9,
+   "title_vi": "Viết đoạn ngắn, trộn từ nhiều bộ",
+   "title_en": "Mixed paragraph",
+   "purpose_vi": "Sản xuất tự do với từ của nhiều bộ cùng lúc.",
+   "instructions_vi": "Viết 120–150 từ. Các chip sẽ sáng lên khi bạn dùng đúng mục.",
+   "instructions_en": "Write 120–150 words.",
+   "task_en": "Some people think that governments should spend money on public services rather than on the arts. To what extent do you agree? Write ONE short paragraph using at least 4 items from sets A and B.",
+   "word_min": 120,
+   "word_max": 150,
+   "timer_minutes": 10,
+   "target_min": 4,
+   "checklist": [
+    "Dùng ≥ 4 mục từ ít nhất 2 bộ khác nhau",
+    "Không câu nào chứa quá 2 mục",
+    "Đúng collocation và giới từ"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

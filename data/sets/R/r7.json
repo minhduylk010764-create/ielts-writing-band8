@@ -1,0 +1,305 @@
+{
+ "meta": {
+  "topic_en": "Cumulative review R7",
+  "topic_vi": "Ôn tập tổng hợp",
+  "cycle": "R7",
+  "total_cycles": 2,
+  "session": 1,
+  "total_sessions": 1,
+  "day": 1,
+  "title_vi": "Tổng ôn cuối: gọi lại mở A–K",
+  "title_en": "Open recall mix",
+  "theme": "amber",
+  "intro_vi": "Gọi lại mở trên toàn bộ các bộ đã học: không gợi ý, tự chọn từ.",
+  "intro_en": "Cumulative, interleaved review.",
+  "items": [
+   {
+    "item": "devote … at the expense of",
+    "pattern": "devot\\w*[^.]*?at the expense of",
+    "vi": "dồn nguồn lực cho A, hy sinh B"
+   },
+   {
+    "item": "exercise sound judgment",
+    "pattern": "exercis\\w*\\s+(sound|good)\\s+judge?ment",
+    "vi": "đưa ra phán đoán sáng suốt"
+   },
+   {
+    "item": "let alone",
+    "pattern": "let alone",
+    "vi": "huống chi là…"
+   },
+   {
+    "item": "strengthen rather than undermine",
+    "pattern": "strengthen\\w*\\s+rather than undermin\\w*",
+    "vi": "củng cố thay vì làm suy yếu"
+   },
+   {
+    "item": "deter … from",
+    "pattern": "deter\\w*[^.]*?\\bfrom\\b",
+    "vi": "răn đe, ngăn ai làm gì"
+   },
+   {
+    "item": "below the poverty line",
+    "pattern": "below the poverty line",
+    "vi": "dưới mức nghèo"
+   },
+   {
+    "item": "prove difficult to",
+    "pattern": "prov\\w*\\s+(\\w+\\s+)?(difficult|hard|challenging)(\\s+(for\\s+\\w+\\s+)?to)?",
+    "vi": "hóa ra khó (làm gì)"
+   },
+   {
+    "item": "call into question",
+    "pattern": "call\\w*\\s+(\\w+\\s+){0,4}into question|called into question",
+    "vi": "đặt dấu hỏi, làm dấy lên nghi ngờ"
+   },
+   {
+    "item": "take advantage of",
+    "pattern": "\\b(take|takes|took|taking|taken)\\s+advantage\\s+of",
+    "vi": "lợi dụng / tận dụng"
+   },
+   {
+    "item": "embrace other cultures",
+    "pattern": "embrac\\w*\\s+(\\w+\\s+){0,2}(cultures?|diversity|customs)",
+    "vi": "đón nhận văn hóa khác"
+   },
+   {
+    "item": "irreversible",
+    "pattern": "irreversibl\\w*",
+    "vi": "không thể đảo ngược"
+   },
+   {
+    "item": "thrive",
+    "pattern": "\\bthriv\\w*|\\bthrove\\b",
+    "vi": "phát triển mạnh, sinh sôi"
+   }
+  ],
+  "review_items": [],
+  "review_session": true
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "rewrite",
+   "minutes": 16,
+   "title_vi": "Gọi lại mở, trộn 8 bộ",
+   "title_en": "Open recall across sets",
+   "purpose_vi": "Không có danh sách từ. Đây là cách sát nhất với lúc viết bài thi.",
+   "instructions_vi": "Đọc ý tiếng Việt, tự chọn khung phù hợp nhất trong mọi bộ đã học rồi viết câu.",
+   "instructions_en": "Choose any item yourself.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "devote … at the expense of",
+     "source": "Nhiều chính phủ dồn tiền cho quốc phòng mà bỏ bê giáo dục.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "devote … at the expense of",
+       "pattern": "devot\\w*[^.]*?at the expense of"
+      }
+     ],
+     "models": [
+      "Many governments devote vast sums to defence at the expense of education."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "exercise sound judgment",
+     "source": "Người dùng mạng cần phán đoán sáng suốt trước khi chia sẻ tin tức.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "exercise sound judgment",
+       "pattern": "exercis\\w*\\s+(sound|good)\\s+judge?ment"
+      }
+     ],
+     "models": [
+      "Internet users need to exercise sound judgment before sharing news."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "let alone",
+     "source": "Nhiều người lao động không đủ tiền thuê nhà, nói gì đến tiết kiệm.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "let alone",
+       "pattern": "let alone"
+      }
+     ],
+     "models": [
+      "Many workers cannot afford rent, let alone save money."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "strengthen rather than undermine",
+     "source": "Công nghệ nên củng cố chứ không làm suy yếu giáo dục.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "strengthen rather than undermine",
+       "pattern": "strengthen\\w*\\s+rather than undermin\\w*"
+      }
+     ],
+     "models": [
+      "Technology should strengthen rather than undermine education."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "deter … from",
+     "source": "Án phạt nặng có thể khiến người trẻ không dám phạm tội.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "deter … from",
+       "pattern": "deter\\w*[^.]*?\\bfrom\\b"
+      }
+     ],
+     "models": [
+      "Harsh sentences may deter young people from committing crimes."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "below the poverty line",
+     "source": "Một phần năm trẻ em vẫn sống dưới mức nghèo.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "below the poverty line",
+       "pattern": "below the poverty line"
+      }
+     ],
+     "models": [
+      "A fifth of children still live below the poverty line."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "prove difficult to",
+     "source": "Lệnh cấm điện thoại trong trường hóa ra khó thực thi.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "prove difficult to",
+       "pattern": "prov\\w*\\s+(\\w+\\s+)?(difficult|hard|challenging)(\\s+(for\\s+\\w+\\s+)?to)?"
+      }
+     ],
+     "models": [
+      "The school phone ban proved difficult to enforce."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "call into question",
+     "source": "Bằng chứng mới khiến lời giải thích chính thức bị nghi ngờ.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "call into question",
+       "pattern": "call\\w*\\s+(\\w+\\s+){0,4}into question|called into question"
+      }
+     ],
+     "models": [
+      "New evidence has called the official explanation into question."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "take advantage of",
+     "source": "Một số nước giàu lợi dụng các nước nghèo để lấy tài nguyên giá rẻ.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "take advantage of",
+       "pattern": "\\b(take|takes|took|taking|taken)\\s+advantage\\s+of"
+      }
+     ],
+     "models": [
+      "Some rich countries take advantage of poorer ones to obtain cheap resources."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "embrace other cultures",
+     "source": "Du lịch giúp người trẻ cởi mở đón nhận văn hóa khác.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "embrace other cultures",
+       "pattern": "embrac\\w*\\s+(\\w+\\s+){0,2}(cultures?|diversity|customs)"
+      }
+     ],
+     "models": [
+      "Travel helps young people embrace other cultures."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "irreversible",
+     "source": "Một số thiệt hại đối với rạn san hô là không thể đảo ngược.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "irreversible",
+       "pattern": "irreversibl\\w*"
+      }
+     ],
+     "models": [
+      "Some damage to coral reefs is irreversible."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    },
+    {
+     "item": "thrive",
+     "source": "Khi được bảo vệ, các loài hoang dã có thể sinh sôi trở lại.",
+     "task_vi": "Tự chọn khung hoặc từ phù hợp nhất trong các bộ đã học. Tên khung chỉ hiện ra sau khi bạn bấm Kiểm tra.",
+     "must_use": [
+      {
+       "label": "thrive",
+       "pattern": "\\bthriv\\w*|\\bthrove\\b"
+      }
+     ],
+     "models": [
+      "When protected, wildlife can thrive again."
+     ],
+     "explain_vi": "So với khung mục tiêu. Nếu bạn dùng một từ khác cũng đúng thì vẫn tính là Đạt."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "write",
+   "minutes": 12,
+   "title_vi": "Đoạn thân bài trộn từ",
+   "title_en": "Mixed body paragraph",
+   "purpose_vi": "Sản xuất tự do, có bấm giờ.",
+   "instructions_vi": "Viết 150–180 từ trong 12 phút.",
+   "instructions_en": "Write 150–180 words in 12 minutes.",
+   "task_en": "Some people think that governments should focus on solving problems in their own country rather than helping other nations. To what extent do you agree or disagree? Write ONE body paragraph.",
+   "word_min": 150,
+   "word_max": 180,
+   "timer_minutes": 12,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục từ ≥ 3 bộ khác nhau",
+    "Không câu nào chứa quá 2 mục",
+    "Có ≥ 2 cấu trúc nâng cao"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}

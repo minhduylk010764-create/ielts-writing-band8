@@ -1,0 +1,506 @@
+{
+ "meta": {
+  "topic_en": "Wildlife and human activity set K",
+  "topic_vi": "Động thực vật & tác động của con người",
+  "cycle": "K",
+  "total_cycles": 2,
+  "session": 4,
+  "total_sessions": 4,
+  "day": 8,
+  "title_vi": "Tự động hóa và chuyển giao",
+  "title_en": "Automaticity & transfer",
+  "theme": "forest",
+  "intro_vi": "Buổi cuối bộ: gọi lại nhanh, dùng ở chủ đề mới, và viết đoạn thân bài có bấm giờ.",
+  "intro_en": "Final session.",
+  "items": [
+   {
+    "item": "irreversible",
+    "pattern": "irreversibl\\w*",
+    "vi": "không thể đảo ngược"
+   },
+   {
+    "item": "inflict damage on",
+    "pattern": "inflict\\w*[^.]{0,40}?\\bon\\b",
+    "vi": "gây (thiệt hại) cho"
+   },
+   {
+    "item": "habitat loss",
+    "pattern": "habitat(s)?\\s+(loss|destruction)|loss of habitat",
+    "vi": "mất môi trường sống"
+   },
+   {
+    "item": "environmental degradation",
+    "pattern": "environmental degradation|degrad\\w*",
+    "vi": "suy thoái môi trường"
+   },
+   {
+    "item": "dwindling population",
+    "pattern": "dwindl\\w*",
+    "vi": "số lượng suy giảm dần"
+   },
+   {
+    "item": "forward-thinking policies",
+    "pattern": "forward-thinking",
+    "vi": "chính sách có tầm nhìn"
+   },
+   {
+    "item": "breeding programmes",
+    "pattern": "breeding program\\w*",
+    "vi": "chương trình nhân giống"
+   },
+   {
+    "item": "fragile ecosystems",
+    "pattern": "fragile (ecosystems?|environments?|habitats?)",
+    "vi": "hệ sinh thái mong manh"
+   },
+   {
+    "item": "thrive",
+    "pattern": "\\bthriv\\w*|\\bthrove\\b",
+    "vi": "phát triển mạnh, sinh sôi"
+   },
+   {
+    "item": "go extinct",
+    "pattern": "\\b(go|goes|went|gone|going)\\s+extinct|extinction",
+    "vi": "tuyệt chủng"
+   }
+  ],
+  "review_items": [
+   {
+    "item": "wipe out",
+    "pattern": "\\bwip(e|es|ed|ing)\\b[^.]{0,30}?\\bout\\b",
+    "vi": "quét sạch, làm mất trắng"
+   },
+   {
+    "item": "come at the expense of",
+    "pattern": "c(ome|omes|ame|oming)\\s+at the expense of",
+    "vi": "đánh đổi bằng việc làm tổn hại X"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "type": "gap",
+   "minutes": 5,
+   "title_vi": "Gọi lại tốc độ",
+   "title_en": "Speed retrieval",
+   "purpose_vi": "Gọi lại nhanh là dấu hiệu từ đã đi vào trí nhớ dài hạn.",
+   "instructions_vi": "Điền một mục, không gợi ý, làm thật nhanh.",
+   "instructions_en": "Fast, no hints.",
+   "shuffle": true,
+   "questions": [
+    {
+     "item": "irreversible",
+     "text": "Childhood malnutrition can cause ___ harm to brain development.",
+     "answers": [
+      "irreversible"
+     ],
+     "hint": "",
+     "explain_vi": "**irreversible harm**."
+    },
+    {
+     "item": "inflict damage on",
+     "text": "Wildfires have ___ heavy damage on Australia's wildlife.",
+     "answers": [
+      "inflicted"
+     ],
+     "hint": "",
+     "explain_vi": "**inflicted damage on**."
+    },
+    {
+     "item": "habitat loss",
+     "text": "Road building often fragments natural ___.",
+     "answers": [
+      "habitats"
+     ],
+     "hint": "",
+     "explain_vi": "**habitats**."
+    },
+    {
+     "item": "environmental degradation",
+     "text": "Mass tourism can cause environmental ___ in fragile areas.",
+     "answers": [
+      "degradation"
+     ],
+     "hint": "",
+     "explain_vi": "**environmental degradation**."
+    },
+    {
+     "item": "dwindling population",
+     "text": "Many villages have a ___ population as young people move to cities.",
+     "answers": [
+      "dwindling"
+     ],
+     "hint": "",
+     "explain_vi": "**dwindling population**."
+    },
+    {
+     "item": "forward-thinking policies",
+     "text": "Universities need ___ leadership to adapt to AI.",
+     "answers": [
+      "forward-thinking"
+     ],
+     "hint": "",
+     "explain_vi": "**forward-thinking**."
+    },
+    {
+     "item": "breeding programmes",
+     "text": "Successful ___ programmes require large protected areas.",
+     "answers": [
+      "breeding"
+     ],
+     "hint": "",
+     "explain_vi": "**breeding programmes**."
+    },
+    {
+     "item": "fragile ecosystems",
+     "text": "Mangroves are ___ ecosystems that protect coastlines.",
+     "answers": [
+      "fragile"
+     ],
+     "hint": "",
+     "explain_vi": "**fragile**."
+    },
+    {
+     "item": "thrive",
+     "text": "Wolves have begun to ___ again in parts of Europe.",
+     "answers": [
+      "thrive"
+     ],
+     "hint": "",
+     "explain_vi": "**thrive**."
+    },
+    {
+     "item": "go extinct",
+     "text": "Some traditional crafts may ___ extinct without young apprentices.",
+     "answers": [
+      "go"
+     ],
+     "hint": "",
+     "explain_vi": "**go extinct**."
+    },
+    {
+     "item": "wipe out",
+     "text": "A single oil spill can ___ out an entire bird colony.",
+     "answers": [
+      "wipe"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn C."
+    },
+    {
+     "item": "come at the expense of",
+     "text": "Cheap palm oil comes at the ___ of rainforests.",
+     "answers": [
+      "expense"
+     ],
+     "hint": "",
+     "explain_vi": "Ôn D."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "match",
+   "minutes": 3,
+   "title_vi": "Chọn từ cho ý lập luận",
+   "title_en": "Match ideas to items",
+   "purpose_vi": "Đi từ **ý** đến **từ**, đúng chiều bạn làm khi viết bài.",
+   "instructions_vi": "Chọn mục phù hợp nhất cho mỗi ý.",
+   "instructions_en": "Match each idea to an item.",
+   "left_label": "Idea",
+   "right_label": "Best item",
+   "pairs": [
+    {
+     "item": "irreversible",
+     "left": "Once it's done, it can never be undone.",
+     "right": "irreversible"
+    },
+    {
+     "item": "inflict damage on",
+     "left": "Humans have caused serious harm to nature.",
+     "right": "inflict damage on"
+    },
+    {
+     "item": "habitat loss",
+     "left": "Animals no longer have a place to live.",
+     "right": "habitat loss"
+    },
+    {
+     "item": "environmental degradation",
+     "left": "Nature getting worse and worse over time.",
+     "right": "environmental degradation"
+    },
+    {
+     "item": "dwindling population",
+     "left": "Their numbers are slowly getting smaller.",
+     "right": "dwindling population"
+    },
+    {
+     "item": "forward-thinking policies",
+     "left": "Policies that prepare wisely for the future.",
+     "right": "forward-thinking policies"
+    },
+    {
+     "item": "breeding programmes",
+     "left": "Helping endangered animals have more babies in safety.",
+     "right": "breeding programmes"
+    },
+    {
+     "item": "fragile ecosystems",
+     "left": "Natural areas that are easily damaged.",
+     "right": "fragile ecosystems"
+    },
+    {
+     "item": "thrive",
+     "left": "Growing strongly and successfully.",
+     "right": "thrive"
+    },
+    {
+     "item": "go extinct",
+     "left": "The species disappears from the Earth forever.",
+     "right": "go extinct"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "mcq",
+   "minutes": 4,
+   "title_vi": "Chuyển giao sang chủ đề khác",
+   "title_en": "Transfer check",
+   "purpose_vi": "Dùng từ ở chủ đề mới để từ trở nên linh hoạt.",
+   "instructions_vi": "Chọn phương án đúng nhất.",
+   "instructions_en": "Choose the best option.",
+   "questions": [
+    {
+     "item": "irreversible",
+     "q": "[Health] Smoking can cause ___ lung damage.",
+     "options": [
+      "irreversible",
+      "thriving",
+      "dwindling",
+      "fragile"
+     ],
+     "answer": 0,
+     "explain_vi": "**irreversible damage**."
+    },
+    {
+     "item": "inflict damage on",
+     "q": "[Economy] The crisis ___ heavy losses on small firms.",
+     "options": [
+      "inflicted",
+      "thrived",
+      "dwindled",
+      "safeguarded"
+     ],
+     "answer": 0,
+     "explain_vi": "**inflict losses on**."
+    },
+    {
+     "item": "habitat loss",
+     "q": "[Cities] Urban expansion is a leading cause of ___.",
+     "options": [
+      "habitat loss",
+      "habit loss",
+      "inhabitant loss",
+      "habitual loss"
+     ],
+     "answer": 0,
+     "explain_vi": "**habitat loss**."
+    },
+    {
+     "item": "environmental degradation",
+     "q": "[Tourism] Overcrowded beaches suffer from environmental ___.",
+     "options": [
+      "degradation",
+      "thrive",
+      "inflict",
+      "dwindle"
+     ],
+     "answer": 0,
+     "explain_vi": "**degradation**."
+    },
+    {
+     "item": "dwindling population",
+     "q": "[Ageing] Rural Japan has a rapidly ___ population.",
+     "options": [
+      "dwindling",
+      "thriving",
+      "fragile",
+      "inflicted"
+     ],
+     "answer": 0,
+     "explain_vi": "**dwindling population**."
+    },
+    {
+     "item": "forward-thinking policies",
+     "q": "[Education] ___ schools are already teaching AI literacy.",
+     "options": [
+      "Forward-thinking",
+      "Dwindling",
+      "Irreversible",
+      "Inflicted"
+     ],
+     "answer": 0,
+     "explain_vi": "**Forward-thinking**."
+    },
+    {
+     "item": "breeding programmes",
+     "q": "[Science] Genetic research supports modern ___ programmes.",
+     "options": [
+      "breeding",
+      "habit",
+      "degrade",
+      "dwindle"
+     ],
+     "answer": 0,
+     "explain_vi": "**breeding programmes**."
+    },
+    {
+     "item": "fragile ecosystems",
+     "q": "[Tourism] Cruise ships threaten the ___ ecosystems of the Arctic.",
+     "options": [
+      "fragile",
+      "dwindling",
+      "forward-thinking",
+      "irreversible"
+     ],
+     "answer": 0,
+     "explain_vi": "**fragile ecosystems**."
+    },
+    {
+     "item": "thrive",
+     "q": "[Economy] Start-ups ___ in cities with good universities.",
+     "options": [
+      "thrive",
+      "dwindle",
+      "degrade",
+      "inflict"
+     ],
+     "answer": 0,
+     "explain_vi": "**thrive**."
+    },
+    {
+     "item": "go extinct",
+     "q": "[Culture] Minority languages risk going ___.",
+     "options": [
+      "extinct",
+      "extinction",
+      "fragile",
+      "thriving"
+     ],
+     "answer": 0,
+     "explain_vi": "**going extinct**."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "rewrite",
+   "minutes": 5,
+   "title_vi": "Viết lại ở chủ đề mới",
+   "title_en": "Transfer rewrite",
+   "purpose_vi": "Tự sản xuất ở ngữ cảnh mới.",
+   "instructions_vi": "Viết lại bằng mục được yêu cầu.",
+   "instructions_en": "Rewrite with the required item.",
+   "questions": [
+    {
+     "item": "irreversible",
+     "source": "[Health] Some hearing damage from loud music can never be repaired.",
+     "task_vi": "Chủ đề Y tế: dùng *irreversible*.",
+     "must_use": [
+      {
+       "label": "irreversible",
+       "pattern": "irreversibl\\w*"
+      }
+     ],
+     "models": [
+      "Some hearing damage caused by loud music is irreversible."
+     ],
+     "explain_vi": "Ngắn, chuẩn."
+    },
+    {
+     "item": "dwindling population",
+     "source": "[Ageing] Many villages are losing people because the young move away.",
+     "task_vi": "Chủ đề Dân số: dùng *dwindling*.",
+     "must_use": [
+      {
+       "label": "dwindl",
+       "pattern": "dwindl\\w*"
+      }
+     ],
+     "models": [
+      "Many villages have a dwindling population as young people move away."
+     ],
+     "explain_vi": "*as* chỉ lý do."
+    },
+    {
+     "item": "thrive",
+     "source": "[Economy] Small shops do very well when rents are affordable.",
+     "task_vi": "Chủ đề Kinh tế: dùng *thrive*.",
+     "must_use": [
+      {
+       "label": "thrive",
+       "pattern": "\\bthriv\\w*"
+      }
+     ],
+     "models": [
+      "Small shops thrive when rents are affordable."
+     ],
+     "explain_vi": "Chuẩn."
+    },
+    {
+     "item": "go extinct",
+     "source": "[Culture] Some traditional crafts may disappear completely.",
+     "task_vi": "Chủ đề Văn hóa: dùng *go extinct* hoặc *on the brink of extinction*.",
+     "must_use": [
+      {
+       "label": "extinct",
+       "pattern": "extinct\\w*"
+      }
+     ],
+     "models": [
+      "Some traditional crafts are on the brink of extinction.",
+      "Some traditional crafts may go extinct."
+     ],
+     "explain_vi": "Dùng sáng tạo cho văn hóa."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "write",
+   "minutes": 14,
+   "title_vi": "Viết đoạn thân bài có bấm giờ",
+   "title_en": "Timed body paragraph",
+   "purpose_vi": "Bài kiểm tra cuối bộ: dùng từ đúng, nhanh và tự nhiên. Bài mẫu chỉ hiện ra sau khi nộp.",
+   "instructions_vi": "Bấm ▶ Bấm giờ rồi viết. Nộp xong, tự soát theo checklist và so với bài mẫu. Thầy sẽ chấm đoạn này.",
+   "instructions_en": "Start the timer and write.",
+   "task_en": "Some people believe that it is too late to protect the world's wildlife because the damage caused by humans is too great. To what extent do you agree or disagree? — Write ONE body paragraph (150–200 words).",
+   "task_vi": "Dùng ít nhất 5 mục của bộ **một cách tự nhiên** và ít nhất 2 cấu trúc đã học.",
+   "word_min": 150,
+   "word_max": 200,
+   "timer_minutes": 13,
+   "target_min": 5,
+   "checklist": [
+    "Dùng ≥ 5 mục, đúng collocation",
+    "Không câu nào chứa quá 2 mục",
+    "Có ≥ 2 cấu trúc đã học",
+    "Có 1 ý chính, giải thích và ví dụ"
+   ],
+   "model": "It is undeniable that humans have [[inflicted]] enormous damage [[on]] the natural world. Large-scale deforestation has caused severe [[habitat loss]], industrial pollution continues to accelerate [[environmental degradation]], and countless species have already [[gone extinct]]. For these species, the loss is clearly [[irreversible]]. However, it would be wrong to conclude that it is too late to act. Where governments have adopted [[forward-thinking]] policies, wildlife has often recovered remarkably quickly. China's giant panda, for example, was removed from the endangered list after decades of effective [[breeding programmes]] and forest protection, while strict hunting bans have allowed the once [[dwindling]] populations of humpback whales to rebound. These successes suggest that even [[fragile ecosystems]] are more resilient than is often assumed, provided they are given legal protection and adequate funding. The real question, therefore, is not whether wildlife can [[thrive]] again, but whether societies are willing to make the economic sacrifices required.",
+   "model_note_vi": "Bài mẫu dùng đủ 10 mục. Lập luận: nhượng bộ (thiệt hại thật, có cái không đảo ngược được) → phản bác → 2 ví dụ thật (panda, cá voi lưng gù) → khái quát → câu chốt dạng *not whether … but whether …*."
+  },
+  {
+   "id": "s6",
+   "type": "reflect",
+   "minutes": 1,
+   "title_vi": "Tự đánh giá",
+   "title_en": "Self-rating",
+   "purpose_vi": "Thầy dùng kết quả này để biết khung nào cần ôn thêm. Buổi sau bạn vẫn ôn đủ mọi khung.",
+   "instructions_vi": "Chọn mức độ trung thực cho từng khung.",
+   "instructions_en": "Rate each frame honestly."
+  }
+ ]
+}
